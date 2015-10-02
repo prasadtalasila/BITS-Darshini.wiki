@@ -9,8 +9,9 @@ The link to hook and pipe is different with respect to the data it is supposed t
 In short - hook link --> analyze same header.
            pipe link --> analyze different header that hasn't been analyzed before.
 
+
+![diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/modules.jpg)
+
 # Pub Sub
 
-
-![diagram](https://github.com/AmitGaiki/packetanalyzer/blob/master/data/pipe_filter.jpg)
 
