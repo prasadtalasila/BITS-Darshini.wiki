@@ -10,7 +10,7 @@ In short - hook link --> analyze same header.
            pipe link --> analyze different header that hasn't been analyzed before.
 
 
-![diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/modules.jpg)
+![diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/pipe_filter.jpg)
 
 # Pub Sub
 
