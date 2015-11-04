@@ -1,0 +1,29 @@
+The packet analyzer software has two points of interest from security attackers perspective. They are web app and custom analyzers. Without any security, a user can access all the analysis data from all the analyzers. Without a check on what custom plug-ins can do, data leakage happens left and right. Worse yet, custom analyzers can do real damage by modifying the system resources of the underlying OS.   
+
+The security model for the application requires setting up of security for analyzers, analysis tables on MySQL, and users. All the three entities (analyzers, analysis tables and users) follow a graded security model using privilege levels. All the privilege levels are numbers starting from 1,2,....; higher number indicates a higher privilege.  
+
+
+###Analyzers###
+Analyzers are assigned a privilege level. The privilege levels of default analyzers are assigned by the application developers, but are amenable to change through configuration by application administrator.   
+
+The privilege levels of custom analyzers are inherited from the user who uploads them. There would be a way to set/modify the privilege level of the incoming custom analyzer.
+
+In fact the analyzer classes (both default and custom) should not have permission to do anything on the system. Java security model should be used to restrict the activities of the analyzers. The following references are useful in restricting the security permissions of analyzers.   
+https://docs.oracle.com/javase/tutorial/security/TOC.html   
+http://docs.oracle.com/cd/E12839_01/core.1111/e10043/introjps.htm#JISEC3065   
+http://docs.oracle.com/javase/1.5.0/docs/guide/security/spec/security-specTOC.fm.html   
+
+The analyzer classes only take a packet object, analyze the object and make a call to StoreClass to store the analysis in a pre-determined table. The analysis itself is forwarded to the StoreClass as a Results object to store. The results object would be predefined and maps to DB table. Thus analyzer class does not need or should not have permission to do anything else in the operating environment.
+
+The analyzer is given the complete packet object which has both header and payload at that given level. Thus analyzer can glean quite a bit of inferences from traffic analysis and protocol analysis. But the only place the analyzer can send this information to is the designated table.
+
+###Analysis Tables###
+Each custom analyzer, at the time of its' initialization, will create a DB table for storing its' analysis results. The analyzer tables shall inherit the privilege levels of the user who uploaded the analyzer. These privilege levels can of course be modified by the administrator. After initialization, the analyzer must only store its' analysis in this table and no where else.   
+
+It is meaningful for analysis tables to have higher privilege level than the analyzer itself. But a privilege level lower than the analyzer is dangerous.
+
+###Users###
+Users of Web app shall have a graded security model using privilege levels. A user of given privilege level can only access analysis tables of a that privilege level or lower.
+
+
+
