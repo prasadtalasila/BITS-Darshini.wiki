@@ -14,7 +14,7 @@ In general terms Java security architecture provides a mechanism called **extens
 https://docs.oracle.com/javase/tutorial/ext/security/policy.html   
 https://docs.oracle.com/javase/tutorial/ext/basics/index.html   
 
-**keywords in java security:** grant, permissions, security policy   
+**keywords in java security:** grant, permissions, security policy, extensions   
 
 
 https://docs.oracle.com/javase/tutorial/ext/security/policy.html   
