@@ -9,9 +9,20 @@ Analyzers are assigned a privilege level. The privilege levels of default analyz
 The privilege levels of custom analyzers are inherited from the user who uploads them. There would be a way to set/modify the privilege level of the incoming custom analyzer.
 
 In fact the analyzer classes (both default and custom) should not have permission to do anything on the system. Java security model should be used to restrict the activities of the analyzers. The following references are useful in restricting the security permissions of analyzers.   
+
+In general terms Java security architecture provides a mechanism called **extensions** to control permissions given to a set of class files put in a directory. See the two following URLs for examples.   
+https://docs.oracle.com/javase/tutorial/ext/security/policy.html   
+https://docs.oracle.com/javase/tutorial/ext/basics/index.html   
+
+**keywords in java security:** grant, permissions, security policy   
+
+
+https://docs.oracle.com/javase/tutorial/ext/security/policy.html   
 https://docs.oracle.com/javase/tutorial/security/TOC.html   
 http://docs.oracle.com/cd/E12839_01/core.1111/e10043/introjps.htm#JISEC3065   
 http://docs.oracle.com/javase/1.5.0/docs/guide/security/spec/security-specTOC.fm.html   
+http://docs.oracle.com/javase/7/docs/api/java/security/package-summary.html   
+
 
 The analyzer classes only take a packet object, analyze the object and make a call to StoreClass to store the analysis in a pre-determined table. The analysis itself is forwarded to the StoreClass as a Results object to store. The results object would be predefined and maps to DB table. Thus analyzer class does not need or should not have permission to do anything else in the operating environment.
 
