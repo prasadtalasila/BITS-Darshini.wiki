@@ -14,7 +14,7 @@ In general terms Java security architecture provides a mechanism called **extens
 https://docs.oracle.com/javase/tutorial/ext/security/policy.html   
 https://docs.oracle.com/javase/tutorial/ext/basics/index.html   
 
-**keywords in java security:** grant, permissions, security policy, extensions   
+**keywords in java security:** grant, permissions, security policy, extensions, java.policy   
 
 
 https://docs.oracle.com/javase/tutorial/ext/security/policy.html   
@@ -37,4 +37,11 @@ It is meaningful for analysis tables to have higher privilege level than the ana
 Users of Web app shall have a graded security model using privilege levels. A user of given privilege level can only access analysis tables of a that privilege level or lower.
 
 
+###Spring Security Framework###
+Spring security framework can be used to secure the web application. A way needs to be found to utilize the spring security framework to limit the capabilities of analyzers. If we can't do that in Spring Framework, we can always default to Java security framework and its' permissions / policies.   
+
+Relevant references are:   
+http://projects.spring.io/spring-security/   
+http://www.dineshonjava.com/2013/02/spring-security-take-baby-step-to-secure.html#.Vjq3TZeqpCA   
+http://www.mkyong.com/tutorials/spring-security-tutorials/   
 
