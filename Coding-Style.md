@@ -8,3 +8,39 @@ So **please avoid trailing whitespaces** at any cost! You can use code formatter
 # Tabs Vs. Spaces
 
 This is a much debated topic about coding style. Although most people prefer to put equivalent number of spaces (either 4 or 8. Exactly how much is a topic of debate which is older yet!). In some enterprise development environments they insist on it. One of the chief reasons behind this is since most of the code written today is targeted to be multi-platform-compatible code, each platform will interpret a tab differently. Result of this would be an incomprehensible code on certain systems which is certainly no joy to look at! This project follows _1 Tab == 4 Spaces_ convention.
+
+# Organizing Imports in Java code
+
+Though unused imports don't eat up any memory, it is not a nice gesture to have them lying around in your code. It is common scenario that one uses some library or data-structure initially only to replace them later with better libraries or data-structures. In such cases though it is prudent to use IDEs to clean up the initial import statements just as they conveniently inserted them in. For example, in Eclipse IDE **Ctrl + Shift + O** would do the job! (Google around for similar such shortcuts for IDEs of your choice.)
+
+Again arranging _used_ imports in a neat manner is also a very good thing to do. Consider following code -
+
+    import java.util.List;
+    import com.bits.protocolanalyzer.analyzer.PacketWrapper;
+    import com.bits.protocolanalyzer.analyzer.PcapAnalyzer;
+    import com.bits.protocolanalyzer.repository.LinkAnalyzerRepository;
+    import com.bits.protocolanalyzer.repository.NetworkAnalyzerRepository;
+    import org.springframework.web.bind.annotation.RequestMapping;
+    import com.bits.protocolanalyzer.repository.TransportAnalyzerRepository;
+    import com.bits.protocolanalyzer.input.PcapFileReader;
+    import org.springframework.beans.factory.annotation.Autowired;
+    import org.springframework.stereotype.Controller;
+    import org.springframework.web.servlet.ModelAndView;
+
+versus,
+
+    import java.util.List;
+
+    import org.springframework.beans.factory.annotation.Autowired;
+    import org.springframework.stereotype.Controller;
+    import org.springframework.web.bind.annotation.RequestMapping;
+    import org.springframework.web.servlet.ModelAndView;
+
+    import com.bits.protocolanalyzer.analyzer.PacketWrapper;
+    import com.bits.protocolanalyzer.analyzer.PcapAnalyzer;
+    import com.bits.protocolanalyzer.input.PcapFileReader;
+    import com.bits.protocolanalyzer.repository.LinkAnalyzerRepository;
+    import com.bits.protocolanalyzer.repository.NetworkAnalyzerRepository;
+    import com.bits.protocolanalyzer.repository.TransportAnalyzerRepository;
+
+Clearly arranging import statements in the second way gives a more readable code.
