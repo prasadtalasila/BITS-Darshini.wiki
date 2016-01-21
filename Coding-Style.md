@@ -55,4 +55,31 @@ Arranging code blocks within curly braces with correct indentation is one the mo
 
 The same goes for other blocks like `while`, `for` and `do-while`
 
-Some coders like the opening curly brace just down the _if_ statement which is also fine in my opinion. One can also argue that it looks better than the first choice but a vast amount of java code in terms of different software and libraries is already written using the first choice. Hence it will be good to follow the same practice.
+Some coders like the opening curly brace just down the `if` statement which is also fine in my opinion. One can also argue that it looks better than the first choice but a vast amount of java code in terms of different software and libraries is already written using the first choice. Hence it will be good to follow the same practice.
+
+
+# Avoiding Null Pointer Exceptions
+
+As described [here](https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained), using `null` in many cases is not a good idea. But in some cases they do pop up and so do NPEs at the run time. Unlike most other exceptions, NPEs have potential to take down entire application. So whenever performing any operations on collections, take special care to avoid NPEs.
+
+Also for such checks don't code it like this - 
+
+    if (null != myList && !myList.isEmpty()) {
+        // do stuff
+    }
+
+Rather use null safe checks like those in [Apache CollectionsUtils library](https://commons.apache.org/proper/commons-collections/apidocs/org/apache/commons/collections4/CollectionUtils.html#isEmpty(java.util.Collection)).
+
+One last tip to avoid potential NPE in a situation where you are comparing two variables `neverNull_A` and `couldBeNull_B` then instead of this - 
+
+    if (couldBeNull_B == neverNull_A) {
+        //do stuff
+    }
+
+write
+
+    if (neverNull_A == couldBeNull_B) {
+        //do stuff
+    }
+
+Believe me. This practice will save a lot of time in debugging application failure.
