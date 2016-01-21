@@ -44,3 +44,15 @@ versus,
     import com.bits.protocolanalyzer.repository.TransportAnalyzerRepository;
 
 Clearly arranging import statements in the second way gives a more readable code.
+
+# Blocks of Curly Braces
+
+Arranging code blocks within curly braces with correct indentation is one the most important parts in cultivating a good coding style. The practice followed by this project is as follows - 
+
+    if (condition) {
+        //code
+    }
+
+The same goes for other blocks like `while`, `for` and `do-while`
+
+Some coders like the opening curly brace just down the _if_ statement which is also fine in my opinion. One can also argue that it looks better than the first choice but a vast amount of java code in terms of different software and libraries is already written using the first choice. Hence it will be good to follow the same practice.
