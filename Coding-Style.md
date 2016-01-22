@@ -7,11 +7,11 @@ So **please avoid trailing whitespaces** at any cost! You can use code formatter
 
 # Tabs Vs. Spaces
 
-This is a much debated topic about coding style. Although most people prefer to put equivalent number of spaces (either 4 or 8. Exactly how much is a topic of debate which is older yet!). In some enterprise development environments they insist on it. One of the chief reasons behind this is since most of the code written today is targeted to be multi-platform-compatible code, each platform will interpret a tab differently. Result of this would be an incomprehensible code on certain systems which is certainly no joy to look at! This project follows _1 Tab == 4 Spaces_ convention.
+This is a much debated topic about coding style. Although most people prefer to put equivalent number of spaces (either 4 or 8. Exactly how much is a topic of debate which is older yet!). In some enterprise development environments they even insist on it. One of the chief reasons behind this is since most of the code written today is targeted to be multi-platform-compatible code, each platform will interpret a tab differently. Result of this would be an incomprehensible code on certain systems which is certainly no joy to look at! This project follows _1 Tab == 4 Spaces_ convention.
 
 # Organizing Imports in Java code
 
-Though unused imports don't eat up any memory, it is not a nice gesture to have them lying around in your code. It is common scenario that one uses some library or data-structure initially only to replace them later with better libraries or data-structures. In such cases though it is prudent to use IDEs to clean up the initial import statements just as they conveniently inserted them in. For example, in Eclipse IDE **Ctrl + Shift + O** would do the job! (Google around for similar such shortcuts for IDEs of your choice.)
+Though unused imports don't eat up any memory, it is not a nice gesture to have them lying around in your code. It is a common scenario that one uses some library or data-structure initially only to replace them later with better libraries or data-structures. In such cases though it is prudent to use IDEs to clean up the initial import statements just as they conveniently inserted them in. For example, in Eclipse IDE **Ctrl + Shift + O** would do the job! (Google around for similar such shortcuts for IDEs of your choice.)
 
 Again arranging _used_ imports in a neat manner is also a very good thing to do. Consider following code -
 
@@ -68,7 +68,7 @@ Also for such checks don't code it like this -
         // do stuff
     }
 
-Rather use null safe checks like those in [Apache CollectionsUtils library](https://commons.apache.org/proper/commons-collections/apidocs/org/apache/commons/collections4/CollectionUtils.html#isEmpty(java.util.Collection)).
+Rather use null safe checks like those in [Apache CollectionUtils library](https://commons.apache.org/proper/commons-collections/apidocs/org/apache/commons/collections4/CollectionUtils.html#isEmpty(java.util.Collection)).
 
 One last tip to avoid potential NPE in a situation where you are comparing two variables `neverNull_A` and `couldBeNull_B` then instead of this - 
 
