@@ -11,7 +11,7 @@ jNetPcap is an open-source java library. It contains:
 # Installing jnetPcap with Maven
 
 Installing jnetPcap for this project is somewhat a non-trivial task. Since jnetPcap is not available in central maven repository, it cannot be installed by just adding a dependancy in pom.xml file.  
-One can go to [this url](http://jnetpcap.com/?q=download) to download corresponding package for jnetPcap. Version 1.3.0 is the stable version and all 1.4 variants are under active development.
+One can go to [this url](http://jnetpcap.com/?q=download) to download corresponding package for jnetPcap. Version 1.3.0 is the stable version and all 1.4 variants are under active development at the time of writing of this document.
 
 Once you have downloaded the corresponding tar file, extract the contents to any directory of your choice. The extracted contents must have a **jnetpcap.jar** file. This jar file is the one that has to be installed in your local maven repository.
 
