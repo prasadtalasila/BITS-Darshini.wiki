@@ -7,6 +7,8 @@ jNetPcap is an open-source java library. It contains:
 * Users can easily add their own protocol definitions using java SDK  
 * jNetPcap uses a mixture of native and java implementation for optimum packet decoding performance  
 
+For more detailed information follow these [javadocs](http://jnetpcap.com/docs/javadocs/jnetpcap-1.3/index.html).
+
 
 # Installing jnetPcap with Maven
 
