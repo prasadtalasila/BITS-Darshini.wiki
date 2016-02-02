@@ -17,15 +17,15 @@ Now if the physicist arranges the equipment in some wrong order he would not get
 ### Static vs dynamic configuration
 
 One could question the static nature of arrangements described above.   
-* Isn't assuming that experimenter knows everything about the nature of the packets is too much to ask?    
-* What if an unexpected structure is encountered in a packet (say MPLS headers) which is not thought of by the experimenter?    
+* Isn't assuming that experimenter knows everything about the nature of the packets too much to ask?    
+* What if an unexpected structure is encountered in a packet (say MPLS headers) which is not thought of beforehand by the experimenter?    
 * How will the application behave then? Would the whole experiment collapse or that particular packet instance will be ignored?    
 
 Such questions could be answered if one chooses to let users define a _static configuration_ or it could be dynamic. 
 
 Static configuration automatically assumes that user has knowledge about the structure of every packet. If that is the scenario then results would be obtained faster because no processing is performed to determine which analyzer to use next (either speculatively or from _nxtHeader_ fields).
 
-If indeed the experimenter does't know about the encapsulation structure of each and every packet in the pcap file then it becomes the responsibility of the application to check which analyzer to use next in chain. Of course, the user can still specify the chain of analyzers which he deems appropriate for most of the packets within the pcap file but the application can not rely solely on that. If the next header type matches the analyzer type pre-defined by the user, then application can proceed ahead. If however it doesn't then there would be choices (in the order of complexity of implementation) -  
+If indeed the experimenter does't know about the encapsulation structure of each and every packet in the pcap file then it becomes the responsibility of the application to check which analyzer to use next in chain. Of course, the user can still specify the chain of analyzers which he deems appropriate for most of the packets within the pcap file but the application can not rely solely on that. If the next header type matches the analyzer type pre-defined by the user, then application can proceed ahead. If however it doesn't then there would be choices (in the increasing order of complexity of implementation) -  
  
 **1.** Log the particulars of the packet and header encountered. Disregard the packet. Notify the user about the logs at the end of the experiment.    
 **2.** Pause the analysis. Notify the user about the header encountered. Let the user attach a custom analyzer as per his recognition of the header.    
