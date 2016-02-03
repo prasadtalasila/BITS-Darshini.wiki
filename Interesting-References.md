@@ -10,4 +10,5 @@ FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)
 
 
 ####GitHub Help####
-Wiki Mgmt (http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/#fn-1)
+Wiki Mgmt (http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/#fn-1)   
+https://github.com/gollum/gollum/wiki
