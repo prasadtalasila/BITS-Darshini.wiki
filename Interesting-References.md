@@ -12,3 +12,9 @@ Flow Inspector (https://github.com/webholics/flow-inspector)
 ####GitHub Help####
 Wiki Mgmt (http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/#fn-1)   
 https://github.com/gollum/gollum/wiki
+
+####BPF/LSF in Linux####
+https://www.kernel.org/doc/Documentation/networking/filter.txt   
+http://man7.org/linux/man-pages/man8/tc-bpf.8.html   
+http://www.linuxjournal.com/article/4659 (linux socket filter)   
+http://www.cs.columbia.edu/~nahum/w6998/lectures/vpk-columbia-nsdi-lsf.pdf
