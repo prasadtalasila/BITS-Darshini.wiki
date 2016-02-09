@@ -1,4 +1,4 @@
-(Merge with https://github.com/prasadtalasila/PacketAnalyzer/wiki/Analyzer-Architecture)   
+(Merge with https://github.com/prasadtalasila/PacketAnalyzer/wiki/Pipeline-Analyzer-Architecture)   
 
 #  Overview
 The entire Analyzer module can be visualized as a graph where each Layer Analyzer is a node and is connected to nodes of its previous and next layers. Since all network layers form a partially ordered set, each node will send the packet to nodes corresponding to next network layer only. This ensures that there is no repetition in analysis. The nodes will be of two types. Layer Analyzer Node and Custom Analyzer Node. The roles of each type of node are described below.
