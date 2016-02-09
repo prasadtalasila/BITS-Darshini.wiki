@@ -37,11 +37,29 @@ It is possible to encounter packets that do not have PCI header for a layer (ex:
 
 The reception, parsing and generation of output constitutes the **faster execution section of a pipeline stage**. The computation of headers, sanity checking and storing of the extracted header fields into the database constitute the **slower execution section of a pipeline stage**. A pipeline stage decouples the faster and slower execution stages. As soon as the output of the faster execution stage is ready, the output is passed on to the next pipeline stage.
 
+The communication between the pipeline stages happens on a bus which is nothing but a collection of packet reference, byte range offsets and the type. All the three variables are related and can be sent across as one single item on the bus. Since the implementation is being done inside an OOP environment, all the three variables can be put inside an object and the object can be sent across.
+
 ###Details of One Pipeline Stage (Generic Analyzer Cell)###
+All the pipeline stages are created from the same template named generic analyzer cell. The block diagram of the generic analyzer cell is shown below.   
+
 ![generic analyzer cell](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/generic-cell.png)
 
-###Sequence Diagram###
-![sequence diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/cell-sequence-diagram.png)
+All the incoming requests come in as objects. These requests are placed in a FIFO queue of finite size. The I/O module takes one incoming object at a time, sends the object reference to generic analyzer for flow / statistical record keeping purposes. The I/O module also informs the registered custom analyzers of the available packet for parsing. One of the custom analyzer's pick up the packet, complete the parsing and give a new object to the I/O module. The I/O module, based on the type of the outgoing object, places it in the incoming queue of the correct pipeline stage.
+
+![sequence diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/cell-sequence-diagram.png)   
+
+
+###Configuration of the Pipeline###
+
+The configuration of each stage the pipeline involves the following tasks.
+
+1. Specifying all the flow / statistical methods of the generic analyzer.
+2. Creation of the event bus.
+3. Registration of all the available custom analyzers as per the parse graph given.
+4. Allocation of input queue and connection of the input queue to the I/O module.
+5. Specification of all the protocols handled in each pipeline stage and distribution of this information to all stages of the pipeline.
+
+
 
 
 **References**
