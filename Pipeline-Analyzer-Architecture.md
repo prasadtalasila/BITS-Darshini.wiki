@@ -25,12 +25,17 @@ The software / hardware implementations of the protocol parse graphs can either 
 As discussed else where in the wiki pages, the protocol parse graph is represented using the parse graph representation of the P4 language.
 
 ###Realization of Parse Graph Using Pipeline Execution###
-We are building a web application for high throughput packet analysis scenarios. Hence, pipeline implementation of the parse graph state machine would be appropriate. The proposed pipeline architecture for the parse graph is shown below.
-![Pipeline diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/parser-pipeline.png)
+We are building a web application for high throughput packet analysis scenarios. Hence, pipeline implementation of the parse graph state machine would be appropriate. The proposed pipeline architecture for the parse graph is shown below.   
 
+![Pipeline diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/parser-pipeline.png)   
 
+The analyzer module takes the help of **libpcap.so** kernel module to obtain the filtered packets. The filtered packets are fed into the pipeline. Each stage of the pipeline corresponds to one layer of TCP/IP reference model. Each pipeline stages takes three inputs: packet reference, byte range to parse and the type of packet. The specified byte ranges are processed as if they are the PDU of the type specified on the type input line. The code extracts required header fields from the PDU, determines the type, computes the byte offsets for the payload. All of this information is passed onto the next stage in the pipeline. In order to take care of tunneling scenarios, there is a feedback line that connects a stage to itself or a later pipeline stage to a former pipeline stage.
 
-###Generic Analyzer Cell###
+It is possible to encounter packets that do not have PCI header for a layer (ex: raw packets with only TCP header would obviously miss the IP header). Feed forward line enables skipping of a pipeline stage  where necessary.
+
+The reception, parsing and generation of output constitutes the **faster execution section of a pipeline stage**. The computation of headers, sanity checking and storing of the extracted header fields into the database constitute the **slower execution section of a pipeline stage**. A pipeline stage decouples the faster and slower execution stages. As soon as the output of the faster execution stage is ready, the output is passed on to the next pipeline stage.
+
+###Details of One Pipeline Stage (Generic Analyzer Cell)###
 ![generic analyzer cell](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/generic-cell.png)
 
 ###Sequence Diagram###
