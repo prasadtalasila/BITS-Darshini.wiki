@@ -6,19 +6,26 @@ Analyzer module forms the backbone for the entire web application. The analyzer 
 The analyzer module takes in the filtered stream of packets, performs protocol detection and analysis on the packets, and persists (stores) the result in the database. Apart from the pcap file, The analyzer module also takes the protocol parse graph as input. Now let us take an overview of each of the components of the analyzer module.
 
 
-The protocol parse graph is represented using the parse graph representation of the P4 language.
-
-
 ####Protocol Parse Graph####
-The idea of protocol parse graph is a very old one [Mogul1987, McCanne1993]. A variation of protocol parse graph called Berkeley Packet Filter (BPF) is used in the tcpdump [TCPDump], Linux socket filter [LSF]. In these instances, the parse graph is typically used to select packets of interest. Our purpose is to parse the incoming packets in order to detect the protocol stack of the packet. Most of the networking equipment uses protocol parse graphs in order to extract the headers of different protocols. A sample protocol parse graph taken from [Gibb2013] is shown below.
+The idea of protocol parse graph is a very old one [Mogul1987, McCanne1993]. A variation of protocol parse graph called Berkeley Packet Filter (BPF) is used in the tcpdump [TCPDump], and Linux socket filter [LSF]. In these instances, the parse graph is typically used to select packets of interest. Our purpose is to parse the incoming packets in order to detect the protocol stack of the packet. Most of the networking equipment uses protocol parse graphs in order to extract the headers of different protocols. A sample protocol parse graph taken from [Gibb2013] is shown below.
 
 ![protocol parse graph](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/protocol-parse-graph.png)
+(NOTE: Update the parse graph image to suit the state machine representation)
 
+Path traversal in the protocol parse graph is equivalent to ordered extraction and processing of the payload of a packet. The extraction and processing strictly follows the ordering of protocols encountered in the path chosen. In most cases, the path is chosen dynamically based on the payload type fields of the present header under consideration. The widely used state machines design and implementation techniques can be used for realizing the protocol parse graphs. In the process of mapping the protocol parse graph to an equivalent state machine representation, we perform the following transformations.
 
+1. All the nodes of the parse graph become corresponding nodes of the state machine.
+2. The payload type field becomes the pre-condition for traversal from one state to another state.
+3. The parsed header fields, if any, become the outputs of a state. The payload extracted in a state also becomes input to the next set of states.
 
-The entire Analyzer module can be visualized as a graph where each Layer Analyzer is a node and is connected to nodes of its previous and next layers. Since all network layers form a partially ordered set, each node will send the packet to nodes corresponding to next network layer only. This ensures that there is no repetition in analysis. The nodes will be of two types. Layer Analyzer Node and Custom Analyzer Node. The roles of each type of node are described below.
+A protocol parse graph can be implemented in two ways. One is utilizing the state table approach which is implemented in software and synthesized onto ASICs with TCAM [Gibb2013]. Another way is to synthesize the state table onto the commercially available FPGA architectures [Attig2011]. A survey of protocol parse graph techniques, paraphrased as **packet classification** techniques is available in [Kumar2015]. 
 
-###Pipeline Diagram###
+The software / hardware implementations of the protocol parse graphs can either be a fixed or a programmable kind. A fixed parse graph can only parse the protocol sequences that are part of the given parse graph. On the other hand, a programmable parse graph can dynamically select a parse graph at the run time. The design trade offs involved in the fixed vs programmable parsers are discussed in [Gibb2013].
+
+As discussed else where in the wiki pages, the protocol parse graph is represented using the parse graph representation of the P4 language.
+
+###Realization of Parse Graph Using Pipeline Execution###
+We are building a web application for high throughput packet analysis scenarios. Hence, pipeline implementation of the parse graph state machine would be appropriate. The proposed pipeline architecture for the parse graph is shown below.
 ![Pipeline diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/parser-pipeline.png)
 
 
@@ -36,4 +43,6 @@ The entire Analyzer module can be visualized as a graph where each Layer Analyze
 3. [TCPDump] http://www.tcpdump.org/
 4. [LSF] https://www.kernel.org/doc/Documentation/networking/filter.txt
 5. [Gibb2013] Gibb, G., Varghese, G., Horowitz, M. and McKeown, N., 2013, October. Design principles for packet parsers. In Architectures for Networking and Communications Systems (ANCS), 2013 ACM/IEEE Symposium on (pp. 13-24). IEEE.
-6. 
+6. [Attig2011] Attig, M. and Brebner, G., 2011, October. 400 gb/s programmable packet parsing on a single fpga. In Proceedings of the 2011 ACM/IEEE Seventh Symposium on Architectures for Networking and Communications Systems (pp. 12-23). IEEE Computer Society.
+7. [Kumar2015] Kumar, V., Thiyagarajan, V. and Ramasubramanian, N., 2015, February. A Survey of Packet Classification Tools and Techniques. In Computing Communication Control and Automation (ICCUBEA), 2015 International Conference on (pp. 103-107). IEEE.
+8. 
