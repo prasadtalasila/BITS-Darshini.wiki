@@ -9,7 +9,7 @@ The analyzer module takes in the filtered stream of packets, performs protocol d
 ####Protocol Parse Graph####
 The idea of protocol parse graph is a very old one [Mogul1987, McCanne1993]. A variation of protocol parse graph called Berkeley Packet Filter (BPF) is used in the tcpdump [TCPDump], and Linux socket filter [LSF]. In these instances, the parse graph is typically used to select packets of interest. Our purpose is to parse the incoming packets in order to detect the protocol stack of the packet. Most of the networking equipment uses protocol parse graphs in order to extract the headers of different protocols. A sample protocol parse graph taken from [Gibb2013] is shown below.
 
-![protocol parse graph](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/protocol-parse-graph.png)
+![protocol parse graph](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/protocol-parse-graph.png)   
 (NOTE: Update the parse graph image to suit the state machine representation)
 
 Path traversal in the protocol parse graph is equivalent to ordered extraction and processing of the payload of a packet. The extraction and processing strictly follows the ordering of protocols encountered in the path chosen. In most cases, the path is chosen dynamically based on the payload type fields of the present header under consideration. The widely used state machines design and implementation techniques can be used for realizing the protocol parse graphs. In the process of mapping the protocol parse graph to an equivalent state machine representation, we perform the following transformations.
@@ -38,6 +38,7 @@ We are building a web application for high throughput packet analysis scenarios.
 
 
 **References**
+
 1. [Mogul1987] Mogul, J., Rashid, R. and Accetta, M., 1987. The packer filter: an efficient mechanism for user-level network code (Vol. 21, No. 5, pp. 39-51). ACM.
 2. [McCanne1993] McCanne, S. and Jacobson, V., 1993, January. The BSD packet filter: A new architecture for user-level packet capture. In Proceedings of the USENIX Winter 1993 Conference Proceedings on USENIX Winter 1993 Conference Proceedings (pp. 2-2). USENIX Association.
 3. [TCPDump] http://www.tcpdump.org/
