@@ -27,7 +27,7 @@ As discussed else where in the wiki pages, the protocol parse graph is represent
 ###Realization of Parse Graph Using Pipeline Execution###
 We are building a web application for high throughput packet analysis scenarios. Hence, pipeline implementation of the parse graph state machine would be appropriate. The proposed pipeline architecture for the parse graph is shown below.   
 
-![Pipeline diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/parser-pipeline.png)   
+![Pipeline diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/parser-pipeline.png)   
 
 The analyzer module takes the help of **libpcap.so** kernel module to obtain the filtered packets. The filtered packets are fed into the pipeline. Each stage of the pipeline corresponds to one layer of TCP/IP reference model. All the pipeline stages are aware of the protocol processing capabilities of each other. After a payload type has been determined, a pipeline stage can select appropriate next pipeline stage. Based on the next pipeline stage selection, the packet can be sent on the feedback/feedforward line.   
 
@@ -42,11 +42,11 @@ The communication between the pipeline stages happens on a bus which is nothing 
 ###Details of One Pipeline Stage (Generic Analyzer Cell)###
 All the pipeline stages are created from the same template named generic analyzer cell. The block diagram of the generic analyzer cell is shown below.   
 
-![generic analyzer cell](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/generic-cell.png)
+![generic analyzer cell](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/generic-cell.png)
 
 All the incoming requests come in as objects. These requests are placed in a FIFO queue of finite size. The I/O module takes one incoming object at a time, sends the object reference to generic analyzer for flow / statistical record keeping purposes. The I/O module also informs the registered custom analyzers of the available packet for parsing. One of the custom analyzer's pick up the packet, complete the parsing and give a new object to the I/O module. The I/O module, based on the type of the outgoing object, places it in the incoming queue of the correct pipeline stage.
 
-![sequence diagram](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/data/img/cell-sequence-diagram.png)   
+![sequence diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/cell-sequence-diagram.png)   
 
 
 ###Configuration of the Pipeline###
