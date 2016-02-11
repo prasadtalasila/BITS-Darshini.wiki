@@ -19,3 +19,6 @@ https://www.kernel.org/doc/Documentation/networking/filter.txt
 http://man7.org/linux/man-pages/man8/tc-bpf.8.html   
 http://www.linuxjournal.com/article/4659 (linux socket filter)   
 http://www.cs.columbia.edu/~nahum/w6998/lectures/vpk-columbia-nsdi-lsf.pdf
+
+###NoSQL Databases####
+http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
