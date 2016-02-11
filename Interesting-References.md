@@ -21,4 +21,6 @@ http://www.linuxjournal.com/article/4659 (linux socket filter)
 http://www.cs.columbia.edu/~nahum/w6998/lectures/vpk-columbia-nsdi-lsf.pdf
 
 ###NoSQL Databases####
-http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
+http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis   
+http://www.infoworld.com/article/2848722/nosql/mongodb-cassandra-hbase-three-nosql-databases-to-watch.html   
+http://db-engines.com/en/ranking   
