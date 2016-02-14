@@ -3,7 +3,7 @@
 ###Overview###
 Analyzer module forms the backbone for the entire web application. The analyzer module is responsible for taking in a filtered stream of packets and analyzing these packets. The filtered packets can come from two sources, namely the live network interface or a pcap file. The *libpcap* kernel module is utilized for providing the requisite filter functionality. In the parlance of Wireshark lingo, the filter discussed so far is referred to as capture filter.
 
-The analyzer module takes in the filtered stream of packets, performs protocol detection and analysis on the packets, and persists (stores) the result in the database. Apart from the pcap file, The analyzer module also takes the protocol parse graph as input. Now let us take an overview of each of the components of the analyzer module.
+The analyzer module takes in the filtered stream of packets, performs protocol detection and analysis on the packets, and persists (stores) the result in the database. Apart from the pcap file, the analyzer module also takes the protocol parse graph as input. Now let us take an overview of each of the components of the analyzer module.
 
 
 ####Protocol Parse Graph####
@@ -17,6 +17,12 @@ Path traversal in the protocol parse graph is equivalent to ordered extraction a
 1. All the nodes of the parse graph become corresponding nodes of the state machine.
 2. The payload type field becomes the pre-condition for traversal from one state to another state.
 3. The parsed header fields, if any, become the outputs of a state. The payload extracted in a state also becomes input to the next set of states.
+
+The equivalent state machine representation for the parse graph shown in the previous diagram is given below.
+
+![state machine representation of the protocol parse graph](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/parse-graph-as-state-machine.png)   
+
+The transition to each state has the same pre-condition and the same output. For the sake of clarity, the pre-condition and the output are put near the state rather than on the state transition lines.
 
 A protocol parse graph can be implemented in two ways. One is utilizing the state table approach which is implemented in software and synthesized onto ASICs with TCAM [Gibb2013]. Another way is to synthesize the state table onto the commercially available FPGA architectures [Attig2011]. A survey of protocol parse graph techniques, paraphrased as **packet classification** techniques is available in [Kumar2015]. 
 
