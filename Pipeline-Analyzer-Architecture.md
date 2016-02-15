@@ -46,7 +46,7 @@ The communication between the pipeline stages happens on a bus which is nothing 
 ###Details of One Pipeline Stage (Generic Analyzer Cell)###
 All the pipeline stages are created from the same template named generic analyzer cell. The block diagram of the generic analyzer cell is shown below.   
 
-![generic analyzer cell](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/genericcell.png)
+![generic analyzer cell](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/generic-cell.png)
 
 All the incoming requests come in as objects. These requests are placed in a FIFO queue of finite size. The I/O module takes one incoming object at a time, sends the object reference to generic analyzer for flow / statistical record keeping purposes. The I/O module also informs the registered custom analyzers of the available packet for parsing. One of the custom analyzer's pick up the packet, complete the parsing and give a new object to the I/O module. The I/O module, based on the type of the outgoing object, places it in the incoming queue of the correct pipeline stage.
 
