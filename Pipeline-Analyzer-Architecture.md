@@ -40,6 +40,19 @@ Each pipeline stages takes three inputs: packet reference, byte range to parse a
 
 It is possible to encounter packets that do not have PCI header for a layer (ex: raw packets with only TCP header would obviously miss the IP header). Feed forward line enables skipping of a pipeline stage  where necessary.
 
+The communication between the pipeline stages happens on a bus which is nothing but a collection of packet reference, byte range offsets and the type. All the three variables are related and can be sent across as one single item on the bus. Since the implementation is being done inside an OOP environment, all the three variables can be put inside an object and the object can be sent across.
+
+
+###Details of One Pipeline Stage (Generic Analyzer Cell)###
+All the pipeline stages are created from the same template named generic analyzer cell. The block diagram of the generic analyzer cell is shown below.   
+
+![generic analyzer cell](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/genericcell.png)
+
+All the incoming requests come in as objects. These requests are placed in a FIFO queue of finite size. The I/O module takes one incoming object at a time, sends the object reference to generic analyzer for flow / statistical record keeping purposes. The I/O module also informs the registered custom analyzers of the available packet for parsing. One of the custom analyzer's pick up the packet, complete the parsing and give a new object to the I/O module. The I/O module, based on the type of the outgoing object, places it in the incoming queue of the correct pipeline stage.
+
+![sequence diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/cell-sequence-diagram.png)   
+
+#####Fast and slow paths of an analyzer#####
 ![Fast and slow paths of an analyzer](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/fast-slow-paths.png)   
 
 
@@ -47,16 +60,6 @@ The reception, parsing and generation of the type/payload/pipeline output consti
 
 The slower execution path of a pipeline stage can have long input and output queues to adjust to the packet processing throughput disparity between the fast path and the persistence API.
 
-The communication between the pipeline stages happens on a bus which is nothing but a collection of packet reference, byte range offsets and the type. All the three variables are related and can be sent across as one single item on the bus. Since the implementation is being done inside an OOP environment, all the three variables can be put inside an object and the object can be sent across.
-
-###Details of One Pipeline Stage (Generic Analyzer Cell)###
-All the pipeline stages are created from the same template named generic analyzer cell. The block diagram of the generic analyzer cell is shown below.   
-
-![generic analyzer cell](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/generic-cell.png)
-
-All the incoming requests come in as objects. These requests are placed in a FIFO queue of finite size. The I/O module takes one incoming object at a time, sends the object reference to generic analyzer for flow / statistical record keeping purposes. The I/O module also informs the registered custom analyzers of the available packet for parsing. One of the custom analyzer's pick up the packet, complete the parsing and give a new object to the I/O module. The I/O module, based on the type of the outgoing object, places it in the incoming queue of the correct pipeline stage.
-
-![sequence diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/cell-sequence-diagram.png)   
 
 
 ###Configuration of the Pipeline###
@@ -68,6 +71,8 @@ The configuration of each stage the pipeline involves the following tasks.
 3. Registration of all the available custom analyzers as per the parse graph given.
 4. Allocation of input queue and connection of the input queue to the I/O module.
 5. Specification of all the protocols handled in each pipeline stage and distribution of this information to all stages of the pipeline.
+6. Creation of the I/O queues for the slow path of each of the custom analyzers and for the generic analyzer.
+7. Configuration of each pipeline stage with the persistence API of the pipeline.
 
 
 
