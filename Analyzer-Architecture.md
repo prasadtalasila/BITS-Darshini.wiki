@@ -1,4 +1,3 @@
-(Merge with https://github.com/prasadtalasila/PacketAnalyzer/wiki/Analyzer-Architecture)   
 
 ###Overview###
 Analyzer module forms the backbone for the entire web application. The analyzer module is responsible for taking in a filtered stream of packets and analyzing these packets. The filtered packets can come from two sources, namely the live network interface or a pcap file. The *libpcap* kernel module is utilized for providing the requisite filter functionality. In the parlance of Wireshark lingo, the filter discussed so far is referred to as capture filter.
