@@ -52,7 +52,7 @@ All the incoming requests come in as objects. These requests are placed in a FIF
 
 ![sequence diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/cell-sequence-diagram.png)   
 
-#####Fast and slow paths of an analyzer#####
+####Fast and slow paths of an analyzer####
 ![Fast and slow paths of an analyzer](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/fast-slow-paths.png)   
 
 
@@ -60,6 +60,28 @@ The reception, parsing and generation of the type/payload/pipeline output consti
 
 The slower execution path of a pipeline stage can have long input and output queues to adjust to the packet processing throughput disparity between the fast path and the persistence API.
 
+
+####Event Bus in a Cell####
+There is a shared bus in each analyzer cell. This shared bus is to be implemented using the Publisher-Subscriber design pattern. Each layer has a generic analyzer and multiple custom analyzers which perform protocol specific analysis. These together are treated as a single entity namely a **cell**. These cells are the _stages_ in the Pipeline parse graph architecture discussed in the previous section. Currently there is only one [eventbus](https://github.com/google/guava/wiki/EventBusExplained) which has the generic analyzers in the role of a publisher and custom analyzers in the role of subscribers.
+
+Whenever a cell receives a packet, either passed on from the previous cell or from the _tap_ in case of first cell, it treats it as an **event**. The generic analyzer then performs a simple analysis and wraps the relevant objects in a corresponding event object. This event object is then _posted_ to the corresponding eventbus. The custom analyzers which are subscribed to corresponding eventbus receive the event object and can proceed to perform their own custom analysis.
+
+**Factory method** design pattern is observed for an eventbus of a layer.  
+
+If users want to add a **custom analyzer** as a hook in a particular cell, they have to create a class which has the following method -
+
+    @Subscribe
+    public void analyzeCustomLayer (XYZLayerEvent event) {
+        //do stuff
+    }
+
+If users want to add their own **cell** then they have to define following entities -
+
+* **Generic Analyzer** - The first point of interception of packets
+* **Layer Event** - Corresponding event object for that layer which wraps all the essential objects in order to be analyzed by custom hooks attached to it.
+* **EventBus** - Autowire the _EventBusFactory_ instance. Create the eventBus with a specific unique id (which is a string) using getEventBus(String id) method.
+
+Hooks can be defined and attached as described above.
 
 
 ###Configuration of the Pipeline###
