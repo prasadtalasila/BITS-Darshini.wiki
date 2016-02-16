@@ -10,6 +10,7 @@
 + [Front-End-Design-Document](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Front-End-Design)
 + [Motivation-for-Architecture-[Not-Finalized]](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Motivation-for-Architecture-%5BNot-Finalized%5D)   
 + [Analyzer-Architecture](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Analyzer-Architecture)   
++ [Configuration Format](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Configuration-Format)   
 + [Design-Summary](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Summary)   
 + [Security-Model](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Security-Model)   
 
