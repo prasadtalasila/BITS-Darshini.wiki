@@ -22,7 +22,7 @@ Significant chunk of the data is relational. It is probably better to come up wi
 
 1. [Basic rules of Cassandra data modeling](http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling)
 1. [Cassandra Data Modeling Best Practices](http://www.slideshare.net/jaykumarpatel/cassandra-data-modeling-best-practices?related=1)
-
+1. [Datastax tutorials](https://wiki.apache.org/cassandra/DataModel)
 
 
 ****
