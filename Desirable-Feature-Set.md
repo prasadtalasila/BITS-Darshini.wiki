@@ -16,6 +16,15 @@ This page lists all the features that can be added to the packet analyzer.
 
 ***
    
+Significant chunk of the data is relational. It is probably better to come up with a clean mix of relational and NoSQL databases. **Spring Data** framework can help here as well. For example, there is _Spring Data Cassandra_ project that helps integrate Cassandra into the project. _Spring Data MongoDB_ is another worthwhile library to take note.   
+
+**References**
+
+1. [Cassandra Data Modeling Best Practices](http://www.slideshare.net/jaykumarpatel/cassandra-data-modeling-best-practices?related=1)
+
+
+
+****
 ###Testing###
 1. Unit tests
 2. Regression tests
