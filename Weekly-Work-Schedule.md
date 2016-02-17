@@ -18,6 +18,21 @@
 
 ###Week-3###
 ####01.02.2016 to 07.02.2016####
-1) Integrate Security Aspects  
+1) Integrate Security Aspects[Pushed to Beta Release]  
 2)**[DONE]** Finalize Singleton/Abstract Factory/Factory method pattern for eventbus  
 3) Specifying config for custom analyzers  
+
+###Week-4###
+####08.02.2016 to 14.02.2016####
+1) Finalize on P4 packet header specs [DONE]    
+2) Branching UI and backend [DONE]    
+3) Finalize on Analyzer cell architecture and implementation [WIP]    
+4) Define custom analyzers for Eth, IP and TCP [WIP]    
+5) UI primary screen design [WIP]     
+
+###Week-5###
+####15.02.2016 to 21.02.2016####
+1) Finalize on Analyzer cell architecture and implementation [DONE]    
+2) Define custom analyzers for Eth, IP and TCP [DONE]    
+3) UI branch cleanup [WIP]      
+4) Determine JSON object spec for AJAX calls [WIP]       
