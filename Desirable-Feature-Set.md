@@ -21,9 +21,9 @@ Significant chunk of the data is relational. It is probably better to come up wi
 **References**
 
 1. [Basic rules of Cassandra data modeling](http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling)
-1. [Cassandra Data Modeling Best Practices](http://www.slideshare.net/jaykumarpatel/cassandra-data-modeling-best-practices?related=1)
+1. [Cassandra Data Modeling Best Practices PPT](http://www.slideshare.net/jaykumarpatel/cassandra-data-modeling-best-practices?related=1)
 1. [Datastax tutorials](https://wiki.apache.org/cassandra/DataModel)
-
+1. Jay Patel@ebay - [Part-1](http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/) [Part-2](http://www.ebaytechblog.com/2012/08/14/cassandra-data-modeling-best-practices-part-2/)
 
 ****
 ###Testing###
