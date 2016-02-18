@@ -2,6 +2,6 @@
 
 1. Analysis Page - Plus sign for details of each row
 2. Configuration Page
-* Icon library on right
-* Main menu on left
-* Graph for bootstrap
+   * Icon library on right
+   * Main menu on left
+   * Graph for bootstrap
