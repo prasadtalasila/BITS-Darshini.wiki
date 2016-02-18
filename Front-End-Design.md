@@ -1,5 +1,5 @@
 [[img/Login.jpg]]
-*Login Page*
+_Login Page_
 
 The first page of the application, used by the user for authenticating and logging in to the application.
 [[img/HomePage.jpg]]
