@@ -1,5 +1,6 @@
 [[img/Login.jpg]]
 Login Page
+
 The first page of the application, used by the user for authenticating and logging in to the application.
 [[img/HomePage.jpg]]
 Experiment Page
