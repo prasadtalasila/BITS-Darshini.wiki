@@ -1,8 +1,12 @@
 [Home](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
    
 ###Project Timeline###
-+ [Weekly-Work-Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Weekly-Work-Schedule)   
++ [Weekly Work Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Weekly-Work-Schedule)   
++ [UI Weekly Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/UI-Weekly-Schedule)    
 + [Project-Timeline](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Project-Timeline)   
+
+###Paper Writeup####
++ [Outline](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Outline-of-Conference-Write-up)    
 
 ###Architecture and Design Documents###
 + [Desirable-Feature-Set](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Desirable-Feature-Set)   
