@@ -8,51 +8,53 @@ One of the earliest works in the area of generic specification of packet headers
 
 Next came a very influential packet format specification named **Packet Types** from McCann and Chandra in 2000 [PacketTypes]. The Packet Types uses _byte_ and _bytestring_ as the primitive types and build _nybble_, _short_, _long_, _ipaddress_, and _ipoptions_ as derivate packet types. The sample specification of IP header from the paper is as shown below.
 
-`nybble := bit 4]`
-`short := bit 16]`
-`long := bit 32]`
-`ipaddress := byte 4]`
-`ipoptions := bytestring`
+Primitive types
+`byte := bit[8];`   
+`bytestring := byte[];` ([] is a repetition operator, [n] specifies the number of repetitions)   
+`nybble := bit [4]`   
+`short := bit [16]`   
+`long := bit [32]`   
+`ipaddress := byte [4]`   
+`ipoptions := bytestring`   
 
-`IP_PDU := {`
-    `nybble version;`
-    `nybble ihl;`
-    `byte tos;`
-    `short totallength;`
-    `short identification;`
-    `bit morefrags;`
-    `bit dontfrag;`
-    `bit unused;`
-    `bit frag_off[13];`
-    `byte ttl;`
-    `byte protocol;`
-    `short cksum;`
-    `ipaddress src;`
-    `ipaddress dest;`
-    `ipoptions options;`
-    `bytestring payload;`
-`} where {`
-    `version#value = 0x04;`
-    `options#numbytes = ihl#value * 4 - 20;`
-    `payload#numbytes = totallength#value - ihl#value * 4;`
-`}`
+`IP_PDU := {`   
+    `nybble version;`   
+    `nybble ihl;`   
+    `byte tos;`   
+    `short totallength;`   
+    `short identification;`   
+    `bit morefrags;`   
+    `bit dontfrag;`   
+    `bit unused;`   
+    `bit frag_off[13];`   
+    `byte ttl;`   
+    `byte protocol;`   
+    `short cksum;`   
+    `ipaddress src;`   
+    `ipaddress dest;`   
+    `ipoptions options;`   
+    `bytestring payload;`   
+`} where {`   
+    `version#value = 0x04;`   
+    `options#numbytes = ihl#value * 4 - 20;`   
+    `payload#numbytes = totallength#value - ihl#value * 4;`   
+`}`   
 
-version
-ihl
-tos
-totallength
-identification
-morefrags
-dontfrag
-unused
-frag_off 13]
-ttl
-protocol
-cksum
-src
-dest
-options
-payload
+There is a **:> operator for type refinement** (in simple terms, layering in networking). An example is shown below.
+
+`IPinEthernet :> Ethernet_PDU where {`    
+    `type#value = 0x0800`    
+    `overlay payload with IP_PDU`    
+`}`    
+
+The user-defined constraints can be specified as,
+
+`My_IPinEthernet :> IPinEthernet where {`    
+    `payload.srcaddr#value = 192.168.0.1`    
+`}`    
+
+
+Another operator proposed is **|= for alternation** (in simple terms, options in networking).
 
 
 
