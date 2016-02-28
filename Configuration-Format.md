@@ -1,7 +1,28 @@
+(To add details of: [OpenState])
+
 This wiki page details the thoughts behind the selection of a configuration language and data type format for packet parser.
+
+
+The way the following concepts of P4 language get mapped to the packet parsing software also need to be discussed.
+
+1. Header format specification (utilized on the server-side)
+1. Parse graph (generated on client side)
+1. Match table (null at present)
+1. Action methods (store to DB at present)
+1. Control (none at present)
+
+The missing part is the semantic constraints on the header formats. P4 language need to be extended in this direction. There are already good ideas in the selected packet parsing language papers on this topic.
+
 
 
 
 ####References####
-1. Munz, G., Antony, A., Dressler, F. and Carle, G., 2006, April. Using netconf for configuring monitoring probes. In Network Operations and Management Symposium, 2006. NOMS 2006. 10th IEEE/IFIP (pp. 1-4). IEEE.    
-2. 
+1. [NetConf] Munz, G., Antony, A., Dressler, F. and Carle, G., 2006, April. Using netconf for configuring monitoring probes. In Network Operations and Management Symposium, 2006. NOMS 2006. 10th IEEE/IFIP (pp. 1-4). IEEE.    
+2. [P4] Bossart, P. et al., P4: Programming Protocol-Independent Packet Processors, ACM SIGCOMM Computer Communications Review, Volume 44, Number 3, July 2014.
+3. [PacketC] Duncan, R. and Jungck, P., 2009, June. packetC language for high performance packet processing. In High Performance Computing and Communications, 2009. HPCC'09. 11th IEEE International Conference on (pp. 450-457). IEEE.
+4. [PacketTypes] McCann, P.J. and Chandra, S., 2000. Packet types: abstract specification of network protocol messages. ACM SIGCOMM Computer Communication Review, 30(4), pp.321-333.
+5. [Gibb2013] Gibb, G., Varghese, G., Horowitz, M. and McKeown, N., 2013, October. Design principles for packet parsers. In Architectures for Networking and Communications Systems (ANCS), 2013 ACM/IEEE Symposium on (pp. 13-24). IEEE.
+6. [McCanne1993] McCanne, S. and Jacobson, V., 1993, January. The BSD packet filter: A new architecture for user-level packet capture. In Proceedings of the USENIX Winter 1993 Conference Proceedings on USENIX Winter 1993 Conference Proceedings (pp. 2-2). USENIX Association.
+7. [Attig2011] Attig, M. and Brebner, G., 2011, October. 400 gb/s programmable packet parsing on a single fpga. In Proceedings of the 2011 ACM/IEEE Seventh Symposium on Architectures for Networking and Communications Systems (pp. 12-23). IEEE Computer Society.
+8. [AutoParserP4] Benácek, P., Puš, V. and Kubátová, H., Automatic Generation of 100 Gbps Packet Parsers from P4.
+9. [OpenState] Bianchi, G., Bonola, M., Capone, A. and Cascone, C., 2014. OpenState: programming platform-independent stateful openflow applications inside the switch. ACM SIGCOMM Computer Communication Review, 44(2), pp.44-51.
