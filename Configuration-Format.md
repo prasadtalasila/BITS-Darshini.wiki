@@ -2,13 +2,18 @@
 
 This wiki page details the thoughts behind the selection of a configuration language and data type format for packet parser.
 
+The primary function of a packet analyzer software is to parse all the headers of the incoming packets. In order to perform this function efficiently, the packet parser must be aware of the specification of all of the header fields of all the protocols of interest. The header fields of the protocols of interest can be specified in a C-language structure like format.
+
+Past work on the specification of packet headers for the purposes of packet parsing has useful proposals in this direction. 
+
+{PacketTypes 2000, DataScript 2002, PADS 2005, P4 2014, PacketC 2009 -- similar to PackeetTypes}
 
 The way the following concepts of P4 language get mapped to the packet parsing software also need to be discussed.
 
 1. Header format specification (utilized on the server-side)
-1. Parse graph (generated on client side)
-1. Match table (null at present)
-1. Action methods (store to DB at present)
+1. Parse graph (generated on client side, DPD)
+1. Match table (null at present, NERL 2002, Bro 1999)
+1. Action methods (store to DB at present, Bro 1999)
 1. Control (none at present)
 
 The missing part is the semantic constraints on the header formats. P4 language need to be extended in this direction. There are already good ideas in the selected packet parsing language papers on this topic.
@@ -26,3 +31,7 @@ The missing part is the semantic constraints on the header formats. P4 language 
 7. [Attig2011] Attig, M. and Brebner, G., 2011, October. 400 gb/s programmable packet parsing on a single fpga. In Proceedings of the 2011 ACM/IEEE Seventh Symposium on Architectures for Networking and Communications Systems (pp. 12-23). IEEE Computer Society.
 8. [AutoParserP4] Benácek, P., Puš, V. and Kubátová, H., Automatic Generation of 100 Gbps Packet Parsers from P4.
 9. [OpenState] Bianchi, G., Bonola, M., Capone, A. and Cascone, C., 2014. OpenState: programming platform-independent stateful openflow applications inside the switch. ACM SIGCOMM Computer Communication Review, 44(2), pp.44-51.
+10. [PADS] Fisher, K. and Gruber, R., 2005. PADS: a domain-specific language for processing ad hoc data. ACM Sigplan Notices, 40(6), pp.295-304.
+11. [NERL] Bhargavan, K. and Gunter, C.A., 2002. Requirements for a practical network event recognition language. Electronic Notes in Theoretical Computer Science, 70(4), pp.1-20.
+12. [DataScript] Back, G., 2002, October. DataScript-A specification and scripting language for binary data. In Generative Programming and Component Engineering (pp. 66-77). Springer Berlin Heidelberg.
+13. [Bro] Paxson, V., 1999. Bro: a system for detecting network intruders in real-time. Computer networks, 31(23), pp.2435-2463.
