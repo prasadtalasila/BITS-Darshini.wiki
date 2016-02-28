@@ -2,11 +2,18 @@
 
 This wiki page details the thoughts behind the selection of a configuration language and data type format for packet parser.
 
-The primary function of a packet analyzer software is to parse all the headers of the incoming packets. In order to perform this function efficiently, the packet parser must be aware of the specification of all of the header fields of all the protocols of interest. The header fields of the protocols of interest can be specified in a C-language structure like format.
+The primary function of a packet analyzer software is to parse all the headers of the incoming packets. In order to perform this function efficiently, the packet parser must be aware of the specification of all of the header fields of all the protocols of interest. Past work on the specification of packet headers for the purposes of packet parsing has useful proposals in this direction. 
 
-Past work on the specification of packet headers for the purposes of packet parsing has useful proposals in this direction. 
+One of the earliest works in the area of generic specification of packet headers was by Vern Paxson in his **Bro scripting language** [Bro]. Bro scripting language provides default data types (ex: int, double, bool) and network-specific data types (ex: port, addr for IP address, hostname for DNS names); the Bro language also allows records (composite structures) on the supported data types as well (ex: connection_id for tracking a flow).
 
-{PacketTypes 2000, DataScript 2002, PADS 2005, P4 2014, PacketC 2009 -- similar to PackeetTypes}
+Next came a very influential packet format specification named **Packet Types** from McCann and Chandra in 2000 [PacketTypes]. The Packet Types uses _byte_ and _bytestring_ as the primitive types and build _nybble_, _short_, _long_, _ipaddress_, and _ipoptions_ as derivate packet types. Th
+
+For more details, see sections 2 and 3 of [PacketTypes].
+
+
+{PacketTypes 2000, DataScript 2002, PPL 2004, PADS 2005, PacketC 2009 -- similar to PackeetTypes, P4 2014}
+
+The header fields of the protocols of interest can be specified in a C-language structure like format.
 
 The way the following concepts of P4 language get mapped to the packet parsing software also need to be discussed.
 
@@ -35,3 +42,4 @@ The missing part is the semantic constraints on the header formats. P4 language 
 11. [NERL] Bhargavan, K. and Gunter, C.A., 2002. Requirements for a practical network event recognition language. Electronic Notes in Theoretical Computer Science, 70(4), pp.1-20.
 12. [DataScript] Back, G., 2002, October. DataScript-A specification and scripting language for binary data. In Generative Programming and Component Engineering (pp. 66-77). Springer Berlin Heidelberg.
 13. [Bro] Paxson, V., 1999. Bro: a system for detecting network intruders in real-time. Computer networks, 31(23), pp.2435-2463.
+14. [PPL] Krupski, E.G., 2004. {PPL: a Packet Processing Language}.
