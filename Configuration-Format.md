@@ -18,7 +18,7 @@ Primitive types
 `ipoptions := bytestring`   
 
 `IP_PDU := {`   
-    `nybble version;`   
+>    `nybble version;`   
     `nybble ihl;`   
     `byte tos;`   
     `short totallength;`   
@@ -34,31 +34,56 @@ Primitive types
     `ipaddress dest;`   
     `ipoptions options;`   
     `bytestring payload;`   
+
 `} where {`   
-    `version#value = 0x04;`   
+>    `version#value = 0x04;`   
     `options#numbytes = ihl#value * 4 - 20;`   
     `payload#numbytes = totallength#value - ihl#value * 4;`   
+
 `}`   
 
 There is a **:> operator for type refinement** (in simple terms, layering in networking). An example is shown below.
 
 `IPinEthernet :> Ethernet_PDU where {`    
-    `type#value = 0x0800`    
+>    `type#value = 0x0800`    
     `overlay payload with IP_PDU`    
+
 `}`    
 
 The user-defined constraints can be specified as,
 
 `My_IPinEthernet :> IPinEthernet where {`    
-    `payload.srcaddr#value = 192.168.0.1`    
+>    `payload.srcaddr#value = 192.168.0.1`    
+
 `}`    
 
 
-Another operator proposed is **|= for alternation** (in simple terms, options in networking).
+Another operator proposed is **|= for alternation** (in simple terms, options in networking). An example is shown below.
 
+`ipoptions := {`    
+>`NonEndOption neo[];`    
+`EndOption eo[];`    
+`bytestring padding;`    
 
+`} where {`    
+>`eo#numelems <= 1;`    
 
-For more details, see sections 2 and 3 of [PacketTypes].
+`}`    
+
+With the _NoEndOption_ to be specified as following.
+
+` NonEndOption |= {`    
+> `NoOperation nop;`    
+ `Security sec;`    
+ `LSRR lsrr;`    
+ `SSRR ssrr;`    
+ `RR rr;`    
+ `StreamID sid;`    
+ `Timestamp tstamp;`    
+
+ `}`    
+
+With the alternation operator, we say that any of the options specified can appear in the packet. The proposals of this paper are the **intellectual predecessor to** most of the proposals in the **[P4] paper**. For more details, see sections 2 and 3 of [PacketTypes].
 
 
 {PacketTypes 2000, DataScript 2002, PPL 2004, PADS 2005, PacketC 2009 -- similar to PackeetTypes, P4 2014}
