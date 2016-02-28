@@ -6,7 +6,55 @@ The primary function of a packet analyzer software is to parse all the headers o
 
 One of the earliest works in the area of generic specification of packet headers was by Vern Paxson in his **Bro scripting language** [Bro]. Bro scripting language provides default data types (ex: int, double, bool) and network-specific data types (ex: port, addr for IP address, hostname for DNS names); the Bro language also allows records (composite structures) on the supported data types as well (ex: connection_id for tracking a flow).
 
-Next came a very influential packet format specification named **Packet Types** from McCann and Chandra in 2000 [PacketTypes]. The Packet Types uses _byte_ and _bytestring_ as the primitive types and build _nybble_, _short_, _long_, _ipaddress_, and _ipoptions_ as derivate packet types. Th
+Next came a very influential packet format specification named **Packet Types** from McCann and Chandra in 2000 [PacketTypes]. The Packet Types uses _byte_ and _bytestring_ as the primitive types and build _nybble_, _short_, _long_, _ipaddress_, and _ipoptions_ as derivate packet types. The sample specification of IP header from the paper is as shown below.
+
+`nybble := bit 4]`
+`short := bit 16]`
+`long := bit 32]`
+`ipaddress := byte 4]`
+`ipoptions := bytestring`
+
+`IP_PDU := {`
+    `nybble version;`
+    `nybble ihl;`
+    `byte tos;`
+    `short totallength;`
+    `short identification;`
+    `bit morefrags;`
+    `bit dontfrag;`
+    `bit unused;`
+    `bit frag_off[13];`
+    `byte ttl;`
+    `byte protocol;`
+    `short cksum;`
+    `ipaddress src;`
+    `ipaddress dest;`
+    `ipoptions options;`
+    `bytestring payload;`
+`} where {`
+    `version#value = 0x04;`
+    `options#numbytes = ihl#value * 4 - 20;`
+    `payload#numbytes = totallength#value - ihl#value * 4;`
+`}`
+
+version
+ihl
+tos
+totallength
+identification
+morefrags
+dontfrag
+unused
+frag_off 13]
+ttl
+protocol
+cksum
+src
+dest
+options
+payload
+
+
 
 For more details, see sections 2 and 3 of [PacketTypes].
 
