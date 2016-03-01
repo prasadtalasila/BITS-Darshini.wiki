@@ -36,3 +36,16 @@
 2) Define custom analyzers for Eth, IP and TCP [DONE]    
 3) UI branch cleanup [WIP]      
 4) Determine JSON object spec for AJAX calls [WIP]       
+
+###Week-5###
+####22.02.2016 to 28.02.2016####
+1) Multithreading architecture for analyzer cells.    
+
+
+###Week-6###
+####29.02.2016 to 04.03.2016####
+1) UML diagrams of package, class, seq for packet analysis, sequence for pipeline generation, sequence for termination.     
+2) REST API URLs with request and response      
+3) ER diagram        
+4) Performance results       
+5) API testing from client side       
