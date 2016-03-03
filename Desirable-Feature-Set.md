@@ -32,3 +32,7 @@ Significant chunk of the data is relational. It is probably better to come up wi
 2. Regression tests
 3. Function tests   
 4. Integration tests, especially for custom plug-ins
+
+***
+###User Interface###
+User interface must be extensively configurable and composable in two aspects: **parse graph generator** (configuration creation for the experiment) and **analysis viewer**. The analysis viewer can have custom views of tables / graphs or pre-built visualizations. The pre-built visualization is a great way to let the packet analyzer mimic the functionality of great many other tools, for example Wireshark.
