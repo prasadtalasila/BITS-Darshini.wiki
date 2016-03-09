@@ -2,7 +2,12 @@
 http://medici.pnl.gov/ (framework for data intensive analysis)   
 Pipeline used in ESB (https://developer.mulesoft.com/)      
 http://p4.org/ (language for specifying the parser configurations)   
-https://github.com/p4lang
+https://github.com/p4lang   
+
+See Spring Integration framework
+
+* http://projects.spring.io/spring-integration/   
+* https://github.com/spring-projects/spring-integration/tree/master/spring-integration-ip/src/main/java/org/springframework/integration/ip/tcp/serializer   
 
    
 ###Visualization###
