@@ -11,7 +11,7 @@ This is the first view for the application. The specific controller sensitive to
 
 Email and passwords entered by user are wrapped in an JSON object and sent as request-body. Corresponding credentials (or to be more specific, their hashes) are checked against database in the server. If the credentials are valid then status is set _success_ otherwise _failure_. If the status is set as _success_ then server also sends back a _loginHash_ which is a SHA-256 hash whose significance is known only to server. This hash is stored in localstorage for that browser-window and serves as the status of _logged in_. When this hash is cleared from this localstorage, user is considered logged out of the application.
 
-## Protocol Graph Validation - "/validate"
+## Protocol Graph Validation - "/session/validate"
 **RequestBody** - JSON object _{experimentId : int ; graph : JSON object}_     
 **ResponseBody** - JSON object _{experimentId : int ; session : [Session](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/java/com/bits/protocolanalyzer/analyzer/Session.java) ; validationStatus : boolean ; validationRemark : String}_    
 
@@ -23,7 +23,7 @@ This graph object is parsed in the server. If there is any misconfigured edge/no
 If the graph is validated, then a session will be created with corresponding cells configured and linked with each other. This session object will be set in ResponseBody along with corresponding _validationStatus_ and _validationRemark_.      
 
 
-## Pcap File Analysis - "/analyze"
+## Pcap File Analysis - "/session/analyze"
 **RequestBody** - JSON object (Same as that of **ResponseBody** for _/validate_ API)      
 **ResponseBody** - JSON object _{packetCount : long ; analysisStatus : boolean}_    
 
