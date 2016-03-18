@@ -4,12 +4,17 @@ This page lays out the API developed to achieve RESTful communication between fr
 ## Home - "/"
 This is the first view for the application. The specific controller sensitive to this URL returns the [index.html](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/webapp/WEB-INF/view/index.html) file. This view prompts the user to log in to the application.
 
+## Login - "/signup"
+**RequestBody** - JSON object _{email : String ; password : String}_     
+**ResponseBody** - JSON object _{status : String}_    
+
+Email and passwords entered by user are wrapped in an JSON object and sent as request-body. Corresponding credentials (or to be more specific, their hashes) are created in the server. If the credentials are unique and email is not already taken, then status is set _success_ otherwise _failure_.
 
 ## Login - "/signin"
 **RequestBody** - JSON object _{email : String ; password : String}_     
 **ResponseBody** - JSON object _{status : String ; loginHash : String}_    
 
-Email and passwords entered by user are wrapped in an JSON object and sent as request-body. Corresponding credentials (or to be more specific, their hashes) are checked against database in the server. If the credentials are valid then status is set _success_ otherwise _failure_. If the status is set as _success_ then server also sends back a _loginHash_ which is a SHA-256 hash whose significance is known only to server. This hash is stored in localstorage for that browser-window and serves as the status of _logged in_. When this hash is cleared from this localstorage, user is considered logged out of the application.
+Email and passwords entered by user are wrapped in an JSON object and sent as request-body. Corresponding credentials (or to be more specific, their hashes) are checked against database in the server. If the credentials are valid then status is set _success_ otherwise _failure_. If the status is set as _success_ then server also sends back a _loginHash_ which is a SHA-256 hash whose significance is known only to server. This hash is stored in Cookies for that browser-window and serves as the status of _logged in_. When this hash is cleared from Cookies, user is considered logged out of the application.
 
 ## Protocol Graph Validation - "/session/validate"
 **RequestBody** - JSON object _{experimentId : int ; graph : JSON object}_     
