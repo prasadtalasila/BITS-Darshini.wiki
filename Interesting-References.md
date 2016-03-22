@@ -11,6 +11,7 @@ See Spring Integration framework
 
    
 ###Visualization###
+ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
 FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)   
 Flow Inspector (https://github.com/webholics/flow-inspector)   
 Network Measurement Virtual Observatory (http://nm.vo.elte.hu/)   
