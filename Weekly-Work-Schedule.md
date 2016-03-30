@@ -37,15 +37,29 @@
 3) UI branch cleanup [WIP]      
 4) Determine JSON object spec for AJAX calls [WIP]       
 
-###Week-5###
+###Week-6###
 ####22.02.2016 to 28.02.2016####
 1) Multithreading architecture for analyzer cells.    
 
 
-###Week-6###
+###Week-7###
 ####29.02.2016 to 04.03.2016####
 1) UML diagrams of package, class, seq for packet analysis, sequence for pipeline generation, sequence for termination.     
 2) REST API URLs with request and response      
 3) ER diagram        
 4) Performance results       
 5) API testing from client side       
+
+###Week-8 To Week 12###
+####05.03.2016 to 29.03.2016####
+1) Code refactoring          
+2) Search on elasticsearch Elasticsearch      
+3) Solving bugs and issues about multithreading, deployment     
+4) Performance baselining (Java, SQL, elasticsearch)      
+
+
+###Week-13###
+####30.03.2016 to 05-04-2016####
+1) Transition to Elasticsearch and and performance baselining        
+2) wiki page for deployment procedure         
+3) Elasticsearch storage research        
