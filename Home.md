@@ -46,12 +46,15 @@ Before you can deploy the war file for this application on Tomcat, you have to c
 ### Directory Structure
 * **CATALINA_HOME** - By default, this environmental variable will be set to point to the **```/usr/share/tomcat7/```** directory. This directory contains the bin folder among other folders which holds all the tomcat related scripts, most important of which is _catalina.sh_ script. This scripts starts Tomcat and runs applications within it.
 
-* **CATALINA_BASE** - Although there is no default value for this environmental variable, it should point to the directory which contains folders like **conf, webapps, logs, server** etc. If you have installed Tomcat via apt-get then you can find these folders in **```/var/lib/tomcat7** directory.
+* **CATALINA_BASE** - Although there is no default value for this environmental variable, it should point to the directory which contains folders like **conf, webapps, logs, server** etc. If you have installed Tomcat via apt-get then you can find these folders in **```/var/lib/tomcat7```** directory.
 
 ### Roles and User Credentials
 
-To access manager webapp through browser or deploy applications with command line tools, one has to define appropriate **manager-roles** in the _tomcat-users.xml_ file present in **$CATALINA_BASE/conf/** directory. Some example roles and user credentials are mentioned below - 
+To access manager webapp through browser or deploy applications with command line tools, one has to define appropriate **manager-roles** in the _tomcat-users.xml_ file present in **```$CATALINA_BASE/conf/```** directory. Some example roles and user credentials are mentioned below - 
 
-```bash
-
+```xml
+<role rolename="manager-gui"/>
+<role rolename="manager-script"/>
+<user username="admin" password="admin" roles="manager-gui" /> 
+<user username="adminscript" password="adminscript" roles="manager-script" />
 ```
