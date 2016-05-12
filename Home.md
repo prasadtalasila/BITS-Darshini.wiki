@@ -58,3 +58,29 @@ To access manager webapp through browser or deploy applications with command lin
 <user username="admin" password="admin" roles="manager-gui" /> 
 <user username="adminscript" password="adminscript" roles="manager-script" />
 ```
+
+Now one can deploy application war files through either text/command line interface or Manager web-app. For this particular application, only one more step of configuring elasticsearch server is remaining before you can deploy it on Tomcat server. Check out the next section for it.
+
+### Elasticsearch Properties Configuration
+
+Spring servlet starts an integrated Elasticsearch server instance when at the time of application loading. Elasticsearch server is being configured (as of now) by reading its configuration properties from [elasticsearch.properties](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/resources/META-INF/elasticsearch.properties) file. Elasticsearch needs two directories for storing data and logs respectively. Paths to those directories are specified in ```elasticsearch.path.data``` and ```elasticsearch.path.logs``` properties. Currently they point to a ```tmp``` directory where everyone has write access. But you should change the path to point to appropriate directory where only **system user _tomcat7_** has write permission. Make the appropriate changes and save the file.
+
+Once properties are configured, rebuild the project with Maven. Now the application is ready to be deployed to Tomcat.
+
+### Deployment
+
+WAR file deployment on Tomcat can be achieved in two ways - 
+
+#### Command line - Curl
+```bash
+curl --upload-file /path/to/war/file/protocolanalyzer-1.0-SNAPSHOT.war "http://adminscript:adminscript@localhost:8080/manager/text/deploy?path=/protocolanalyzer&update=true"
+```
+
+where ```/path/to/war/file``` should be replaced appropriately. Be careful to provide appropriate user credentials for the role of **manager-script**.
+
+#### Manager Webapp
+
+Open manager webapp from browser by hitting following URL - 
+```
+http://localhost:8080/manager/
+```
