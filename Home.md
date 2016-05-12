@@ -63,7 +63,7 @@ Now one can deploy application war files through either text/command line interf
 
 ### Elasticsearch Properties Configuration
 
-Spring servlet starts an integrated Elasticsearch server instance when at the time of application loading. Elasticsearch server is being configured (as of now) by reading its configuration properties from [elasticsearch.properties](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/resources/META-INF/elasticsearch.properties) file. Elasticsearch needs two directories for storing data and logs respectively. Paths to those directories are specified in ```elasticsearch.path.data``` and ```elasticsearch.path.logs``` properties. Currently they point to a ```tmp``` directory where everyone has write access. But you should change the path to point to appropriate directory where only **system user _tomcat7_** has write permission. Make the appropriate changes and save the file.
+Spring servlet starts an integrated Elasticsearch server instance at the time of application loading. Elasticsearch server is being configured (as of now) by reading its configuration properties from [elasticsearch.properties](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/resources/META-INF/elasticsearch.properties) file. Elasticsearch needs two directories for storing data and logs respectively. Paths to those directories are specified in ```elasticsearch.path.data``` and ```elasticsearch.path.logs``` properties. Currently they point to a ```tmp``` directory where everyone has write access. But you should change the path to point to appropriate directory where only **system user _tomcat7_** has write permission. Make the appropriate changes and save the file.
 
 Once properties are configured, rebuild the project with Maven. Now the application is ready to be deployed to Tomcat.
 
@@ -84,3 +84,13 @@ Open manager webapp from browser by hitting following URL -
 ```
 http://localhost:8080/manager/
 ```
+(You will have to provide appropriate user credentials saved in tomcat-users.xml file for the role of **manager-gui**)
+
+In the manger webapp you can specify the context path (e.g. _/protocolanalyzer_) and upload a WAR file to be deployed.
+
+#### Debugging and Status Checking
+If all the steps mentioned above are carefully followed then the deployment should succeed. However in case of any failures or errors one can look at the log files present in - 
+```bash
+/var/lib/tomcat7/logs/
+```
+directory. Server-wide logs are stored in ```catalina.<DATE>.log``` file. Host-wide (e.g. localhost applications) logs are stored in ```localhost.<DATE>.log``` file. One or the other log file will lead you to the root cause of the error.
