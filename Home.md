@@ -4,7 +4,7 @@ This page serves as a landing page for the wiki and provides information about h
 
 # Build
 
-This is a Maven application and hence can be built with maven.
+This is a Maven application and hence can be built with maven. Make sure you have Maven installed on you system.
 
 ## Command line
 
@@ -14,7 +14,7 @@ From the root directory of the application (where pom.xml file is present) type 
 mvn package
 ```
 
-For the very first time, it can take a few minutes where it has to download the transitive cover of the dependencies mentioned in pom.xml file.
+For the very first time, it can take a few minutes where it has to download the transitive cover of the dependencies mentioned in pom.xml file. Subsequent builds should be faster.
 
 You can even make a clean build in subsequent times by following command - 
 ```bash
@@ -63,9 +63,9 @@ Now one can deploy application war files through either text/command line interf
 
 ### Elasticsearch Properties Configuration
 
-Spring servlet starts an integrated Elasticsearch server instance at the time of application loading. Elasticsearch server is being configured (as of now) by reading its configuration properties from [elasticsearch.properties](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/resources/META-INF/elasticsearch.properties) file. Elasticsearch needs two directories for storing data and logs respectively. Paths to those directories are specified in ```elasticsearch.path.data``` and ```elasticsearch.path.logs``` properties. Currently they point to a ```tmp``` directory where everyone has write access. But you should change the path to point to appropriate directory where only **system user _tomcat7_** has write permission. Make the appropriate changes and save the file.
+Spring servlet starts an integrated Elasticsearch server instance at the time of application loading. Elasticsearch server is being configured (as of now) by reading its configuration properties from [elasticsearch.properties](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/src/main/resources/META-INF/elasticsearch.properties) file. Elasticsearch needs two directories for storing data and logs respectively. Paths to those directories are specified in ```elasticsearch.path.data``` and ```elasticsearch.path.logs``` properties. Currently they point to a ```tmp``` directory where everyone has write access. But you should change the path to point to appropriate directory where only **system user "tomcat7"** has write permissions. Make the appropriate changes and save the file.
 
-Once properties are configured, rebuild the project with Maven. Now the application is ready to be deployed to Tomcat.
+Once properties are configured, rebuild the project with Maven. Now the application is ready to be deployed on Tomcat.
 
 ### Deployment
 
@@ -87,6 +87,11 @@ http://localhost:8080/manager/
 (You will have to provide appropriate user credentials saved in tomcat-users.xml file for the role of **manager-gui**)
 
 In the manger webapp you can specify the context path (e.g. _/protocolanalyzer_) and upload a WAR file to be deployed.
+
+After a successful deployment, the application can be accessed on following URL - 
+```
+http://localhost:8080/protocolanalyzer/
+```
 
 #### Debugging and Status Checking
 If all the steps mentioned above are carefully followed then the deployment should succeed. However in case of any failures or errors one can look at the log files present in - 
