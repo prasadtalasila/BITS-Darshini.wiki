@@ -50,13 +50,13 @@ Before you can deploy the war file for this application on Tomcat, you have to c
 
 ### Roles and User Credentials
 
-To access manager webapp through browser or deploy applications with command line tools, one has to define appropriate **manager-roles** in the _tomcat-users.xml_ file present in **```$CATALINA_BASE/conf/```** directory. Some example roles and user credentials are mentioned below - 
+To access manager webapp through browser or deploy applications with command line tools, one has to define appropriate **manager-roles** in the _tomcat-users.xml_ file present in **```/var/lib/tomcat7/conf/```** directory. Some example roles and user credentials are mentioned below - 
 
 ```xml
 <role rolename="manager-gui"/>
 <role rolename="manager-script"/>
 <user username="admin" password="admin" roles="manager-gui" /> 
-<user username="adminscript" password="adminscript" roles="manager-script" />
+<user username="adminscript" password="passwordscript" roles="manager-script" />
 ```
 
 Now one can deploy application war files through either text/command line interface or Manager web-app. For this particular application, only one more step of configuring elasticsearch server is remaining before you can deploy it on Tomcat server. Check out the next section for it.
@@ -69,6 +69,66 @@ Once properties are configured, rebuild the project with Maven. Now the applicat
 
 ### Deployment
 
+#### Maven tomcat7 plugin
+
+Since manual deployment is error-prone, it is advised that user should use a tomcat plugin (to whatever application that is handling this project. E.g. Jenkins or Maven) for hassle-free deployment. Maven **tomcat7** plugin is one such excellent contender.
+
+First make sure tomcat is running by running following command - 
+```bash
+sudo service tomcat7 status
+```
+
+If not then - 
+```bash
+sudo service tomcat7 start
+```
+
+Discover Maven-home by typing - 
+```bash
+mvn --version
+```
+where it will show the Maven home path in the first line of the output. 
+
+Go to ```<Maven-Home>/conf/``` directory and open **settings.xml** file for writing (root owned file!). Find the section for _servers_ tagged with ```<servers>``` tag. An example ```<server>``` tag will be given. After the comment line, add following xml configuration - 
+```xml
+<server>
+    <id>TomcatServer</id>
+    <username>adminscript</username>
+    <password>passwordscript</password>
+</server>
+```
+where the user credentials provided must match with those for the role of **manager-script** role in _tomcat-users.xml_ file. If you wish to change server id, then the corresponding change must be reflected [here as well](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/pom.xml#L134).
+Save this file.
+
+Then make sure you are in the root folder for this project (where pom.xml file resides) and type in terminal - 
+```bash
+mvn tomcat7:deploy
+```
+
+The application should get deployed on the url - 
+```
+http://localhost:8080/protocolanalyzer/
+```
+
+**NOTE** - For the first time everything should work by following the instructions above. After subsequent builds with maven, one has to run - 
+```bash
+mvn tomcat7:redeploy
+sudo service tomcat7 restart
+```
+to successfully _redeploy_ the application on the server.
+
+#### Debugging and Status Checking
+If all the steps mentioned above are carefully followed then the deployment should succeed. However in case of any failures or errors one can look at the log files present in - 
+```bash
+/var/lib/tomcat7/logs/
+```
+directory. Server-wide logs are stored in ```catalina.<DATE>.log``` file. Host-wide (e.g. localhost applications) logs are stored in ```localhost.<DATE>.log``` file. One or the other log file will lead you to the root cause of the error.
+
+## Appendix - Manual Deployment on Tomcat7
+
+<font color="red">**Note that manual deployment of WAR file on Tomcat is fraught with difficulties and errors. You are strongly advised to use other approaches (like maven-tomcat7 plugin) for deployment. Only in case of failure in former case, you should turn to this guide.**</font>
+
+Out of many approaches for manually deploying a WAR file, following is the simplest and least error-prone.
 WAR file deployment on Tomcat can be achieved in two ways - 
 
 #### Command line - Curl
@@ -92,10 +152,3 @@ After a successful deployment, the application can be accessed on following URL 
 ```
 http://localhost:8080/protocolanalyzer/
 ```
-
-#### Debugging and Status Checking
-If all the steps mentioned above are carefully followed then the deployment should succeed. However in case of any failures or errors one can look at the log files present in - 
-```bash
-/var/lib/tomcat7/logs/
-```
-directory. Server-wide logs are stored in ```catalina.<DATE>.log``` file. Host-wide (e.g. localhost applications) logs are stored in ```localhost.<DATE>.log``` file. One or the other log file will lead you to the root cause of the error.
