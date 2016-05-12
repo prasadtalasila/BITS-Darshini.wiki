@@ -29,5 +29,4 @@
 + [Design Patterns](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Patterns)   
 + [Integration of jnetPcap](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Integration-of-jnetPcap-into-Packet-Analyzer)   
 + [Coding Style](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Coding-Style)   
-+ [Interesting References](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Interesting-References)
-+ [Tomcat] (https://github.com/prasadtalasila/PacketAnalyzer/wiki/Deploying-on-Tomcat-7.x)   
++ [Interesting References](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Interesting-References)  
