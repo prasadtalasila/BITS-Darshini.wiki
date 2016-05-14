@@ -124,7 +124,7 @@ If all the steps mentioned above are carefully followed then the deployment shou
 ```
 directory. Server-wide logs are stored in ```catalina.<DATE>.log``` file. Host-wide (e.g. localhost applications) logs are stored in ```localhost.<DATE>.log``` file. One or the other log file will lead you to the root cause of the error.
 
-## Appendix - Manual Deployment on Tomcat7
+## Appendix A - Manual Deployment on Tomcat7
 
 <font color="red">**Note that manual deployment of WAR file on Tomcat is fraught with difficulties and errors. You are strongly advised to use other approaches (like maven-tomcat7 plugin) for deployment. Only in case of failure in former case, you should turn to this guide.**</font>
 
@@ -152,3 +152,16 @@ After a successful deployment, the application can be accessed on following URL 
 ```
 http://localhost:8080/protocolanalyzer/
 ```
+
+## Appendix B - Tomcat7 Java Heap Space Exceeded Issue
+
+When Tomcat is run as a service, by default it is configured to run with very little java space (128MB to be precise! Check out **JAVA_OPTS** in /etc/default/tomcat7 file..)
+
+If for the large pcap files, your experiment is throwing out of memory (or java heap space error) then you can increase the default threshold by overriding it. **Don't alter the aforementioned file directly.** The recommended way to override tomcat default configurations is as follows - 
+
+* Open a file named **setenv.sh** in ```$CATALINA_HOME/bin/``` directory (```$CATALINA_HOME``` would usually be ```/usr/share/tomcat7```)
+* Add the line similar to the following - 
+```bash
+CATALINA_OPTS="$CATALINA_OPTS -server -Xms512m -Xmx2048m"
+```
+where "Xmx" is the maximum amount of memory you want to grant to Tomcat. Make sure whatever number you fill in, your hardware is capable of supporting it (accounting for other processes running as well)
