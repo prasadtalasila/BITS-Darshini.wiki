@@ -59,7 +59,9 @@ To access manager webapp through browser or deploy applications with command lin
 <user username="adminscript" password="passwordscript" roles="manager-script" />
 ```
 
-Now one can deploy application war files through either text/command line interface or Manager web-app. For this particular application, only one more step of configuring elasticsearch server is remaining before you can deploy it on Tomcat server. Check out the next section for it.
+Now one can deploy application war files through either text/command line interface or Manager web-app. Of course if you want to fine-tune Tomcat further, you can refer to [official Tomcat7 documentation](https://tomcat.apache.org/tomcat-7.0-doc/index.html). One such useful configuration is mentioned on this page (See [Appendix B](https://github.com/prasadtalasila/PacketAnalyzer/wiki#appendix-b---tomcat7-java-heap-space-exceeded-issue)) for avoiding out of memory issue.
+
+For this particular application, only one more step of configuring elasticsearch server is remaining before you can deploy it on Tomcat server. Check out the next section for it.
 
 ### Elasticsearch Properties Configuration
 
