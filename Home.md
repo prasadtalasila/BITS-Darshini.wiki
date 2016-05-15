@@ -124,7 +124,7 @@ If all the steps mentioned above are carefully followed then the deployment shou
 ```bash
 /var/lib/tomcat7/logs/
 ```
-directory. Server-wide logs are stored in ```catalina.<DATE>.log``` file. Host-wide (e.g. localhost applications) logs are stored in ```localhost.<DATE>.log``` file. One or the other log file will lead you to the root cause of the error.
+directory. Server-wide logs are stored in ```catalina.<DATE>.log``` file. Host-wide (e.g. localhost applications) logs are stored in ```localhost.<DATE>.log``` file. INFO logs will be present in **packetanalyzer.log** file. One or the other log file will lead you to the root cause of the error.
 
 ## Appendix A - Manual Deployment on Tomcat7
 
