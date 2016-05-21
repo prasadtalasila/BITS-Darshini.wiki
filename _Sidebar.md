@@ -14,7 +14,7 @@
 + [Desirable Feature Set](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Desirable-Feature-Set)   
 + [Software Architecture Overview](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Software-Architecture-Overview)   
 + [Front End Design Document](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Front-End-Design)
-+ [Motivation for Architecture [Not-Finalized]](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Motivation-for-Architecture-%5BNot-Finalized%5D)   
++ [Architecture and Analogies](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Architecture-and-Analogies)   
 + [Analyzer Architecture](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Analyzer-Architecture)   
 + [Configuration Format](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Configuration-Format)   
 + [Design Summary](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Summary)   
