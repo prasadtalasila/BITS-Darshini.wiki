@@ -1,6 +1,6 @@
 ### Architecture
 
-This application employs **Pipes and Filters** architecture. In a pipes and filters architecture, data stream or data chunks flow through one or more pipes. Entities known as filters are attached to these pipes at different stages. Filters capture the relevant portion of the data which could be a segment in the stream of data, specific data chunks or even part of those data chunks. This captured data is then analyzed by the corresponding filter.
+This application follows **Pipes and Filters** architecture. In a pipes and filters architecture, data stream or data chunks flow through one or more pipes. Entities known as filters are attached to these pipes at different stages. Filters capture the relevant portion of the data which could be a segment in the stream of data, specific data chunks or even part of those data chunks. This captured data is then analyzed by the corresponding filter.
 
 ### Compilers and Assembly Line
 Motivation for utilization of this architecture in our application is mainly drawn from two scenarios. The first scenario is that of the workflow of a standard compiler. Compilers also utilize pipes and filters approach where the filters perform lexical analysis, parsing, semantic analysis and code generation. Thus at each stage, different analysis is performed on the data with different filters. However, we should note that this analogy is not a complete representation of this application since each filter in this example may concern itself with the whole or parts of data. That doesn't happen in this application.
