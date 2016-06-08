@@ -99,7 +99,7 @@ Go to ```<Maven-Home>/conf/``` directory and open **settings.xml** file for writ
     <password>passwordscript</password>
 </server>
 ```
-where the user credentials provided must match with those for the role of **manager-script** role in _tomcat-users.xml_ file. If you wish to change server id, then the corresponding change must be reflected [here as well](https://github.com/prasadtalasila/PacketAnalyzer/blob/backend/pom.xml#L134).
+where the user credentials provided must match with those for the role of **manager-script** role in _tomcat-users.xml_ file. If you wish to change server id, then the corresponding change must be reflected [here as well](https://github.com/prasadtalasila/PacketAnalyzer/blob/master/pom.xml#L134).
 Save this file.
 
 Then make sure you are in the root folder for this project (where pom.xml file resides) and type in terminal - 
