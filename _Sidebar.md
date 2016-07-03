@@ -1,4 +1,4 @@
-[Home](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
+[Installation Instructions](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
    
 ###Project Timeline###
 + [Weekly Work Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Weekly-Work-Schedule)   
