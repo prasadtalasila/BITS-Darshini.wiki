@@ -1,4 +1,4 @@
-Welcome to the PacketAnalyzer wiki!
+Welcome to the BITS Darshini wiki!
 
 This page serves as a landing page for the wiki and provides information about how to build and deploy the application. For more information about the components of this application, please check other wiki pages.
 
