@@ -36,6 +36,16 @@ It is meaningful for analysis tables to have higher privilege level than the ana
 ###Users###
 Users of Web app shall have a graded security model using privilege levels. A user of given privilege level can only access analysis tables of a that privilege level or lower.
 
+###Plugin Approach###
+All the custom plug-ins can be dynamically loaded into the application at run-time. The protocol developers can develop the plug-ins using [P4toJava](https://github.com/prasadtalasila/P4toJava) and load them into the application. By forcing new custom analyzers to behave as plugins, we can control their access to resources like file operations and DB access. Plugin approach is suitable for our application because of two reasons - 
+
+1. If analyzers are implemented as plugins then we can enforce security policies on them which will make it impossible for them to execute any action outside of those policies. (See - [Java Policy](https://docs.oracle.com/javase/7/docs/api/java/security/Policy.html)). This adds to the application security.
+2. Analyzers don't need to have disk/DB access anyway. The input parsing is already being performed by core code. Output of analyzers is also not pushed directly to DB but passes through an intermediate layer of optimized DB write code. Thus analyzer behavior is compliant to a plugin definition.
+
+For implementing plugin loading, see - 
+1. [Adding Plugins to a Java Application](http://www.javaranch.com/journal/200607/Plugins.html)
+2. [Java Plugin Framework](http://jpf.sourceforge.net/)
+
 
 ###Spring Security Framework###
 Spring security framework can be used to secure the web application. A way needs to be found to utilize the spring security framework to limit the capabilities of analyzers. If we can't do that in Spring Framework, we can always default to Java security framework and its' permissions / policies.   
