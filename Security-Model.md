@@ -43,7 +43,8 @@ All the custom plug-ins can be dynamically loaded into the application at run-ti
 2. Analyzers don't need to have disk/DB access anyway. The input parsing is already being performed by core code. Output of analyzers is also not pushed directly to DB but passes through an intermediate layer of optimized DB write code. Thus analyzer behavior is compliant to a plugin definition.
 
 For implementing plugin loading, see - 
-1. [Adding Plugins to a Java Application](http://www.javaranch.com/journal/200607/Plugins.html)
+
+1. [Adding Plugins to a Java Application](http://www.javaranch.com/journal/200607/Plugins.html)    
 2. [Java Plugin Framework](http://jpf.sourceforge.net/)
 
 
