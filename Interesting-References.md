@@ -39,3 +39,8 @@ http://db-engines.com/en/ranking
 ###Testing###
 [Apache JMeter](http://jmeter.apache.org/index.html)    
 [Grinder](http://grinder.sourceforge.net/)
+
+###protocol graph manager###
+[RedHat jBoss BPM Suite](http://developers.redhat.com/products/bpmsuite/overview/)    
+[RedHat jBoss BRM Suite](http://developers.redhat.com/products/brms/get-started/)    
+[Drools - Java Rule Engine](http://www.drools.org/)    
