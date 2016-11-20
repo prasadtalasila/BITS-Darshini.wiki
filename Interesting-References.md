@@ -55,4 +55,5 @@ http://db-engines.com/en/ranking
 ###protocol graph manager###
 [RedHat jBoss BPM Suite](http://developers.redhat.com/products/bpmsuite/overview/)    
 [RedHat jBoss BRM Suite](http://developers.redhat.com/products/brms/get-started/)    
-[Drools - Java Rule Engine](http://www.drools.org/)    
+Drools - Java Rule Engine - [website](http://www.drools.org/), [GitHub](https://github.com/droolsjbpm/drools)    
+[List of Java Rules Engines](https://java-source.net/open-source/rule-engines)    
