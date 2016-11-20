@@ -57,3 +57,7 @@ http://db-engines.com/en/ranking
 [RedHat jBoss BRM Suite](http://developers.redhat.com/products/brms/get-started/)    
 Drools - Java Rule Engine - [website](http://www.drools.org/), [GitHub](https://github.com/droolsjbpm/drools)    
 [List of Java Rules Engines](https://java-source.net/open-source/rule-engines)    
+
+
+###Generic References###
+[List of open source Java tools / libraries](https://java-source.net/)    
