@@ -20,7 +20,7 @@ REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-framewo
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
 [GCViewer](http://www.tagtraum.com/gcviewer.html)    
 [Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
-
+[JAMon](http://jamonapi.sourceforge.net/)    
    
 ###Visualization###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
