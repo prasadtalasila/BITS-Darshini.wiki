@@ -9,6 +9,18 @@ See Spring Integration framework
 * http://projects.spring.io/spring-integration/   
 * https://github.com/spring-projects/spring-integration/tree/master/spring-integration-ip/src/main/java/org/springframework/integration/ip/tcp/serializer   
 
+
+###REST API###
+Best is the [Jersey](https://jersey.java.net/); see Jersey doc - [1](https://docs.oracle.com/cd/E19776-01/820-4867/index.html), [2](http://www.vogella.com/tutorials/REST/article.html)    
+REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-frameworks-for-creating.html), [2](http://www.gajotres.net/best-available-java-restful-micro-frameworks/), [3](https://www.tutorialspoint.com/restful/index.htm)    
+[Spark](http://sparkjava.com/)    
+
+###Application Profiling###
+[Brief comparison](https://blog.idrsolutions.com/2014/06/java-performance-tuning-tools/)    
+VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
+[GCViewer](http://www.tagtraum.com/gcviewer.html)    
+[Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
+
    
 ###Visualization###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
