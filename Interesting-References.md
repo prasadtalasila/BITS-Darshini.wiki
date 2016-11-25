@@ -53,6 +53,11 @@ http://db-engines.com/en/ranking
 [Grinder](http://grinder.sourceforge.net/)
 
 ###protocol graph manager###
+[Gojs](http://gojs.net/latest/index.html) - Interactive JS diagrams in HTML; the [statechart](http://gojs.net/latest/samples/stateChart.html) representation is likely to be useful.    
+mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.github.io/mxgraph/)    
+[draw.io](https://github.com/jgraph/draw.io) - an open-source servlets web application that uses mxgraph    
+[Jgraphx](https://github.com/jgraph/jgraphx) - server-side equivalent of mxgraph; integrates tightly with mxgraph    
+[Comparison of diagramming libraries](http://modeling-languages.com/javascript-drawing-libraries-diagrams/)    
 [RedHat jBoss BPM Suite](http://developers.redhat.com/products/bpmsuite/overview/)    
 [RedHat jBoss BRM Suite](http://developers.redhat.com/products/brms/get-started/)    
 Drools - Java Rule Engine - [website](http://www.drools.org/), [GitHub](https://github.com/droolsjbpm/drools)    
