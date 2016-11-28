@@ -18,7 +18,7 @@ See Spring Integration framework
 [RFC5054](https://tools.ietf.org/html/rfc5054) - Using the Secure Remote Password (SRP) Protocol for TLS Authentication    
 Also see chapter 14 of Cyptography Engineering, Bruce Schneier et al., 2010.    
 Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io/sjcl/), [github](https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
-
+[GNU Crypto](http://www.gnu.org/software/gnu-crypto/) - A JAVA cryptographic library    
 
 
 ###REST API###
