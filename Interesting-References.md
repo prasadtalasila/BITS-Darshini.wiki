@@ -10,6 +10,17 @@ See Spring Integration framework
 * https://github.com/spring-projects/spring-integration/tree/master/spring-integration-ip/src/main/java/org/springframework/integration/ip/tcp/serializer   
 
 
+
+###Security###
+[crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
+[node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
+[Secure Remote Password](http://srp.stanford.edu/) - key negotiation from password, SRP6a is the latest version    
+[RFC5054](https://tools.ietf.org/html/rfc5054) - Using the Secure Remote Password (SRP) Protocol for TLS Authentication    
+Also see chapter 14 of Cyptography Engineering, Bruce Schneier et al., 2010.    
+Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io/sjcl/), [github](https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
+
+
+
 ###REST API###
 Best is the [Jersey](https://jersey.java.net/); see Jersey doc - [1](https://docs.oracle.com/cd/E19776-01/820-4867/index.html), [2](http://www.vogella.com/tutorials/REST/article.html)    
 REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-frameworks-for-creating.html), [2](http://www.gajotres.net/best-available-java-restful-micro-frameworks/), [3](https://www.tutorialspoint.com/restful/index.htm)    
