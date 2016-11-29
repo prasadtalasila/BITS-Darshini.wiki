@@ -15,6 +15,7 @@ See Spring Integration framework
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 [libsodium](https://www.gitbook.com/book/jedisct1/libsodium/details) - updated implmentation of NaCl.    
+libsodium - [doc](https://download.libsodium.org/doc/)    
 [Secure Remote Password](http://srp.stanford.edu/) - key negotiation from password, SRP6a is the latest version    
 [RFC5054](https://tools.ietf.org/html/rfc5054) - Using the Secure Remote Password (SRP) Protocol for TLS Authentication    
 Also see chapter 14 of Cyptography Engineering, Bruce Schneier et al., 2010.    
