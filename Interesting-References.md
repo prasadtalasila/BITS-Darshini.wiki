@@ -14,11 +14,14 @@ See Spring Integration framework
 ###Security###
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
+[libsodium](https://www.gitbook.com/book/jedisct1/libsodium/details) - updated implmentation of NaCl.    
 [Secure Remote Password](http://srp.stanford.edu/) - key negotiation from password, SRP6a is the latest version    
 [RFC5054](https://tools.ietf.org/html/rfc5054) - Using the Secure Remote Password (SRP) Protocol for TLS Authentication    
 Also see chapter 14 of Cyptography Engineering, Bruce Schneier et al., 2010.    
 Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io/sjcl/), [github](https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
 [GNU Crypto](http://www.gnu.org/software/gnu-crypto/) - A JAVA cryptographic library    
+[Nimbus SRP](http://connect2id.com/products/nimbus-srp) - SRP implementation in Java and Javascript    
+Recommended ciphers and configuration for popular web servers - [Cypher List](https://cipherli.st/), [SSL Labs](https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices#23-use-secure-cipher-suites), [OWASP](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet), [stackoverflow](http://security.stackexchange.com/questions/76993/now-that-it-is-2015-what-ssl-tls-cipher-suites-should-be-used-in-a-high-securit), [Mozilla](https://wiki.mozilla.org/Security/Server_Side_TLS#Recommended_configurations)    
 
 
 ###REST API###
