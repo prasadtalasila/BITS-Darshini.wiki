@@ -23,6 +23,9 @@ Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io
 [GNU Crypto](http://www.gnu.org/software/gnu-crypto/) - A JAVA cryptographic library    
 [Nimbus SRP](http://connect2id.com/products/nimbus-srp) - SRP implementation in Java and Javascript    
 Recommended ciphers and configuration for popular web servers - [Cypher List](https://cipherli.st/), [SSL Labs](https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices#23-use-secure-cipher-suites), [OWASP](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet), [stackoverflow](http://security.stackexchange.com/questions/76993/now-that-it-is-2015-what-ssl-tls-cipher-suites-should-be-used-in-a-high-securit), [Mozilla](https://wiki.mozilla.org/Security/Server_Side_TLS#Recommended_configurations)    
+Use [Spring Security Framework](http://projects.spring.io/spring-security/) for security needs    
+https://dzone.com/articles/simple-attribute-based-access-control-with-spring    
+http://www.ai-lab.it/armando/pub/ABACAPI.pdf    
 
 
 ###REST API###
