@@ -28,3 +28,24 @@ Later:
 **NOTES:**
 	
 * PcapAnalyzer and PacketWrapper depend on pCap4j.
+
+##Client-Side
+**ISSUES:**
+
+* ~~Refactor Authentication code in main.js~~ [#4b1d8cb](https://github.com/prasadtalasila/BITS-Darshini/commit/4b1d8cb3cc9d642669590350bcac89b4876a5694)
+* ~~Base-view to handle common events across multiple views~~ [#2fdf4cf](https://github.com/prasadtalasila/BITS-Darshini/commit/2fdf4cff84f4d4644cc88e317b67c023a4216f2f)
+* Proper error handling including invalid urls (login, elasticsearch error, p4 validation error).
+* Redesign the UI
+  * `Load Experiment` should load previous experiments. This might also include sharing work with other users.
+  * Highlight the packets selected, and display the details in an accordian format for multiple protocols
+  * Other components with an intuitive menu, logged user details, skins etc.
+  * Tests
+  * ~~Code editor to added p4 graphs~~ [#6990c14](https://github.com/prasadtalasila/BITS-Darshini/commit/6990c1449a19e0658fc3f067bf2654b18acf021e)
+* Modularize repetitive functions/events. Increase the code-climate GPA.
+* Verify graph-validation function in config-playground-view.js and separate the validation logic into a separate module.
+* Put all persistence code in separate module and decouple from the rest of the code base.
+* Minimize package dependencies. Include a package manager for front-end, probably bower.
+* Minor Issues:
+  * login-view.js, 21: HTTP method to GET
+  * experiment-view.js: attachBtn and its function
+  * Match html element names with event classes.
