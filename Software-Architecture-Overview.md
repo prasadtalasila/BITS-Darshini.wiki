@@ -1,3 +1,6 @@
+**NOTE:-** This wiki page is outdated. Please see the [technical report](https://www.dropbox.com/s/2h28g560wd2uqfh/packet_analyzer.pdf?dl=1) for the latest description of the software architecture.
+
+
 # Overview of Modules
 
 ## Input
