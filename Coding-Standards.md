@@ -21,3 +21,4 @@ Before each commit, a committer runs all three above mentioned tools on the code
 1. JB Rainsberger - [An introduction to Agile Software Development](https://www.youtube.com/watch?v=oT-5eIsRixA), [Economics of Software Design](https://www.youtube.com/watch?v=7HecgbghFTk)    
 1. CD in Java - [Tool review](http://continuousdev.com/2015/08/checkstyle-vs-pmd-vs-findbugs/)    
 1. [java-source](https://java-source.net/) -- Open Source Software Tools in Java
+1. [CI best practices check list - Piotr Oktaba](http://continuousdev.com/2015/07/continuous-integration-best-practices-checklist/)    
