@@ -5,7 +5,8 @@ Adherence to the following coding standards would be good.
 1. Adherence to java script coding standards as prescribed by Java Script : The Good Parts, [Douglas Crockford](http://javascript.crockford.com/)    
 Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) on the code-base and fixes all the error and warning messages.
 1. Adherence to java coding standards as prescribed by [PMD](https://pmd.github.io/), [CheckStyle](http://checkstyle.sourceforge.net/) and [FindBugs](http://findbugs.sourceforge.net/demo.html)    
-Before each commit, a committer runs all three above mentioned tools on the code-base and fixes all the error and warning messages.
+Before each commit, a committer runs all three above mentioned tools on the code-base and fixes all the error and warning messages.   
+All of the above tools are part of [Codacy](https://www.codacy.com) online service. Include the same in the GitHub project.
 1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
 1. An issue reported should have a detailed bug report that can help replicate the problem.
 
