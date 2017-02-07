@@ -1,0 +1,23 @@
+Adherence to the following coding standards would be good.
+
+1. What counts finally are the **Tested Features in Use**. 
+1. Three values of any software are: features, simple design and feedback. Testing is the only way to simplify the design. So consider improvement in all the three values.    
+1. Adherence to java script coding standards as prescribed by Java Script : The Good Parts, [Douglas Crockford](http://javascript.crockford.com/)    
+Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) on the code-base and fixes all the error and warning messages.
+1. Adherence to java coding standards as prescribed by [PMD](https://pmd.github.io/), [CheckStyle](http://checkstyle.sourceforge.net/) and [FindBugs](http://findbugs.sourceforge.net/demo.html)    
+Before each commit, a committer runs all three above mentioned tools on the code-base and fixes all the error and warning messages.
+1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
+1. An issue reported should have a detailed bug report that can help replicate the problem.
+
+####References####
+
+1. [RTF : A Metric Leading to Agility](http://ronjeffries.com/xprog/articles/jatrtsmetric/), Ron Jeffries.
+1. [Measuring Agile Projects Using Running Tested Features Metrics](https://www.scrumalliance.org/community/articles/2016/august/measuring-agile-projects-using-running-tested-feat), Priyanjana Deb and Abhik Datta
+1. [The Joel Test: 12 steps to Better Code](http://www.joelonsoftware.com/articles/fog0000000043.html), Joel Spolsky    
+1. [Twelve-factor apps](https://12factor.net/)    
+1. [Agile Manifesto](http://agilemanifesto.org/principles.html)    
+1. [Software project best practices checklist](https://kkovacs.eu/software-project-best-practices-checklist), Kristóf KOVÁCS
+1. Development process - [Mike Perks @ IBM](http://www.ibm.com/developerworks/websphere/library/techarticles/0306_perks/perks2.html)     
+1. JB Rainsberger - [An introduction to Agile Software Development](https://www.youtube.com/watch?v=oT-5eIsRixA), [Economics of Software Design](https://www.youtube.com/watch?v=7HecgbghFTk)    
+1. CD in Java - [Tool review](http://continuousdev.com/2015/08/checkstyle-vs-pmd-vs-findbugs/)    
+1. [java-source](https://java-source.net/) -- Open Source Software Tools in Java
