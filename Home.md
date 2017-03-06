@@ -2,15 +2,15 @@ Welcome to the BITS Darshini wiki!
 
 This page serves as a landing page for the wiki and provides information about how to build and deploy the application. For more information about the components of this application, please check other wiki pages.
 
-# Vagrant Installation
-##Install Vagrant
-To run a vagrant based instance of BITS-Darshini, please install [vagrant](https://www.vagrantup.com/docs/installation/) and [virtualbox](https://www.virtualbox.org/wiki/Downloads) on your system.
+# Vagrant based Installation
+##Prerequisites
+To run a vagrant based instance of BITS-Darshini, please make sure you have [vagrant](https://www.vagrantup.com/docs/installation/) and [virtualbox](https://www.virtualbox.org/wiki/Downloads) installed on your system.
 ##Setting up Vagrant
 Open a shell, cd into the root of the BITS-Darshini repository, and type the following command:
 ```bash
 > vagrant up
 ```
-It will typically take an hour or so for the `vagrant up` to complete, depending on your network performance and will also consume a good amount of data. It is very important that the provisioning process complete successfully before trying to interact with your instance: some things might superficially seem to work a partially configured machine, but it is almost guranteed that some things will break in hard-to-diagnose ways if vagrant provision is not run to completion.
+It will typically take an hour or so for the `vagrant up` to complete, depending on your network performance and will also consume a high amount of data. It is very important that the provisioning process complete successfully before trying to interact with your instance: some things might superficially seem to work on a partially configured machine, but it is almost guaranteed that some things will break in hard-to-diagnose ways if vagrant provision is not run to completion.
 
 ```bash
 > vagrant ssh
@@ -18,7 +18,7 @@ It will typically take an hour or so for the `vagrant up` to complete, depending
 This will give you access to vagrant machine running the BITS-Darshini instance. `cd darshini` will take you to the working directory.
 
 ##Working with the instance
-To build BITS-Darshini use the following commands:
+To build BITS-Darshini, ssh into the vagrant machine and use the following commands:
 ```bash
 > mvn clean package
 > mvn tomcat7:redeploy
@@ -30,7 +30,7 @@ http://localhost:8080/protocolanalyzer/
 ``` 
 Make sure no other application is running on port 8080.
 
-Rest all the instructions like (re)starting the server, checking the logs etc. are similar to manual build instructions given below.
+The other instructions like (re)starting the server, checking the logs etc. are similar to manual build instructions given below.
 
 # Manual Build
 
