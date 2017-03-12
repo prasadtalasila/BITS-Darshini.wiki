@@ -5,6 +5,16 @@
 * "Error running experiment. Please try again later." when tomcat heap memory gets exceeded.
 * Repeated validation of P4 file in a session.
 
+**MEMORY MANAGEMENT:**
+
+* Running an experiment for a pcap with size 150MB(approx) requires 750MB(approx) of JVM memory. The growth of required heap space for increasing pcap sizes is linear in nature.
+* Through VisualVM, it is observed that almost 50-60% of the memory is used by byte[] and char[].
+* All custom analyzers in the program use byte[]. This explains the orphans of it in memory.
+* Pcap4j's Packet.java also internally uses byte[].
+* IndexQuery has String type properties and can lead to the excesssive user of char[].
+
+Elastic Search (ES):
+
 
 **ToDos:**
 
