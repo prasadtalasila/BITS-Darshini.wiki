@@ -13,6 +13,11 @@
 * Pcap4j's Packet.java also internally uses byte[].
 * IndexQuery has String type properties and can lead to the excessive user of char[].
 
+When running the experiments with queues sizes of:
+1. 100
+2. 10,000 
+and plotting visualization of 'packets in bucket' vs 'time', we see that queues are being utilized properly and the buckets are getting filled.
+
 Elastic Search (ES):
 * On consecutive runs of the experiment (with same and different pcap sizes), it is noted that on the first run, the ES takes 3-4 seconds as a warm-up time to start saving.
 * Examination of the log file also shows that the SaveRepository thread is called only at the very end of the experiment after the analysis. This explains the large JVM memory usage. Ideally, this should run concurrent with the analysis.
