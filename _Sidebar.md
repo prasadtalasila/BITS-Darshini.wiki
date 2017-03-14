@@ -1,16 +1,17 @@
 [Home](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
    
-###Project Timeline###
+# 
+### Project Timeline ###    
 + [2017 Schedule](https://github.com/prasadtalasila/BITS-Darshini/wiki/2017-Schedule)   
 + [Weekly Work Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Weekly-Work-Schedule)   
 + [UI Weekly Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/UI-Weekly-Schedule)    
 + [Project Timeline](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Project-Timeline)   
 + [Project Software Review](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Project-Software-Review)
 
-###Paper Writeup####
+### Paper Writeup ####
 + [Outline](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Outline-of-Conference-Write-up)    
 
-###Architecture and Design Documents###
+### Architecture and Design Documents ###
 + [API](https://github.com/prasadtalasila/PacketAnalyzer/wiki/API)
 + [Desirable Feature Set](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Desirable-Feature-Set)   
 + [Software Architecture Overview](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Software-Architecture-Overview)   
@@ -22,12 +23,12 @@
 + [Security Model](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Security-Model)   
 + [Coding Standards](https://github.com/prasadtalasila/BITS-Darshini/wiki/Coding-Standards)     
 
-####Research Notes####
+#### Research Notes ####
 + [Packet Parsers](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Packet-Parsers)   
 + [Distributed Flow Measurements](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Distributed-Flow-Measurements)
 + [P4 to Java] (https://github.com/prasadtalasila/PacketAnalyzer/wiki/P4-Config-file-to-Java-Classes)
 
-###Appendix###
+### Appendix ###
 + [Design Patterns](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Patterns)   
 + [Integration of jnetPcap](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Integration-of-jnetPcap-into-Packet-Analyzer)   
 + [Coding Style](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Coding-Style)   
