@@ -1,3 +1,19 @@
+**GOALS**
+
+1. Increase throughput for the application and perform detailed performance tests    
+2. Improve the frontend UI to demonstrate collaborative workbench nature of the application     
+3. Modify the application suitably for concurrent analysis    
+
+Apart from above points, the following goals need to be fulfilled:
+
+4. Remove the dependence on pcap4j    
+5. Make the code base TDD compliant by writing unit, functional and stress tests    
+6. Integrate the protocol plugin compilation step into the project    
+
+
+
+***
+
 **ISSUES:**
 
 * Internet required for application to run.
