@@ -1,4 +1,6 @@
-###for Analyzer Cell###
+
+### for Analyzer Cell ###
+[jnetpcap in closure](https://github.com/ruedigergad/clj-net-pcap)    
 http://medici.pnl.gov/ (framework for data intensive analysis)   
 Pipeline used in ESB (https://developer.mulesoft.com/)      
 http://p4.org/ (language for specifying the parser configurations)   
@@ -11,7 +13,7 @@ See Spring Integration framework
 
 
 
-###Security###
+### Security ###
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 [libsodium](https://www.gitbook.com/book/jedisct1/libsodium/details) - updated implmentation of NaCl.    
@@ -28,19 +30,19 @@ https://dzone.com/articles/simple-attribute-based-access-control-with-spring
 http://www.ai-lab.it/armando/pub/ABACAPI.pdf    
 
 
-###REST API###
+### REST API ###
 Best is the [Jersey](https://jersey.java.net/); see Jersey doc - [1](https://docs.oracle.com/cd/E19776-01/820-4867/index.html), [2](http://www.vogella.com/tutorials/REST/article.html)    
 REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-frameworks-for-creating.html), [2](http://www.gajotres.net/best-available-java-restful-micro-frameworks/), [3](https://www.tutorialspoint.com/restful/index.htm)    
 [Spark](http://sparkjava.com/)    
 
-###Application Profiling###
+### Application Profiling ###
 [Brief comparison](https://blog.idrsolutions.com/2014/06/java-performance-tuning-tools/)    
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
 [GCViewer](http://www.tagtraum.com/gcviewer.html)    
 [Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
 [JAMon](http://jamonapi.sourceforge.net/)    
    
-###Visualization###
+### Visualization ###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
 FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)   
 Flow Inspector (https://github.com/webholics/flow-inspector)   
@@ -50,27 +52,27 @@ NetDecoder (http://www.fte.com/products/NetDecoder-releasenotes.aspx)
 PacketsDump (http://www.ids-sax2.com/PacketsDump.htm)    
 
 
-####GitHub Help####
+#### GitHub Help ####
 Wiki Mgmt (http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/#fn-1)   
 https://github.com/gollum/gollum/wiki   
 Adding images in Wiki repo, http://nerdwin15.com/2013/08/adding-images-to-github-wiki-repo/
 
-####BPF/LSF in Linux####
+#### BPF/LSF in Linux ####
 https://www.kernel.org/doc/Documentation/networking/filter.txt   
 http://man7.org/linux/man-pages/man8/tc-bpf.8.html   
 http://www.linuxjournal.com/article/4659 (linux socket filter)   
 http://www.cs.columbia.edu/~nahum/w6998/lectures/vpk-columbia-nsdi-lsf.pdf
 
-###NoSQL Databases####
+### NoSQL Databases ####
 http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis   
 http://www.infoworld.com/article/2848722/nosql/mongodb-cassandra-hbase-three-nosql-databases-to-watch.html   
 http://db-engines.com/en/ranking   
 
-###Testing###
+### Testing ###
 [Apache JMeter](http://jmeter.apache.org/index.html)    
 [Grinder](http://grinder.sourceforge.net/)
 
-###protocol graph manager###
+### protocol graph manager ###
 mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.github.io/mxgraph/)    
 [draw.io](https://github.com/jgraph/draw.io) - an open-source servlets web application that uses mxgraph    
 [Jgraphx](https://github.com/jgraph/jgraphx) - server-side equivalent of mxgraph; integrates tightly with mxgraph    
@@ -82,7 +84,7 @@ Drools - Java Rule Engine - [website](http://www.drools.org/), [GitHub](https://
 [List of Java Rules Engines](https://java-source.net/open-source/rule-engines)    
 
 
-###Generic References###
+### Generic References ###
 [List of open source Java tools / libraries](https://java-source.net/)    
 Sakai Project, an Inspiration - [github](https://github.com/sakaiproject/sakai), [website](https://sakaiproject.org/)    
 socket.io - [Github](https://github.com/socketio), [p2p](https://github.com/socketio/socket.io-p2p)    
