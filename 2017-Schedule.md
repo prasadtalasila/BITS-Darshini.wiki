@@ -21,6 +21,8 @@ Apart from above points, the following goals need to be fulfilled:
 * "Error running experiment. Please try again later." when tomcat heap memory gets exceeded.
 * Repeated validation of P4 file in a session.
 
+***
+
 **MEMORY MANAGEMENT:**
 
 * Running an experiment for a pcap with size 150MB(approx) requires 750MB(approx) of JVM memory. The growth of required heap space for increasing pcap sizes is linear in nature.
