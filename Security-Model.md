@@ -3,7 +3,7 @@ The packet analyzer software has two points of interest from security attackers 
 The security model for the application requires setting up of security for analyzers, analysis tables on MySQL, and users. All the three entities (analyzers, analysis tables and users) follow a graded security model using privilege levels. All the privilege levels are numbers starting from 1,2,....; higher number indicates a higher privilege.  
 
 
-###Analyzers###
+### Analyzers ###
 Analyzers are assigned a privilege level. The privilege levels of default analyzers are assigned by the application developers, but are amenable to change through configuration by application administrator.   
 
 The privilege levels of custom analyzers are inherited from the user who uploads them. There would be a way to set/modify the privilege level of the incoming custom analyzer.
@@ -28,15 +28,15 @@ The analyzer classes only take a packet object, analyze the object and make a ca
 
 The analyzer is given the complete packet object which has both header and payload at that given level. Thus analyzer can glean quite a bit of inferences from traffic analysis and protocol analysis. But the only place the analyzer can send this information to is the designated table.
 
-###Analysis Tables###
+### Analysis Tables ###
 Each custom analyzer, at the time of its' initialization, will create a DB table for storing its' analysis results. The analyzer tables shall inherit the privilege levels of the user who uploaded the analyzer. These privilege levels can of course be modified by the administrator. After initialization, the analyzer must only store its' analysis in this table and no where else.   
 
 It is meaningful for analysis tables to have higher privilege level than the analyzer itself. But a privilege level lower than the analyzer is dangerous.
 
-###Users###
+### Users ###
 Users of Web app shall have a graded security model using privilege levels. A user of given privilege level can only access analysis tables of a that privilege level or lower.
 
-###Plugin Approach###
+### Plugin Approach ###
 All the custom plug-ins can be dynamically loaded into the application at run-time. The protocol developers can develop the plug-ins using [P4toJava](https://github.com/prasadtalasila/P4toJava) and load them into the application. By forcing new custom analyzers to behave as plugins, we can control their access to resources like file operations and DB access. Plugin approach is suitable for our application because of two reasons - 
 
 1. If analyzers are implemented as plugins then we can enforce security policies on them which will make it impossible for them to execute any action outside of those policies. (See - [Java Policy](https://docs.oracle.com/javase/7/docs/api/java/security/Policy.html)). This adds to the application security.
@@ -48,7 +48,7 @@ For implementing plugin loading, see -
 2. [Java Plugin Framework](http://jpf.sourceforge.net/)
 
 
-###Spring Security Framework###
+### Spring Security Framework ###
 Spring security framework can be used to secure the web application. A way needs to be found to utilize the spring security framework to limit the capabilities of analyzers. If we can't do that in Spring Framework, we can always default to Java security framework and its' permissions / policies.   
 
 Relevant references are:   
