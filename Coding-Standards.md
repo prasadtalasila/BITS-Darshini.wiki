@@ -2,11 +2,12 @@ Adherence to the following coding standards would be good.
 
 1. What counts finally are the **Tested Features in Use**. 
 1. Three values of any software are: features, simple design and feedback. Testing is the only way to simplify the design. So consider improvement in all the three values.    
+1. A stable release is mandatory for stable and predictable end-user installation.    
 1. Adherence to java script coding standards as prescribed by Java Script : The Good Parts, [Douglas Crockford](http://javascript.crockford.com/)    
 Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) on the code-base and fixes all the error and warning messages.
 1. Adherence to java coding standards as prescribed by [PMD](https://pmd.github.io/), [CheckStyle](http://checkstyle.sourceforge.net/) and [FindBugs](http://findbugs.sourceforge.net/demo.html)    
-Before each commit, a committer runs all three above mentioned tools on the code-base and fixes all the error and warning messages.   
-All of the above tools are part of [Codacy](https://www.codacy.com) online service. Include the same in the GitHub project.
+Before each commit, a committer runs all three above mentioned tools on the code-base and fixes all the error and warning messages. All the three quality control tools come packaged in a maven tool named [qulice](http://www.qulice.com/).       
+All of the above tools are also part of [Codacy](https://www.codacy.com) online service. Include the same in the GitHub project.
 1. Include [Coveralls](https://coveralls.io/) for test coverage reports.
 1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
 1. An issue reported should have a detailed bug report that can help replicate the problem.
