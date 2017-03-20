@@ -64,7 +64,7 @@ Later:
 	
 * PcapAnalyzer and PacketWrapper depend on pCap4j.
 
-##Client-Side
+## Client-Side ##
 **ISSUES:**
 
 * ~~Refactor Authentication code in main.js~~ [#4b1d8cb](https://github.com/prasadtalasila/BITS-Darshini/commit/4b1d8cb3cc9d642669590350bcac89b4876a5694)
