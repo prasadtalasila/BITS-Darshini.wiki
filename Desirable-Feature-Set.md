@@ -1,11 +1,11 @@
 This page lists all the features that can be added to the packet analyzer.
 
-###Custom Plug-ins###
+### Custom Plug-ins ###
 1. Using P4 language
 2. Stream Query Languages   
 3. Using NetConf language
 
-###Remote Probes###
+### Remote Probes ###
 1. Using NETCONF protocol (http://www.netconfcentral.org/netconf_docs, http://trac.tools.ietf.org/wg/netconf/trac/wiki (lots of Java-based tools available, https://github.com/YangModels/yang/, https://tools.ietf.org/html/draft-ietf-netmod-yang-json-07)   
 2. Complying with IPFIX/PSAMP and other IETF measurement standards 
 
@@ -18,7 +18,7 @@ This page lists all the features that can be added to the packet analyzer.
    
 Significant chunk of the data is relational. It is probably better to come up with a clean mix of relational and NoSQL databases. **Spring Data** framework can help here as well. For example, there is _Spring Data Cassandra_ project that helps integrate Cassandra into the project. _Spring Data MongoDB_ is another worthwhile library to take note.   
 
-**References**
+### References ###
 
 1. [Cassandra Data modeling](http://www.cs.wayne.edu/andrey/papers/TR-BIGDATA-05-2015-CKL.pdf)
 1. [Basic rules of Cassandra data modeling](http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling)
