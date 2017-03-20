@@ -1,11 +1,11 @@
 
-###Overview###
+### Overview ###
 Analyzer module forms the backbone for the entire web application. The analyzer module is responsible for taking in a filtered stream of packets and analyzing these packets. The filtered packets can come from two sources, namely the live network interface or a pcap file. The *libpcap* kernel module is utilized for providing the requisite filter functionality. In the parlance of Wireshark lingo, the filter discussed so far is referred to as capture filter.
 
 The analyzer module takes in the filtered stream of packets, performs protocol detection and analysis on the packets, and persists (stores) the result in the database. Apart from the pcap file, the analyzer module also takes the protocol parse graph as input. Now let us take an overview of each of the components of the analyzer module.
 
 
-####Protocol Parse Graph####
+#### Protocol Parse Graph ####
 The idea of protocol parse graph is a very old one [Mogul1987, McCanne1993]. A variation of protocol parse graph called Berkeley Packet Filter (BPF) is used in the tcpdump [TCPDump], and Linux socket filter [LSF]. In these instances, the parse graph is typically used to select packets of interest. Our purpose is to parse the incoming packets in order to detect the protocol stack of the packet. Most of the networking equipment uses protocol parse graphs in order to extract the headers of different protocols. A sample protocol parse graph taken from [Gibb2013] is shown below.
 
 ![protocol parse graph](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/protocol-parse-graph.png)   
@@ -28,7 +28,7 @@ The software / hardware implementations of the protocol parse graphs can either 
 
 As discussed else where in the wiki pages, the protocol parse graph is represented using the parse graph representation of the P4 language[P4lang].
 
-###Realization of Parse Graph Using Pipeline Execution###
+### Realization of Parse Graph Using Pipeline Execution ###
 We are building a web application for high throughput packet analysis scenarios. Hence, pipeline implementation of the parse graph state machine would be appropriate. The proposed pipeline architecture for the parse graph is shown below.   
 
 ![Pipeline diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/parser-pipeline.png)   
@@ -42,7 +42,7 @@ It is possible to encounter packets that do not have PCI header for a layer (ex:
 The communication between the pipeline stages happens on a bus which is nothing but a collection of packet reference, byte range offsets and the type. All the three variables are related and can be sent across as one single item on the bus. Since the implementation is being done inside an OOP environment, all the three variables can be put inside an object and the object can be sent across.
 
 
-###Details of One Pipeline Stage (Generic Analyzer Cell)###
+### Details of One Pipeline Stage (Generic Analyzer Cell) ###
 All the pipeline stages are created from the same template named generic analyzer cell. The block diagram of the generic analyzer cell is shown below.   
 
 ![generic analyzer cell](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/generic-cell.png)
@@ -51,7 +51,7 @@ All the incoming requests come in as objects. These requests are placed in a FIF
 
 ![sequence diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/cell-sequence-diagram.png)   
 
-####Fast and slow paths of an analyzer####
+#### Fast and slow paths of an analyzer ####
 ![Fast and slow paths of an analyzer](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/fast-slow-paths.png)   
 
 
@@ -60,7 +60,7 @@ The reception, parsing and generation of the type/payload/pipeline output consti
 The slower execution path of a pipeline stage can have long input and output queues to adjust to the packet processing throughput disparity between the fast path and the persistence API.
 
 
-####Event Bus in a Cell####
+#### Event Bus in a Cell ####
 There is a shared bus in each analyzer cell. This shared bus is to be implemented using the Publisher-Subscriber design pattern. Each layer has a generic analyzer and multiple custom analyzers which perform protocol specific analysis. These together are treated as a single entity namely a **cell**. These cells are the _stages_ in the Pipeline parse graph architecture discussed in the previous section. Currently there is only one [eventbus](https://github.com/google/guava/wiki/EventBusExplained) which has the generic analyzers in the role of a publisher and custom analyzers in the role of subscribers.
 
 Whenever a cell receives a packet, either passed on from the previous cell or from the _tap_ in case of first cell, it treats it as an **event**. The generic analyzer then performs a simple analysis and wraps the relevant objects in a corresponding event object. This event object is then _posted_ to the corresponding eventbus. The custom analyzers which are subscribed to corresponding eventbus receive the event object and can proceed to perform their own custom analysis.
@@ -83,7 +83,7 @@ If users want to add their own **cell** then they have to define following entit
 Hooks can be defined and attached as described above.
 
 
-###Configuration of the Pipeline###
+### Configuration of the Pipeline ###
 
 The configuration of each stage the pipeline involves the following tasks.
 
@@ -98,7 +98,7 @@ The configuration of each stage the pipeline involves the following tasks.
 
 
 
-**References**
+### References ###
 
 1. [Mogul1987] Mogul, J., Rashid, R. and Accetta, M., 1987. The packer filter: an efficient mechanism for user-level network code (Vol. 21, No. 5, pp. 39-51). ACM.
 2. [McCanne1993] McCanne, S. and Jacobson, V., 1993, January. The BSD packet filter: A new architecture for user-level packet capture. In Proceedings of the USENIX Winter 1993 Conference Proceedings on USENIX Winter 1993 Conference Proceedings (pp. 2-2). USENIX Association.
