@@ -71,6 +71,7 @@ http://db-engines.com/en/ranking
 ### Testing ###
 [Apache JMeter](http://jmeter.apache.org/index.html)    
 [Grinder](http://grinder.sourceforge.net/)
+[jacoco + coveralls](https://github.com/trautonen/coveralls-maven-plugin)    
 
 ### protocol graph manager ###
 mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.github.io/mxgraph/)    
