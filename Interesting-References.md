@@ -14,7 +14,7 @@ See Spring Integration framework
 
 
 ### Security ###
-Elastic Search security - [review\(https://sematext.com/blog/2017/01/18/elasticsearch-security-authentication-encryption-backup/?utm_medium=social&utm_source=Quora&utm_campaign=elasticsearch-security&utm_content=blog), [search guard](https://github.com/floragunncom/search-guard), [security plug-ins](https://www.elastic.co/guide/en/elasticsearch/plugins/current/security.html)     
+Elastic Search security - [review](https://sematext.com/blog/2017/01/18/elasticsearch-security-authentication-encryption-backup/?utm_medium=social&utm_source=Quora&utm_campaign=elasticsearch-security&utm_content=blog), [search guard](https://github.com/floragunncom/search-guard), [security plug-ins](https://www.elastic.co/guide/en/elasticsearch/plugins/current/security.html)     
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 [libsodium](https://www.gitbook.com/book/jedisct1/libsodium/details) - updated implmentation of NaCl.    
