@@ -39,11 +39,13 @@ REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-framewo
 [Spark](http://sparkjava.com/)    
 
 ### Application Debugging / Profiling ###
+flame graphs - [home page](http://www.brendangregg.com/flamegraphs.html), [github](https://github.com/brendangregg/FlameGraph), usage articles-[1](http://blog.jerometerry.com/2016/12/generating-java-mixed-mode-flame-graphs.html),[2](https://gist.github.com/kayousterhout/7008a8ebf2babeedc7ce6f8723fd1bf4),[3](http://psy-lob-saw.blogspot.in/2017/02/flamegraphs-intro-fire-for-everyone.html), [from Java flight recorder to flame graph](https://github.com/chrishantha/jfr-flame-graph),     
 [Brief comparison](https://blog.idrsolutions.com/2014/06/java-performance-tuning-tools/)    
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
 [GCViewer](http://www.tagtraum.com/gcviewer.html)    
 [Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
 [JAMon](http://jamonapi.sourceforge.net/)    
+[JVM profiling tools](https://github.com/jvm-profiling-tools)    
 [InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
 
 
