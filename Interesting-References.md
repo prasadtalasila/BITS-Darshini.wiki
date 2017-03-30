@@ -36,13 +36,15 @@ Best is the [Jersey](https://jersey.java.net/); see Jersey doc - [1](https://doc
 REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-frameworks-for-creating.html), [2](http://www.gajotres.net/best-available-java-restful-micro-frameworks/), [3](https://www.tutorialspoint.com/restful/index.htm)    
 [Spark](http://sparkjava.com/)    
 
-### Application Profiling ###
+### Application Debugging / Profiling ###
 [Brief comparison](https://blog.idrsolutions.com/2014/06/java-performance-tuning-tools/)    
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
 [GCViewer](http://www.tagtraum.com/gcviewer.html)    
 [Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
 [JAMon](http://jamonapi.sourceforge.net/)    
-   
+[InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
+
+
 ### Visualization ###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
 FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)   
