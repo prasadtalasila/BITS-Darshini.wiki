@@ -7,6 +7,7 @@ This page lists all the features that can be added to the packet analyzer.
 
 ### Remote Probes ###
 1. Using NETCONF protocol (http://www.netconfcentral.org/netconf_docs, http://trac.tools.ietf.org/wg/netconf/trac/wiki (lots of Java-based tools available, https://github.com/YangModels/yang/, https://tools.ietf.org/html/draft-ietf-netmod-yang-json-07)   
+   Remote probes would be of enormous interest in SNMP / SDN / IoT kind of architectures.    
 2. Complying with IPFIX/PSAMP and other IETF measurement standards 
 
 ***
@@ -27,14 +28,14 @@ Significant chunk of the data is relational. It is probably better to come up wi
 1. Jay Patel@ebay - [Part-1](http://www.ebaytechblog.com/2012/07/16/cassandra-data-modeling-best-practices-part-1/) [Part-2](http://www.ebaytechblog.com/2012/08/14/cassandra-data-modeling-best-practices-part-2/)
 
 ****
-###Testing###
+### Testing ###
 1. Unit tests
 2. Regression tests
 3. Function tests   
 4. Integration tests, especially for custom plug-ins
 
 ***
-###User Interface###
+### User Interface ###
 User interface must be extensively configurable and composable in two aspects: **parse graph generator** (configuration creation for the experiment) and **analysis viewer**. The analysis viewer can have custom views of tables / graphs or pre-built visualizations. The pre-built visualization is a great way to let the packet analyzer mimic the functionality of great many other tools, for example Wireshark.
 
 [Kibana4](https://www.elastic.co/products/kibana) seems like a good UI compositor and the [Elastic Search](https://www.elastic.co/products/elasticsearch) seems to be a good feeding point into Kibana4. Infact, [Elk Stack](https://www.elastic.co/webinars/introduction-elk-stack) seems to be a good integrator for everything to be done after protocol analysis.
