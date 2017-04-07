@@ -57,3 +57,11 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
 **Note:** As can be seen from the above specified tables, there is no mapping between the protocol.info and protocol_session_* tables. This needs to be resolved. Issue [#59](https://github.com/prasadtalasila/BITS-Darshini/issues/59)
 
 ## Further Work
+
+BITS-Darshini is planned to be collaborative in nature. For that, a table `protocol.delegate` is desired , with these probable fields:
+
+```
+-----------------------------------------------
+| experimenter | experimentID | collaborators |
+-----------------------------------------------
+```
