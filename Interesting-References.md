@@ -93,6 +93,8 @@ cytoscape.js - [website](http://js.cytoscape.org/)
 Drools - Java Rule Engine - [website](http://www.drools.org/), [GitHub](https://github.com/droolsjbpm/drools)    
 [List of Java Rules Engines](https://java-source.net/open-source/rule-engines)    
 
+### Wireshark ###
+[source code](https://code.wireshark.org/review/gitweb?p=wireshark.git;a=tree), [documentation](https://code.wireshark.org/review/gitweb?p=wireshark.git;a=tree;f=doc;h=89732738f570843e5b520faa4d98c28ad8d73ace;hb=HEAD), development - [1](https://wiki.wireshark.org/Development), [2](https://www.wireshark.org/develop.html), [architecture](https://code.wireshark.org/review/gitweb?p=wireshark.git;a=blob;f=doc/README.design;h=7b9fc586ccef5a2deb393c77e81cbd58fc3dce90;hb=HEAD)    
 
 ### Generic References ###
 [List of open source Java tools / libraries](https://java-source.net/)    
