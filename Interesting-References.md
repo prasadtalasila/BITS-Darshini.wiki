@@ -85,6 +85,7 @@ http://db-engines.com/en/ranking
 mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.github.io/mxgraph/)    
 [draw.io](https://github.com/jgraph/draw.io) - an open-source servlets web application that uses mxgraph    
 [Jgraphx](https://github.com/jgraph/jgraphx) - server-side equivalent of mxgraph; integrates tightly with mxgraph    
+cytoscape.js - [website](http://js.cytoscape.org/)    
 [Comparison of diagramming libraries](http://modeling-languages.com/javascript-drawing-libraries-diagrams/)    
 [Gojs](http://gojs.net/latest/index.html) - Interactive JS diagrams in HTML; the [statechart](http://gojs.net/latest/samples/stateChart.html) representation is likely to be useful. This is a commercial software.    
 [RedHat jBoss BPM Suite](http://developers.redhat.com/products/bpmsuite/overview/)    
@@ -99,3 +100,5 @@ Sakai Project, an Inspiration - [github](https://github.com/sakaiproject/sakai),
 [Java Lite](http://javalite.io/) - light-weight Java Web App framework    
 socket.io - [Github](https://github.com/socketio), [p2p](https://github.com/socketio/socket.io-p2p)    
 JSON - [streaming json using oboe.js](http://oboejs.com/)    
+PlantUML for text to UML - [code](https://github.com/plantuml/plantuml), [website](http://plantuml.com/), [online](https://www.planttext.com/), [review](http://danlebrero.com/2017/04/06/documenting-your-architecture-wireshark-plantuml-and-a-repl/)    
+UMLGraph - [code](https://github.com/dspinellis/UMLGraph), [docs](https://www.spinellis.gr/umlgraph/doc/index.html), [website](https://www.dmst.aueb.gr/dds/umlgraph/)    
