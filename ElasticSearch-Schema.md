@@ -4,7 +4,7 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
 
 1. When a user signs up (from the LoginView page), the protocol.credentials table is updated. The structure of protocol.credentials is of the form:
 
-```
+```json
 {
    "_index": "protocol",
    "_type": "credentials",
@@ -15,12 +15,13 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
       "email": "abc@xyz.com",
       "password": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
       "loginHash": "48cabcc4c3718bc11e3c11fde944edb818780a78013dcb9b66438921ac402311"
+    }
 }
 ```
 
 2. When an experiment is initiated(from the ExperimentView page), the protocol.info is updated. The structure of protocol.info is of the form:
 
-```
+```json
 {
    "_index": "protocol",
    "_type": "info",
@@ -39,7 +40,7 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
 
 4. When the `Analyze` button is clicked on the previous page, a new index is created of the form `protocol_session_<SESSIONID>` where the SESSIONID is provided from the backend. It has multiple tables (eg. ethernet) and all the anaylsis pertaining to this particular experiment is stored in this index. The structure of tables created are of the form:
 
-```
+```json
 {
    "_index": "protocol_session_-1632495948",
    "_type": "ethernet",
