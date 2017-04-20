@@ -52,7 +52,7 @@ VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/getti
 
 
 ### Visualization ###
-ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
+ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash), [tutorial](https://logz.io/learn/complete-guide-elk-stack/)   
 [Grafana](https://grafana.com/) - useful for visualization of performance metrics, also called as Kibana for metrics    
 [Kibana](https://www.elastic.co/products/kibana) - useful for logs    
 [grafana and kibana comparison](https://www.reddit.com/r/sysadmin/comments/4av2r3/grafana_vs_elk/)    
