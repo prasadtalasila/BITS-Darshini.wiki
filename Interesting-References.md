@@ -16,7 +16,8 @@ See Spring Integration framework
 
 
 ### Security ###
-Elastic Search security - [review](https://sematext.com/blog/2017/01/18/elasticsearch-security-authentication-encryption-backup/?utm_medium=social&utm_source=Quora&utm_campaign=elasticsearch-security&utm_content=blog), [search guard](https://github.com/floragunncom/search-guard), [security plug-ins](https://www.elastic.co/guide/en/elasticsearch/plugins/current/security.html)     
+Elastic Search security - [review](https://sematext.com/blog/2017/01/18/elasticsearch-security-authentication-encryption-backup/?utm_medium=social&utm_source=Quora&utm_campaign=elasticsearch-security&utm_content=blog), [search guard](https://github.com/floragunncom/search-guard), [security plug-ins](https://www.elastic.co/guide/en/elasticsearch/plugins/current/security.html)    
+[X-Pack](https://www.elastic.co/products/x-pack/security) - a security plug-in for ELK stack     
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 [libsodium](https://www.gitbook.com/book/jedisct1/libsodium/details) - updated implmentation of NaCl.    
@@ -51,6 +52,9 @@ VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/getti
 
 ### Visualization ###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash)   
+[Grafana](https://grafana.com/) - useful for visualization of performance metrics, also called as Kibana for metrics    
+[Kibana](https://www.elastic.co/products/kibana) - useful for logs    
+[grafana and kibana comparison](https://www.reddit.com/r/sysadmin/comments/4av2r3/grafana_vs_elk/)    
 FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)   
 Flow Inspector (https://github.com/webholics/flow-inspector)   
 Network Measurement Virtual Observatory (http://nm.vo.elte.hu/)   
@@ -58,7 +62,6 @@ Untangle Internet Content (IC) Control (https://www.untangle.com/ic-control/)
 NetDecoder (http://www.fte.com/products/NetDecoder-releasenotes.aspx)   
 PacketsDump (http://www.ids-sax2.com/PacketsDump.htm)    
 [Spring flo](https://docs.pivotal.io/spring-flo/)    
-
 
 #### GitHub Help ####
 Wiki Mgmt (http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis/#fn-1)   
