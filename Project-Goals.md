@@ -1,0 +1,16 @@
+### Short Term Goals ###
+
+1. Increase throughput for the application and perform detailed performance tests
+2. Improve the frontend UI to demonstrate collaborative workbench nature of the application 
+3. Modify the application suitably for concurrent analysis
+
+Apart from above points, the following goals need to be fulfilled:
+4. Remove the dependence on jnetpcap
+5. Make the code base TDD compliant by writing unit, functional and stress tests
+6. Integrate the protocol plugin compilation step into the project
+7. Make the project DevOps compliant
+
+### Long Term Goals ###
+
+1. Make a compelling packet analyzer that competes with Wireshark and BroIDS in terms of features and performance.
+1. Support sound research / trouble shooting by fostering sharing and communication among all the team members
