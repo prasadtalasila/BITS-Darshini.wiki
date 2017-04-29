@@ -19,7 +19,7 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
 }
 ```
 
-2. When an experiment is initiated(from the ExperimentView page), the protocol.info is updated. The structure of protocol.info is of the form:
+2. When an experiment is initiated(from the ExperimentView page), the protocol.info is updated (from the client-side, an extra field `collaborators` is added). The structure of protocol.info is of the form:
 
 ```json
 {
@@ -32,7 +32,8 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
       "experimentName": "DNS_01",
       "description": "Analysing DNS Traffic PCAP",
       "experimenter": "Josh",
-      "pcapPath": "/home/vagrant/darshini/data/packet/DNS_Traffic000.pcap"
+      "pcapPath": "/home/vagrant/darshini/data/packet/DNS_Traffic000.pcap",
+      "collaborators": ""
       }
 }
 ```
@@ -55,14 +56,12 @@ This particular wiki page focuses on the currently implemented elasticsearch sch
 }
 ```
 
-**Note:** As can be seen from the above specified tables, there is no mapping between the protocol.info and protocol_session_* tables. This needs to be resolved. Issue [#59](https://github.com/prasadtalasila/BITS-Darshini/issues/59)
+**Note:** ~~As can be seen from the above specified tables, there is no mapping between the protocol.info and protocol_session_* tables. This needs to be resolved. Issue [#59](https://github.com/prasadtalasila/BITS-Darshini/issues/59)~~ Completed
 
-## Further Work
+5. When `Load Experiment` is clicked on the experiment page, the LoadView Page opens. On clicking a particular row, and then clicking `Share` after selecting the number of people, the `protocol.info` table's collaborators field is updated. Also the page reloads, in order to facilitate, a fresh global data for the collaborators.
 
-BITS-Darshini is planned to be collaborative in nature. For that, a table `protocol.delegate` is desired , with these probable fields:
+## Collaboration Work
 
-```
------------------------------------------------
-| experimenter | experimentID | collaborators |
------------------------------------------------
-```
+~~BITS-Darshini is planned to be collaborative in nature. For that, a table `protocol.delegate` is desired , with these probable fields:~~
+
+As suggested above, at present table `protocol.info` is updated with collaborators. This is in order to avoid unnecessary multiple requests to elasticsearch.
