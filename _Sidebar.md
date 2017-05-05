@@ -1,5 +1,12 @@
 [Home](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
    
+### Development Documents ###
++ [Development Workflow](https://github.com/prasadtalasila/BITS-Darshini/wiki/Development-Workflow)    
++ [Coding Standards](https://github.com/prasadtalasila/BITS-Darshini/wiki/Coding-Standards)     
++ [Coding Style](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Coding-Style)   
++ [Writing Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/Writing-Tests)   
+
+
 ### Architecture and Design Documents ###
 + [Project Goals](https://github.com/prasadtalasila/BITS-Darshini/wiki/Project-Goals)
 + [API](https://github.com/prasadtalasila/PacketAnalyzer/wiki/API)
@@ -13,8 +20,6 @@
 + [API querying using POSTMAN](https://github.com/prasadtalasila/BITS-Darshini/wiki/API-requests-using-POSTMAN) 
 + [Design Summary](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Summary)   
 + [Security Model](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Security-Model)   
-+ [Coding Standards](https://github.com/prasadtalasila/BITS-Darshini/wiki/Coding-Standards)     
-+ [Development Workflow](https://github.com/prasadtalasila/BITS-Darshini/wiki/Development-Workflow)    
 
 #### Research Notes ####
 + [Packet Parsers](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Packet-Parsers)   
@@ -27,6 +32,4 @@
 ### Appendix ###
 + [Design Patterns](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Patterns)   
 + [Integration of jnetPcap](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Integration-of-jnetPcap-into-Packet-Analyzer)   
-+ [Coding Style](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Coding-Style)   
-+ [Writing Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/Writing-Tests)   
 + [Interesting References](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Interesting-References)  
