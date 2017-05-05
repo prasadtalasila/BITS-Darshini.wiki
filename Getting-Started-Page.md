@@ -1,0 +1,15 @@
+This page details steps required to get started with the development of BITS-Darshini.
+
+We suggest Eclipse IDE for development of this Spring-based project. We use [lombok](https://projectlombok.org/) in the project. To integrate lombok with Eclipse, follow the steps given below.
+
+1. Install Eclipse
+2. Download [Lombok jar](https://projectlombok.org/download.html)
+3. Close Eclipse if its running
+4. Run the lombok jar directly (It's an executable jar)
+5. With in lombok jar executable, select the Eclipse installation (which lombok should find and list automatically, or just browse to the installation directory if lombok does not list your preferred Eclipse installation)
+6. Then start Eclipse (probably need to restart if it was already running)
+7. Import the BITS Darshini project into Eclipse (import as a Maven Project)
+8. Wait while it builds everything up (progress bar at bottom right...)
+9. Everything should be working now
+
+
