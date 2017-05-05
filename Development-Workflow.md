@@ -1,6 +1,16 @@
 This page details steps required to get started with the development of BITS-Darshini.
 
-We suggest Eclipse IDE for development of this Spring-based project. We use [lombok](https://projectlombok.org/) in the project. To integrate lombok with Eclipse, follow the steps given below.
+# Using Vagrant Setup #
+
+## Code Editing ##
+
+#### Using Sublime / Atom ####
+Sublime / Atom are two popular code editors.
+
+
+
+#### Using Eclipse IDE ####
+We suggest Eclipse IDE for development of this Spring-based project. Eclipse IDE offers automatic JIT compilation and jar file generation options. We use [lombok](https://projectlombok.org/) in the project. To integrate lombok with Eclipse, follow the steps given below.
 
 1. Install Eclipse
 2. Download [Lombok jar](https://projectlombok.org/download.html)
@@ -13,3 +23,9 @@ We suggest Eclipse IDE for development of this Spring-based project. We use [lom
 9. Everything should be working now
 
 
+
+## Deployment ##
+
+#### Complete Application ####
+
+#### Front-End Code ####
