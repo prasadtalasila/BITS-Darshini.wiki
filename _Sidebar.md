@@ -1,16 +1,5 @@
 [Home](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
    
-# 
-### Project Timeline ###    
-+ [2017 Schedule](https://github.com/prasadtalasila/BITS-Darshini/wiki/2017-Schedule)   
-+ [Weekly Work Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Weekly-Work-Schedule)   
-+ [UI Weekly Schedule](https://github.com/prasadtalasila/PacketAnalyzer/wiki/UI-Weekly-Schedule)    
-+ [Project Timeline](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Project-Timeline)   
-+ [Project Software Review](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Project-Software-Review)
-
-### Paper Writeup ####
-+ [Outline](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Outline-of-Conference-Write-up)    
-
 ### Architecture and Design Documents ###
 + [Project Goals](https://github.com/prasadtalasila/BITS-Darshini/wiki/Project-Goals)
 + [API](https://github.com/prasadtalasila/PacketAnalyzer/wiki/API)
@@ -25,11 +14,15 @@
 + [Design Summary](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Summary)   
 + [Security Model](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Security-Model)   
 + [Coding Standards](https://github.com/prasadtalasila/BITS-Darshini/wiki/Coding-Standards)     
++ [Development Workflow](https://github.com/prasadtalasila/BITS-Darshini/wiki/Development-Workflow)    
 
 #### Research Notes ####
 + [Packet Parsers](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Packet-Parsers)   
 + [Distributed Flow Measurements](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Distributed-Flow-Measurements)    
 + [P4 to Java](https://github.com/prasadtalasila/PacketAnalyzer/wiki/P4-Config-file-to-Java-Classes)    
+
+### Project Timeline ###    
++ [2017 Schedule](https://github.com/prasadtalasila/BITS-Darshini/wiki/2017-Schedule)   
 
 ### Appendix ###
 + [Design Patterns](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Design-Patterns)   
