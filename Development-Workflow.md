@@ -1,6 +1,14 @@
 This page details steps required to get started with the development of BITS-Darshini.
 
-# Using Vagrant Setup #
+
+## Install ##
+
+### Using Vagrant Setup ###
+
+### Non-Vagrant, Regular Setup ###
+
+
+***
 
 ## Code Editing ##
 
@@ -23,9 +31,13 @@ We suggest Eclipse IDE for development of this Spring-based project. Eclipse IDE
 9. Everything should be working now
 
 
+***
 
 ## Deployment ##
 
 #### Complete Application ####
 
 #### Front-End Code ####
+
+
+
