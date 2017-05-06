@@ -84,6 +84,7 @@ http://db-engines.com/en/ranking
 [Apache JMeter](http://jmeter.apache.org/index.html)    
 [Grinder](http://grinder.sourceforge.net/)
 [jacoco + coveralls](https://github.com/trautonen/coveralls-maven-plugin)    
+code quality tools - [qulice](http://www.qulice.com/), [sonarqube](https://www.sonarqube.org/), [ckjm](https://github.com/dspinellis/ckjm)
 
 ### protocol graph manager ###
 mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.github.io/mxgraph/)    
@@ -108,3 +109,4 @@ socket.io - [Github](https://github.com/socketio), [p2p](https://github.com/sock
 JSON - [streaming json using oboe.js](http://oboejs.com/)    
 PlantUML for text to UML - [code](https://github.com/plantuml/plantuml), [website](http://plantuml.com/), [online](https://www.planttext.com/), [review](http://danlebrero.com/2017/04/06/documenting-your-architecture-wireshark-plantuml-and-a-repl/)    
 UMLGraph - [code](https://github.com/dspinellis/UMLGraph), [docs](https://www.spinellis.gr/umlgraph/doc/index.html), [website](https://www.dmst.aueb.gr/dds/umlgraph/)    
+[gi](https://github.com/dspinellis/gi) - git based issue management system    
