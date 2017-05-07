@@ -110,3 +110,4 @@ JSON - [streaming json using oboe.js](http://oboejs.com/)
 PlantUML for text to UML - [code](https://github.com/plantuml/plantuml), [website](http://plantuml.com/), [online](https://www.planttext.com/), [review](http://danlebrero.com/2017/04/06/documenting-your-architecture-wireshark-plantuml-and-a-repl/)    
 UMLGraph - [code](https://github.com/dspinellis/UMLGraph), [docs](https://www.spinellis.gr/umlgraph/doc/index.html), [website](https://www.dmst.aueb.gr/dds/umlgraph/)    
 [gi](https://github.com/dspinellis/gi) - git based issue management system    
+backbone - [mvc perspective](https://lostechies.com/derickbailey/2011/12/23/backbone-js-is-not-an-mvc-framework/)    
