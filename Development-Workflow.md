@@ -20,7 +20,7 @@ Sublime / Atom are two popular code editors.
 #### Using Eclipse IDE ####
 We suggest Eclipse IDE for development of this Spring-based project. Eclipse IDE offers automatic JIT compilation and jar file generation options. We use [lombok](https://projectlombok.org/) in the project. To integrate lombok with Eclipse, follow the steps given below.
 
-1. Install Eclipse
+1. Install Eclipse Neon release
 2. Download [Lombok jar](https://projectlombok.org/download.html)
 3. Close Eclipse if its running
 4. Run the lombok jar directly (It's an executable jar)
