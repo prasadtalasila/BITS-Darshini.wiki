@@ -79,6 +79,7 @@ http://www.cs.columbia.edu/~nahum/w6998/lectures/vpk-columbia-nsdi-lsf.pdf
 http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis   
 http://www.infoworld.com/article/2848722/nosql/mongodb-cassandra-hbase-three-nosql-databases-to-watch.html   
 http://db-engines.com/en/ranking   
+[ObjectDB](http://www.objectdb.com/) - Object DBMS with in-memory and server modes    
 
 ### Testing ###
 [Apache JMeter](http://jmeter.apache.org/index.html)    
