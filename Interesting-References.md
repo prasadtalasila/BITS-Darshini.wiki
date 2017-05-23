@@ -51,6 +51,9 @@ VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/getti
 [InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
 
 
+### Elastic Search ###
+[docker-elasticsearch](https://github.com/dockerfile/elasticsearch)
+
 ### Visualization ###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash), [tutorial](https://logz.io/learn/complete-guide-elk-stack/)   
 [Grafana](https://grafana.com/) - useful for visualization of performance metrics, also called as Kibana for metrics    
