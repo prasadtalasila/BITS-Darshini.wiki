@@ -90,7 +90,7 @@ http://db-engines.com/en/ranking
 [jacoco + coveralls](https://github.com/trautonen/coveralls-maven-plugin)    
 code quality tools - [qulice](http://www.qulice.com/), [sonarqube](https://www.sonarqube.org/), [ckjm](https://github.com/dspinellis/ckjm)    
 Tests for web content layout in a browser. See [reftests](http://web-platform-tests.org/writing-tests/reftests.html), [web platform tests](http://web-platform-tests.org/) and [wptrunner](https://github.com/w3c/wptrunner)    
-Server-side unit tests - [oracle tutorial](http://www.oracle.com/technetwork/articles/server-side-unit-tests-096611.html)    
+Server-side unit tests - [oracle tutorial](http://www.oracle.com/technetwork/articles/server-side-unit-tests-096611.html), [servlets](http://blog.mental.ninja/2007/12/testing-servlets-with-junit.html)    
 
 ### protocol graph manager ###
 mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.github.io/mxgraph/)    
