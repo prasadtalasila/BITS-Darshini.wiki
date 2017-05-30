@@ -19,11 +19,10 @@ Code as worked on by @anuragrai. Most of it has been integrated into lcn2017, ex
 * [maven reports publish to gh-pages](https://github.com/prasadtalasila/BITS-Darshini/commit/630091f1666b7e95dd6c6f82dd5d540658b70671) - not working
 * [log4j.properties](https://github.com/prasadtalasila/BITS-Darshini/commit/7d9a64fb6c14538b888030fa03740bd74b423b3f) - not sure why this is still needed.
 
-## v.\*.\*
+## material
 
-All the version releases. For example `v1.0.0`
+Work done by Sebastin Santy on developing material-based front end. All the commits on this branch have been rebased and committed on dev branch. There is no new code / features on this branch.
 
+## lcn2017
 
-## dev-vagrant
-
-Contains example for vagrant setup. This is a temporary branch. Should be merged with `dev` as soon as possible.
+Code used for generating data for paper submitted to IEEE Local Computer Networks 2017. It also contains the sample Spring Unit tests written for AnalysisRepository and SaveRepository classes.
