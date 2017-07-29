@@ -46,6 +46,12 @@ flame graphs - [home page](http://www.brendangregg.com/flamegraphs.html), [githu
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
 [GCViewer](http://www.tagtraum.com/gcviewer.html)    
 [Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
+JProbe - [review](http://www.javaperformancetuning.com/tools/jprobe/)    
+see the free licenses for the open-source projects offered by [JProfiler](http://www.ej-technologies.com/products/jprofiler/overview.html), [Perfino](http://www.ej-technologies.com/products/perfino/overview.html)    
+https://www.dynatrace.com/technologies/java-monitoring/tomcat/    
+http://byteman.jboss.org/    
+[Tomcat Performance Monitoring and Tuning]( https://dzone.com/articles/tomcat-performance-monitoring)    
+http://tomcat.apache.org/tomcat-8.0-doc/monitoring.html    
 [JAMon](http://jamonapi.sourceforge.net/)    
 [JVM profiling tools](https://github.com/jvm-profiling-tools)    
 [InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
