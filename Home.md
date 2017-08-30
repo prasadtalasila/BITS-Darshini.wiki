@@ -3,10 +3,10 @@ Welcome to the BITS Darshini wiki!
 This page serves as a landing page for the wiki and provides information about how to build and deploy the application. For more information about the components of this application, please check other wiki pages.
 
 # Vagrant based Installation
-## Prerequisites
+#### Prerequisites
 To run a vagrant based instance of BITS-Darshini, please make sure you have [vagrant](https://www.vagrantup.com/docs/installation/) and [virtualbox](https://www.virtualbox.org/wiki/Downloads) installed on your system.
 
-## Copy code base to a separate installation directory
+#### Copy code base to a separate installation directory
 ```bash
 > git clone https://github.com/prasadtalasila/BITS-Darshini.git -b dev
 > mkdir darshini-install
@@ -14,7 +14,7 @@ To run a vagrant based instance of BITS-Darshini, please make sure you have [vag
 > cd darshini-install
 ```
 
-## Setting up Vagrant
+#### Setting up Vagrant
 Open a shell, cd into the root of the BITS-Darshini repository, and type the following command:
 ```bash
 > vagrant up
@@ -26,7 +26,7 @@ It will typically take an hour or so for the `vagrant up` to complete, depending
 ```
 This will give you access to vagrant machine running the BITS-Darshini instance. `cd darshini` will take you to the working directory.
 
-## Working with the instance
+#### Working with the instance
 To build BITS-Darshini, ssh into the vagrant machine and use the following commands:
 ```bash
 > mvn clean package
@@ -43,7 +43,7 @@ The other instructions like (re)starting the server, checking the logs etc. are 
 
 
 # Host Installation
-This scenario covers direct installation of BITS Darshini on the host operating system; we do not use the virtualization technologies during this type of installation.
+<details><summary>This scenario covers direct installation of BITS Darshini on the host operating system; we do not use the virtualization technologies during this type of installation.</summary>
 
 Copy code base to a separate installation directory
 ```bash
@@ -69,7 +69,7 @@ http://localhost:8080/protocolanalyzer/
 Make sure no other application is running on port 8080.
 
 The other instructions like (re)starting the server, checking the logs etc. are similar to manual build instructions given below.
-
+</details>
 
 # Manual Build
 
