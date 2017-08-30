@@ -5,6 +5,15 @@ This page serves as a landing page for the wiki and provides information about h
 # Vagrant based Installation
 ## Prerequisites
 To run a vagrant based instance of BITS-Darshini, please make sure you have [vagrant](https://www.vagrantup.com/docs/installation/) and [virtualbox](https://www.virtualbox.org/wiki/Downloads) installed on your system.
+
+## Copy code base to a separate installation directory
+```bash
+> git clone https://github.com/prasadtalasila/BITS-Darshini.git -b dev
+> mkdir darshini-install
+> cp -r BITS-Darshini/* darshini-install/
+> cd darshini-install
+```
+
 ## Setting up Vagrant
 Open a shell, cd into the root of the BITS-Darshini repository, and type the following command:
 ```bash
