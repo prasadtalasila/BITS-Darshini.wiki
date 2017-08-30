@@ -41,8 +41,39 @@ Make sure no other application is running on port 8080.
 
 The other instructions like (re)starting the server, checking the logs etc. are similar to manual build instructions given below.
 
+
+# Host Installation
+This scenario covers direct installation of BITS Darshini on the host operating system; we do not use the virtualization technologies during this type of installation.
+
+Copy code base to a separate installation directory
+```bash
+> git clone https://github.com/prasadtalasila/BITS-Darshini.git -b dev
+> mkdir darshini-install
+> cp -r BITS-Darshini/* darshini-install/
+> cd darshini-install
+```
+Install the software and its dependencies using the command:
+```bash
+> sudo bash scripts/install.sh
+```
+To build BITS-Darshini, run the following maven commands:
+```bash
+> mvn clean package
+> bash scripts/redeploy.sh
+```
+
+The application can be accessed from your browser on the url - 
+```
+http://localhost:8080/protocolanalyzer/
+``` 
+Make sure no other application is running on port 8080.
+
+The other instructions like (re)starting the server, checking the logs etc. are similar to manual build instructions given below.
+
+
 # Manual Build
 
+<details><summary>Step-by-step instructions for manual build of BITS Darshini</summary>
 This is a Maven application and hence can be built with maven. Make sure you have Maven installed on you system.
 
 ## Command line
@@ -206,3 +237,4 @@ If for the large pcap files, your experiment is throwing out of memory (or java 
 CATALINA_OPTS="$CATALINA_OPTS -server -Xms512m -Xmx2048m"
 ```
 where "Xmx" is the maximum amount of memory you want to grant to Tomcat. Make sure whatever number you fill in, your hardware is capable of supporting it (accounting for other processes running as well)
+</details>
