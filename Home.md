@@ -21,7 +21,7 @@ This will give you access to vagrant machine running the BITS-Darshini instance.
 To build BITS-Darshini, ssh into the vagrant machine and use the following commands:
 ```bash
 > mvn clean package
-> mvn tomcat7:redeploy
+> bash scripts/redeploy.sh
 ```
 
 The application can be accessed from your browser on the url - 
