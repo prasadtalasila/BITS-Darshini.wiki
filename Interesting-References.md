@@ -55,7 +55,7 @@ http://tomcat.apache.org/tomcat-8.0-doc/monitoring.html
 [JAMon](http://jamonapi.sourceforge.net/)    
 [JVM profiling tools](https://github.com/jvm-profiling-tools)    
 [InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
-
+[statsd jvm profiler](https://github.com/etsy/statsd-jvm-profiler)    
 
 ### Elastic Search ###
 [docker-elasticsearch](https://github.com/dockerfile/elasticsearch)
