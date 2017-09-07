@@ -63,6 +63,7 @@ http://tomcat.apache.org/tomcat-8.0-doc/monitoring.html
 ### Visualization ###
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash), [tutorial](https://logz.io/learn/complete-guide-elk-stack/)   
 [Grafana](https://grafana.com/) - useful for visualization of performance metrics, also called as Kibana for metrics    
+[metrics](https://github.com/dropwizard/metrics) - A dropwizard (java) library for reporting metrics    
 [Kibana](https://www.elastic.co/products/kibana) - useful for logs    
 [grafana and kibana comparison](https://www.reddit.com/r/sysadmin/comments/4av2r3/grafana_vs_elk/)    
 FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)   
