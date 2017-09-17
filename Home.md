@@ -44,15 +44,15 @@ The other instructions like (re)starting the server, checking the logs etc. are 
 #### Halting vagrant
 When the application is not in use, halt the vagrant machine so that unnecessary resource consumption doesn't happen. 
 ```bash
->exit
->vagrant halt
+> exit
+> vagrant halt
 ```
 
 #### Restarting vagrant
-To restart the machine and use the appliaction, use the following commands:
+To restart the machine and use the application, use the following commands:
 ```bash
->vagrant up
->vagrant ssh
+> vagrant up
+> vagrant ssh
 ```
 
 The application can once again be accessed from your browser.
