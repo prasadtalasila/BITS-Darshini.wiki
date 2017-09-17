@@ -46,14 +46,14 @@ When the application is not in use, halt the vagrant machine so that unnecessary
 ```bash
 >exit
 >vagrant halt
-```bash
+```
 
 #### Restarting vagrant
 To restart the machine and use the appliaction, use the following commands:
 ```bash
 >vagrant up
 >vagrant ssh
-```bash
+```
 
 The application can once again be accessed from your browser.
 
