@@ -22,6 +22,7 @@ Enter experiment name, description and the entire path address of the pcap file 
 
 ![Diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/Usage5.png)
 
+<<<<<<< HEAD
 Click on *FILE*. Select the graph.p4 file in the data folder. Click on *VALIDATE* in the top left corner. Once your graph has been validated, click *ANALYZE*. The following page will appear.
 
 ![Diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/Usage7.png)
@@ -29,4 +30,7 @@ Click on *FILE*. Select the graph.p4 file in the data folder. Click on *VALIDATE
 Click on *POPULATE TABLE* to view the results of the experiment.
 
 ![Diagram](https://raw.githubusercontent.com/wiki/prasadtalasila/PacketAnalyzer/img/Usage6.png)
+=======
+Click on *FILE*. Select the graph.p4 file in the data folder. Click on *VALIDATE* in the top left corner. Once your graph has been validated, click *ANALYZE*.
+>>>>>>> ce053236cfb18a6384b0a62ec5d14470e21b96ab
 
