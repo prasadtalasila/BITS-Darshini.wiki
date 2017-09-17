@@ -41,6 +41,24 @@ Make sure no other application is running on port 8080.
 
 The other instructions like (re)starting the server, checking the logs etc. are similar to manual build instructions given below.
 
+#### Halting vagrant
+When the application is not in use, halt the vagrant machine so that unnecessary resource consumption doesn't happen. 
+```bash
+>exit
+>vagrant halt
+```bash
+
+#### Restarting vagrant
+To restart the machine and use the appliaction, use the following commands:
+```bash
+>vagrant up
+>vagrant ssh
+```bash
+
+The application can once again be accessed from your browser.
+
+Note that `vagrant up` won't take as much time to complete as it did the first time.
+
 
 # Host Installation
 <details><summary>This scenario covers direct installation of BITS Darshini on the host operating system; we do not use the virtualization technologies during this type of installation.</summary>
