@@ -44,6 +44,7 @@ REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-framewo
 flame graphs - [home page](http://www.brendangregg.com/flamegraphs.html), [github](https://github.com/brendangregg/FlameGraph), usage articles-[1](http://blog.jerometerry.com/2016/12/generating-java-mixed-mode-flame-graphs.html),[2](https://gist.github.com/kayousterhout/7008a8ebf2babeedc7ce6f8723fd1bf4),[3](http://psy-lob-saw.blogspot.in/2017/02/flamegraphs-intro-fire-for-everyone.html), [from Java flight recorder to flame graph](https://github.com/chrishantha/jfr-flame-graph),     
 [Brief comparison](https://blog.idrsolutions.com/2014/06/java-performance-tuning-tools/)    
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
+[satoris](https://www.autoletics.com/tools/satoris) - performance tuning tool    
 [GCViewer](http://www.tagtraum.com/gcviewer.html)    
 [Java Mission Control](http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html)    
 JProbe - [review](http://www.javaperformancetuning.com/tools/jprobe/)    
@@ -64,6 +65,7 @@ http://tomcat.apache.org/tomcat-8.0-doc/monitoring.html
 ELK Stack - [Logstash cookbook](https://github.com/lusis/chef-logstash), [tutorial](https://logz.io/learn/complete-guide-elk-stack/)   
 [Grafana](https://grafana.com/) - useful for visualization of performance metrics, also called as Kibana for metrics    
 [metrics](https://github.com/dropwizard/metrics) - A dropwizard (java) library for reporting metrics    
+[Probes Open API](http://autoletics.github.io/probes-api/) - metering API    
 [Kibana](https://www.elastic.co/products/kibana) - useful for logs    
 [grafana and kibana comparison](https://www.reddit.com/r/sysadmin/comments/4av2r3/grafana_vs_elk/)    
 FloVis (https://web.cs.dal.ca/~sbrooks/projects/NetworkVis/index.html)   
