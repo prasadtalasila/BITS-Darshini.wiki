@@ -57,6 +57,7 @@ http://tomcat.apache.org/tomcat-8.0-doc/monitoring.html
 [JVM profiling tools](https://github.com/jvm-profiling-tools)    
 [InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
 [statsd jvm profiler](https://github.com/etsy/statsd-jvm-profiler)    
+[JVM garbage collection algorithms](http://blog.takipi.com/garbage-collectors-serial-vs-parallel-vs-cms-vs-the-g1-and-whats-new-in-java-8/?utm_source=blog&utm_medium=in-post&utm_content=java9top&utm_campaign=java)
 
 ### Elastic Search ###
 [docker-elasticsearch](https://github.com/dockerfile/elasticsearch)
