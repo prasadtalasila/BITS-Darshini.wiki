@@ -90,6 +90,12 @@ Install the software, comparable tools and their dependencies using the command:
 > sudo bash scripts/install.sh
 > sudo bash scripts/tool-install.sh
 ```
+Export PATH environment variable for broIDS
+```bash
+> echo "export PATH=$PATH:/usr/local/bro/bin">> ~/.bashrc
+> source ~/.bashrc
+```
+
 To build BITS-Darshini, run the following maven commands:
 ```bash
 > mvn clean package
@@ -269,6 +275,12 @@ To install these tools, run
 > sudo bash scripts/tool-install.sh
 ```
 During installation, you will asked to choose options for saving ipv4 and ipv6 tables (by iptables-persistence package) and allowing non-sudoers to capture packets (by dumpcap package). Choose all these options as YES.
+
+Export PATH environment variable for broIDS
+```bash
+> echo "export PATH=$PATH:/usr/local/bro/bin">> ~/.bashrc
+> source ~/.bashrc
+```
 
 
 ## Appendix B - Tomcat7 Java Heap Space Exceeded Issue
