@@ -54,11 +54,26 @@ To restart the machine and use the application, use the following commands:
 > vagrant up
 > vagrant ssh
 ```
-
+          
 The application can once again be accessed from your browser.
 
-Note that `vagrant up` won't take as much time to complete as it did the first time.
+Note that `vagrant up` won't take as much time to complete as it did the first time.    
 
+#### Installing other tools ###
+There are more stable and popular tools that does packet parsing and analysis. We consider bro IDS, ntopng and tshark for comparison of performance.           
+
+To install these tools, run
+```bash
+> vagrant ssh
+> sudo bash scripts/tool-install.sh
+```
+During installation, you will asked to choose options for saving ipv4 and ipv6 tables (by iptables-persistence package) and allowing non-sudoers to capture packets (by dumpcap package). Choose all these options as YES.
+
+At the end, logout of vagrant machine and login again to make the settings take effect.
+```bash
+> exit
+> vagrant ssh
+```
 
 # Host Installation
 <details><summary>This scenario covers direct installation of BITS Darshini on the host operating system; we do not use the virtualization technologies during this type of installation.</summary>
@@ -70,9 +85,10 @@ Copy code base to a separate installation directory
 > cp -r BITS-Darshini/* darshini-install/
 > cd darshini-install
 ```
-Install the software and its dependencies using the command:
+Install the software, comparable tools and their dependencies using the command:
 ```bash
 > sudo bash scripts/install.sh
+> sudo bash scripts/tool-install.sh
 ```
 To build BITS-Darshini, run the following maven commands:
 ```bash
@@ -243,12 +259,24 @@ After a successful deployment, the application can be accessed on following URL 
 http://localhost:8080/protocolanalyzer/
 ```
 
+
+## Installing other tools ##
+There are more stable and popular tools that does packet parsing and analysis. We consider bro IDS, ntopng and tshark for comparison of performance.           
+
+To install these tools, run
+```bash
+> vagrant ssh
+> sudo bash scripts/tool-install.sh
+```
+During installation, you will asked to choose options for saving ipv4 and ipv6 tables (by iptables-persistence package) and allowing non-sudoers to capture packets (by dumpcap package). Choose all these options as YES.
+
+
 ## Appendix B - Tomcat7 Java Heap Space Exceeded Issue
 
 When Tomcat is run as a service, by default it is configured to run with very little java space (128MB to be precise! Check out **JAVA_OPTS** in /etc/default/tomcat7 file..)
 
 If for the large pcap files, your experiment is throwing out of memory (or java heap space error) then you can increase the default threshold by overriding it. **Don't alter the aforementioned file directly.** The recommended way to override tomcat default configurations is as follows - 
-
+            
 * Open a file named **setenv.sh** in ```$CATALINA_HOME/bin/``` directory (```$CATALINA_HOME``` would usually be ```/usr/share/tomcat7```)
 * Add the line similar to the following - 
 ```bash
