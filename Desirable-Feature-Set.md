@@ -8,7 +8,10 @@ This page lists all the features that can be added to the packet analyzer.
 ### Remote Probes ###
 1. Using NETCONF protocol (http://www.netconfcentral.org/netconf_docs, http://trac.tools.ietf.org/wg/netconf/trac/wiki (lots of Java-based tools available, https://github.com/YangModels/yang/, https://tools.ietf.org/html/draft-ietf-netmod-yang-json-07)   
    Remote probes would be of enormous interest in SNMP / SDN / IoT kind of architectures.    
-2. Complying with IPFIX/PSAMP and other IETF measurement standards 
+2. Complying with IPFIX/PSAMP and other IETF measurement standards     
+3. Think of ways to model the distributed packet processing frameworks such as VAST, ProgME and goProbe.    
+4. Optimize for maximum throughput performance rather than for minimum number of pipeline stages. 
+
 
 ***
    
