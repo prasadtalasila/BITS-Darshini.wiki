@@ -17,6 +17,7 @@ This page lists all the features that can be added to the packet analyzer.
    
 * Aggregate functions and the respective theory for generic packet analyzer part of the analyzer cell.   
 * Database migration to NoSQL databases. What is an appropriate database? Is there anything better than Cassandra?      
+* [Apache Arrow](https://arrow.apache.org/) or Redis are good candidates for in-memory databases.
 
 ***
    
