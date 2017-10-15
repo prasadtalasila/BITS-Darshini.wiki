@@ -120,6 +120,7 @@ Drools - Java Rule Engine - [website](http://www.drools.org/), [GitHub](https://
 ### Generic References ###
 [List of open source Java tools / libraries](https://java-source.net/)    
 Sakai Project, an Inspiration - [github](https://github.com/sakaiproject/sakai), [website](https://sakaiproject.org/)    
+[Idyll](https://github.com/idyll-lang/idyll) - Interactive Document Language in Markdown    
 [Java Lite](http://javalite.io/) - light-weight Java Web App framework    
 socket.io - [Github](https://github.com/socketio), [p2p](https://github.com/socketio/socket.io-p2p)    
 JSON - [streaming json using oboe.js](http://oboejs.com/)    
