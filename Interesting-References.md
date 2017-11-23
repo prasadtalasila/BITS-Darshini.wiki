@@ -14,6 +14,10 @@ See Spring Integration framework
 * [Spring Cloud Dataflow](http://cloud.spring.io/spring-cloud-dataflow/)    
 
 
+### Google Guice ###
+[Comparison with Spring](http://www.theserverside.com/feature/Spring-vs-Guice-The-Clash-of-the-IOC-Containers)    
+[Github home page](https://github.com/google/guice)    
+
 
 ### Security ###
 Elastic Search security - [review](https://sematext.com/blog/2017/01/18/elasticsearch-security-authentication-encryption-backup/?utm_medium=social&utm_source=Quora&utm_campaign=elasticsearch-security&utm_content=blog), [search guard](https://github.com/floragunncom/search-guard), [security plug-ins](https://www.elastic.co/guide/en/elasticsearch/plugins/current/security.html)    
