@@ -12,7 +12,7 @@ See Spring Integration framework
 * https://github.com/spring-projects/spring-integration/tree/master/spring-integration-ip/src/main/java/org/springframework/integration/ip/tcp/serializer   
 * [Spring flo](https://docs.pivotal.io/spring-flo/)    
 * [Spring Cloud Dataflow](http://cloud.spring.io/spring-cloud-dataflow/)    
-
+* [Spring Plugin Framework](https://github.com/spring-projects/spring-plugin) - a light weight alternative to OSGi system.    
 
 ### Google Guice ###
 [Comparison with Spring](http://www.theserverside.com/feature/Spring-vs-Guice-The-Clash-of-the-IOC-Containers)    
