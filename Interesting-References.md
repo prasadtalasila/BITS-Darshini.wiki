@@ -134,3 +134,4 @@ UMLGraph - [code](https://github.com/dspinellis/UMLGraph), [docs](https://www.sp
 [gi](https://github.com/dspinellis/gi) - git based issue management system    
 backbone - [tutorial](http://www.codeproject.com/Articles/795965/BackBone-Tutorial-Part-Introduction-to-Backbone-Js), [website](http://backbonejs.org/), [mvc perspective](https://lostechies.com/derickbailey/2011/12/23/backbone-js-is-not-an-mvc-framework/)     
 [Apache XMLGraphics libraries](https://xmlgraphics.apache.org/) - has Batik and FOP libraries which are good at manipulating and rendering SVG and PDF documents.    
+[Apache Beam](https://beam.apache.org/) - Implement batch and streaming data processing jobs that run on any execution engine.    
