@@ -24,7 +24,7 @@ which indicates that the class should use Spring's JUnit facilities
 
 And also : 
 
-    @ContextConfiguration(classes = XYZ.class, loader = AnnotationConfigContextLoader.class)
+    @ContextConfiguration(classes = XYZConfig.class, loader = AnnotationConfigContextLoader.class)
 which indicates the the class to be tested.
 
 [Sample Unit test](https://github.com/prasadtalasila/BITS-Darshini/blob/dev/src/test/java/unit/in/ac/bits/protocolanalyzer/analyzer/PerformanceMetricsTest.java)
