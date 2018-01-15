@@ -1,0 +1,1 @@
+Helpful notes on the use of JProfiler and VisualVM
