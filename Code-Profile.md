@@ -16,3 +16,7 @@ The information about the pcap files is available in the following table.
 | Test1 |  |  |  |  |
 | Test2 |  |  |  |  |
 
+We also need a flame graph to know the contribution of the individual classes to the overall execution time.
+
+### References ###
+1. [Notes on Profilers](https://github.com/prasadtalasila/BITS-Darshini/wiki/Notes-on-Profilers)
