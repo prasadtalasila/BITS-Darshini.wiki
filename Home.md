@@ -29,6 +29,7 @@ This will give you access to vagrant machine running the BITS-Darshini instance.
 #### Working with the instance
 To build BITS-Darshini, ssh into the vagrant machine and use the following commands:
 ```bash
+> cd /home/ubuntu/darshini
 > mvn clean package
 > bash scripts/redeploy.sh
 ```
