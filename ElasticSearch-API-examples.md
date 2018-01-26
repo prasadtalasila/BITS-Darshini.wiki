@@ -1,4 +1,4 @@
-[Postman](https://www.getpostman.com) is used to construct requests quickly, save them for later use and analyze the responses sent by the API. Postman can dramatically cut down the time required to test and develop APIs.
+[POSTMAN](https://www.getpostman.com) is used to construct requests quickly, save them for later use and analyze the responses sent by the API. Postman can dramatically cut down the time required to test and develop APIs.
 
 ### Get details about all experiments
 
