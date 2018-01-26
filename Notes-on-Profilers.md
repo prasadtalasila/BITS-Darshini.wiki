@@ -19,7 +19,10 @@ Second, open JProfiler and select 'attach to a running JVM' option. Select the r
 
 Select the instrumentation option for detailed information. The JProfiler starts profiling. 
 
-Record the data for whatever option you want to install, and display the required results.  
+Record the data for whatever option you want to install, and display the required results.
+
+**TO RUN USING TOMCAT8.5 AS RUNNING JVM**  
+
 
 
 The following are the available options.
