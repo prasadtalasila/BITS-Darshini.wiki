@@ -1,23 +1,13 @@
 This page details steps required to get started with the development of BITS-Darshini.
 
+## Code Editing
 
-## Install ##
-
-### Using Vagrant Setup ###
-
-### Non-Vagrant, Regular Setup ###
-
-
-***
-
-## Code Editing ##
-
-#### Using Sublime / Atom ####
-Sublime / Atom are two popular code editors.
+#### Advice on IDEs
+Sublime / Atom are two popular code editors. But none of them provide a continuous compilation and code coverage features supported in Eclipse IDE / JetBrains IntelliJ IDEA. So you are encouraged to use Eclipse or JetBrains IDEs.
 
 
 
-#### Using Eclipse IDE ####
+#### Using Eclipse IDE
 We suggest Eclipse IDE for development of this Spring-based project. Eclipse IDE offers automatic JIT compilation and jar file generation options. We use [lombok](https://projectlombok.org/) in the project. To integrate lombok with Eclipse, follow the steps given below.
 
 1. Install Eclipse Neon release
