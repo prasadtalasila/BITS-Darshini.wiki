@@ -1,6 +1,7 @@
 [Home](https://github.com/prasadtalasila/PacketAnalyzer/wiki)
    
 ### User Documents
++ [Install](https://github.com/prasadtalasila/BITS-Darshini/wiki/Install)
 + [Usage Tutorial](https://github.com/prasadtalasila/BITS-Darshini/wiki/Usage-Tutorial)
 
 ### Development Documents
