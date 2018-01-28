@@ -15,6 +15,7 @@
     + [Interpretation of JProfiler Results](https://github.com/prasadtalasila/BITS-Darshini/wiki/Interpretation-of-JProfiler-Result) 
 + [Technical Terms](https://github.com/prasadtalasila/BITS-Darshini/wiki/Technical-Terms)
 + [Branch History](https://github.com/prasadtalasila/BITS-Darshini/wiki/Branch-History)    
++ [Refactoring Suggestions](https://github.com/prasadtalasila/BITS-Darshini/wiki/Refactoring-suggestions)
 
 ### Architecture and Design Documents
 + [Project Goals](https://github.com/prasadtalasila/BITS-Darshini/wiki/Project-Goals)
