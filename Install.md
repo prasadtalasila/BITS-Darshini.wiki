@@ -27,7 +27,7 @@ This will give you access to vagrant machine running the BITS-Darshini instance.
 #### Working with the instance
 To build BITS-Darshini, ssh into the vagrant machine and use the following commands:
 ```bash
-> cd /home/ubuntu/darshini
+> cd /home/vagrant/darshini
 > mvn clean package
 > bash scripts/redeploy.sh
 ```
@@ -64,7 +64,7 @@ There are more stable and popular tools that does packet parsing and analysis. W
 To install these tools, run
 ```bash
 > vagrant ssh
-> sudo bash scripts/tool-install.sh
+> bash scripts/tool-install.sh
 ```
 During installation, you will asked to choose options for saving ipv4 and ipv6 tables (by iptables-persistence package) and allowing non-sudoers to capture packets (by dumpcap package). Choose all these options as YES.
 
