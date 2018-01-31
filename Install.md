@@ -86,14 +86,8 @@ Copy code base to a separate installation directory
 ```
 Install the software, comparable tools and their dependencies using the command:
 ```bash
-> sudo bash scripts/install.sh
-> sudo bash scripts/tool-install.sh
-```
-Export PATH environment variable for broIDS
-```bash
-> echo "export PATH=$PATH:/usr/local/bro/bin">> ~/.bashrc
-> source ~/.bashrc
-```
+> bash scripts/install.sh
+> bash scripts/tool-install.sh
 
 To build BITS-Darshini, run the following maven commands:
 ```bash
