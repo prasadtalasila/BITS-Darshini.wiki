@@ -13,6 +13,8 @@ See Spring Integration framework
 * [Spring flo](https://docs.pivotal.io/spring-flo/)    
 * [Spring Cloud Dataflow](http://cloud.spring.io/spring-cloud-dataflow/)    
 * [Spring Plugin Framework](https://github.com/spring-projects/spring-plugin) - a light weight alternative to OSGi system.    
+* [Spring Component Scan](https://dzone.com/articles/spring-component-scan) - load spring  components from different directories.
+* [Spring technical Terms](https://springframework.guru/spring-framework-annotations/)
 
 ### Google Guice ###
 [Comparison with Spring](http://www.theserverside.com/feature/Spring-vs-Guice-The-Clash-of-the-IOC-Containers)    
