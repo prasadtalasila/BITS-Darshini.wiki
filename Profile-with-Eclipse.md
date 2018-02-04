@@ -4,8 +4,15 @@ Profile with Eclipse
 
 First, run the BITS-Darshini project onto Eclipse, by choosing a project from file. 
 
-Second, open JProfiler and select 'attach to a running JVM' option. Select the running project. 
+Second, open JProfiler and select 'attach to a running JVM' option. Select the running project.
+[[img/ProfilerStart.png]]
 
-Select the instrumentation option for detailed information. The JProfiler starts profiling. 
+[[img/StartCenter.png]] 
+
+Select the instrumentation option for detailed information. 
+[[img/SessionStartup.png]]
+
+Modify the JVM exit action according to your need and click OK.
+[[img/SessionStartup1.png]]
 
 Record the data for whatever option you want to install, and display the required results.
