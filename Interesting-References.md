@@ -138,3 +138,4 @@ backbone - [tutorial](http://www.codeproject.com/Articles/795965/BackBone-Tutori
 [Apache XMLGraphics libraries](https://xmlgraphics.apache.org/) - has Batik and FOP libraries which are good at manipulating and rendering SVG and PDF documents.    
 [Apache Beam](https://beam.apache.org/) - Implement batch and streaming data processing jobs that run on any execution engine.    
 [particle.js](https://github.com/VincentGarreau/particles.js) - for displaying large, dynamic graphs    
+Java Naming and Directory Interface (JNDI) - [Java World review](https://www.javaworld.com/article/2076888/core-java/jndi-overview--part-1--an-introduction-to-naming-services.html), [Oracle trail](https://docs.oracle.com/javase/jndi/tutorial/trailmap.html), [Java EE in aNutShell](https://docstore.mik.ua/orelly/java-ent/jenut/ch06_02.htm)     
