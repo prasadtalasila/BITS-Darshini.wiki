@@ -16,3 +16,11 @@ Modify the JVM exit action according to your need and click OK.
 [[img/SessionStartup1.png]]
 
 Record the data for whatever option you want to install, and display the required results.
+
+
+**TO INTEGRATE ECLIPSE WITH JPROFILER**
+
+Jprofiler can be integrated with Eclipse so that profiling can be done from within eclipse.
+Please visit the following [link](https://www.ej-technologies.com/products/jprofiler/ide-eclipse.html) to integrate Jprofiler with eclipse.
+ 
+
