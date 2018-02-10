@@ -4,7 +4,8 @@
 1. Each [Generic Analyzer Cell](https://github.com/prasadtalasila/BITS-Darshini/blob/b68e10745dce20cbb3107df43750325bd2ca5752/src/main/java/in/ac/bits/protocolanalyzer/analyzer/AnalyzerCell.java) gives a packet to the next cell on [line-174](https://github.com/prasadtalasila/BITS-Darshini/blob/b68e10745dce20cbb3107df43750325bd2ca5752/src/main/java/in/ac/bits/protocolanalyzer/analyzer/AnalyzerCell.java#L174). The packet is offered on a time-bound basis (please see [line-111](https://github.com/prasadtalasila/BITS-Darshini/blob/b68e10745dce20cbb3107df43750325bd2ca5752/src/main/java/in/ac/bits/protocolanalyzer/analyzer/AnalyzerCell.java#L111)). This arrangement has the potential to lose packets between pipeline stages.
 1. The packet reception part of AnalyzerCell.java uses poll() method which sporadically gives `null` values. This is giving raise to thread exceptions and incorrect program termination.
 1. During the packet processing, a custom analyzer can receive a packet, determine the payload, copy the headers and pass on the packet to the next stage in the pipeline. This is the principle of fast path - slow path applied to analyzer cell itself. In order to make this possible, the analyzer cell may need to have threads in itself. Rather, the custom analyzers need to be active threads.
-
+1. Update all the dependencies to the latest versions.
+1. Move the application configuration variables to correct locations, see [issue #90](https://github.com/prasadtalasila/BITS-Darshini/issues/90).
 
 ### Future Improvements (after testing, refactoring and bug fixes)
 1. Support for new protocols, [see issue #36](https://github.com/prasadtalasila/BITS-Darshini/issues/36).
@@ -22,6 +23,8 @@
     1. Input validation on all pages of front-end, [see issue #39](https://github.com/prasadtalasila/BITS-Darshini/issues/39).
     1. Integrate markdown editor into the experimental description page. The editor must support text and code editing for P4 graphs, see issues [#99](https://github.com/prasadtalasila/BITS-Darshini/issues/99), [#104](https://github.com/prasadtalasila/BITS-Darshini/issues/104).
     1. Keyboard navigation of the webpages, [see issue #77](https://github.com/prasadtalasila/BITS-Darshini/issues/77).
+1. Move all the model (data structure) logic to the backend, see [issue #126](https://github.com/prasadtalasila/BITS-Darshini/issues/126). 
 1. Scripts for common tasks, see [issue #72](https://github.com/prasadtalasila/BITS-Darshini/issues/72).
 1. Architectural lessons from other projects, [see issue #16](https://github.com/prasadtalasila/BITS-Darshini/issues/16).
 1. Dynamic switching of persistence mode with multi-DB support, see [issue #98](https://github.com/prasadtalasila/BITS-Darshini/issues/98).
+1. Elastic Stack optimization, see [issue #51](https://github.com/prasadtalasila/BITS-Darshini/issues/51).
