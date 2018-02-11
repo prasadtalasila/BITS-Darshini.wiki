@@ -75,4 +75,5 @@ BITS-Darshini project uses Git version control system. You can get started with 
 
 
 #### References
+1. Egit tutorials - [from Eclipse](https://eclipsesource.com/blogs/tutorials/egit-tutorial/), [Vogella](http://www.vogella.com/tutorials/EclipseGit/article.html)
 1. [Separating IDE Workspaces from code repositories](https://developers.redhat.com/blog/2013/09/24/separating-ide-wkspcs-code-repos/).
