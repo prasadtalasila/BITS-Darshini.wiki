@@ -15,6 +15,7 @@ See Spring Integration framework
 * [Spring Plugin Framework](https://github.com/spring-projects/spring-plugin) - a light weight alternative to OSGi system.    
 * [Spring Component Scan](https://dzone.com/articles/spring-component-scan) - load spring  components from different directories.
 * [Spring technical Terms](https://springframework.guru/spring-framework-annotations/)
+* [Spring core tutorials by boraji](https://www.boraji.com/category/spring-core)
 
 ### Google Guice ###
 [Comparison with Spring](http://www.theserverside.com/feature/Spring-vs-Guice-The-Clash-of-the-IOC-Containers)    
@@ -47,7 +48,7 @@ REST frameworks in Java - [1](http://www.coolcoder.in/2015/02/6-powerful-framewo
 [Spark](http://sparkjava.com/)    
 
 ### Application Debugging / Profiling ###
-flame graphs - [home page](http://www.brendangregg.com/flamegraphs.html), [github](https://github.com/brendangregg/FlameGraph), usage articles-[1](http://blog.jerometerry.com/2016/12/generating-java-mixed-mode-flame-graphs.html),[2](https://gist.github.com/kayousterhout/7008a8ebf2babeedc7ce6f8723fd1bf4),[3](http://psy-lob-saw.blogspot.in/2017/02/flamegraphs-intro-fire-for-everyone.html), [from Java flight recorder to flame graph](https://github.com/chrishantha/jfr-flame-graph),     
+flame graphs - [home page](http://www.brendangregg.com/flamegraphs.html), [github](https://github.com/brendangregg/FlameGraph), usage articles-[1](https://blog.codecentric.de/en/2017/09/jvm-fire-using-flame-graphs-analyse-performance/),[2](https://gist.github.com/kayousterhout/7008a8ebf2babeedc7ce6f8723fd1bf4),[3](http://psy-lob-saw.blogspot.in/2017/02/flamegraphs-intro-fire-for-everyone.html), [4]((http://blog.jerometerry.com/2016/12/generating-java-mixed-mode-flame-graphs.html)), [from Java flight recorder to flame graph](https://github.com/chrishantha/jfr-flame-graph),     
 [Brief comparison](https://blog.idrsolutions.com/2014/06/java-performance-tuning-tools/)    
 VisualVM - [1](https://visualvm.github.io/), [2](https://visualvm.java.net/gettingstarted.html)    
 [satoris](https://www.autoletics.com/tools/satoris) - performance tuning tool    
