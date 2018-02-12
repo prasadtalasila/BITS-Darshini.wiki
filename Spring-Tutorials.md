@@ -1,8 +1,7 @@
 
 ### Spring Terminology
+* [Component](https://github.com/prasadtalasila/BITS-Darshini/wiki/Component)
 
-
-### Tests
 
 
 ### References
