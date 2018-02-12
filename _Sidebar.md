@@ -13,7 +13,7 @@
     + [Profiling with Tomcat](https://github.com/prasadtalasila/BITS-Darshini/wiki/Profile-with-Tomcat)
     + [Profiling with Eclipse](https://github.com/prasadtalasila/BITS-Darshini/wiki/Profile-with-Eclipse)
     + [Interpretation of JProfiler Results](https://github.com/prasadtalasila/BITS-Darshini/wiki/Interpretation-of-JProfiler-Result) 
-+ [Technical Terms](https://github.com/prasadtalasila/BITS-Darshini/wiki/Technical-Terms)
++ [Spring Tutorials](https://github.com/prasadtalasila/BITS-Darshini/wiki/Spring-Tutorials)
 + [Branch History](https://github.com/prasadtalasila/BITS-Darshini/wiki/Branch-History)    
 + [Refactoring Suggestions](https://github.com/prasadtalasila/BITS-Darshini/wiki/Refactoring-suggestions)
 
