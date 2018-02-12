@@ -8,7 +8,6 @@
 + [Development Workflow](https://github.com/prasadtalasila/BITS-Darshini/wiki/Development-Workflow)    
 + [Coding Standards](https://github.com/prasadtalasila/BITS-Darshini/wiki/Coding-Standards)     
 + [Coding Style](https://github.com/prasadtalasila/PacketAnalyzer/wiki/Coding-Style)   
-+ [Writing Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/Writing-Tests)   
 + [Code Profile](https://github.com/prasadtalasila/BITS-Darshini/wiki/Code-Profile)    
     + [Profiling with Tomcat](https://github.com/prasadtalasila/BITS-Darshini/wiki/Profile-with-Tomcat)
     + [Profiling with Eclipse](https://github.com/prasadtalasila/BITS-Darshini/wiki/Profile-with-Eclipse)
