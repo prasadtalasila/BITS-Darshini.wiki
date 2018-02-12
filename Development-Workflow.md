@@ -69,8 +69,28 @@ BITS-Darshini project uses Git version control system. You can get started with 
 ## Deployment ##
 
 #### Complete Application ####
+Please follow the installation and build instructions specified in [install](https://github.com/prasadtalasila/BITS-Darshini/wiki/Install/) page to install the dependencies. Once a version of BITS Darshini is deployed to tomcat 8.5, you can develop in Eclipse and periodically redeploy the application.
+
+To redeploy BITS-Darshini, use the following commands:
+```bash
+> cd <path_to_darshini_git_directory>
+> mvn clean package
+> bash scripts/redeploy.sh
+```
+
+The application can be accessed from your browser on the url - 
+```
+http://localhost:8080/protocolanalyzer/
+``` 
+Make sure no other application is running on port 8080.
+
 
 #### Front-End Code ####
+If you are a front-end developer modifying files in [WEB-INF](https://github.com/prasadtalasila/BITS-Darshini/tree/dev/src/main/webapp/WEB-INF) directory, then you can take a short-cut to the deployment. You can modify the files and then execute the following commands to see the changes reflected in the web application running on Tomcat 8.5 server.
+```bash
+> cd <path_to_darshini_git_directory>
+> bash scripts/front-end.sh
+```
 
 
 
