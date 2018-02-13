@@ -1,11 +1,13 @@
 
 ### Spring Terminology
+* [Autowired](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Autowired)
 * [Component](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Component)
-* [Java Configuration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration)
+* [Configuration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration)
+* [Property Source](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Property-Source)
 
 ### Testing
-* [Unit Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Unit-Tests)
 * [Integration Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Integration-Tests)
+* [Unit Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Unit-Tests)
 
 ### SOLID Principles in Spring Framework
 * Single Responsibility Principle (SRP)
