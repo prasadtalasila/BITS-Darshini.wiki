@@ -5,6 +5,8 @@ http://medici.pnl.gov/ (framework for data intensive analysis)
 Pipeline used in ESB (https://developer.mulesoft.com/)      
 http://p4.org/ (language for specifying the parser configurations)   
 https://github.com/p4lang   
+[Java Plugin Framework](http://jpf.sourceforge.net/)    
+
 
 See Spring Integration framework
 
@@ -65,6 +67,8 @@ http://tomcat.apache.org/tomcat-8.0-doc/monitoring.html
 [InTrace](http://mchr3k.github.io/org.intrace/) and [other tools](http://mchr3k.github.io/org.intrace/related.html)       
 [statsd jvm profiler](https://github.com/etsy/statsd-jvm-profiler)    
 [JVM garbage collection algorithms](http://blog.takipi.com/garbage-collectors-serial-vs-parallel-vs-cms-vs-the-g1-and-whats-new-in-java-8/?utm_source=blog&utm_medium=in-post&utm_content=java9top&utm_campaign=java)
+Java Path Finder - [website](https://babelfish.arc.nasa.gov/trac/jpf/wiki)
+
 
 ### Elastic Search ###
 [docker-elasticsearch](https://github.com/dockerfile/elasticsearch)
