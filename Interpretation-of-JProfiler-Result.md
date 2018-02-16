@@ -86,3 +86,5 @@ Analyse the time complexity.
 f.)	Call tracer (Uses excessive memory)
 5.)	Threads
 [[img/ThreadHistory.png]]
+
+An essential link for more details: https://www.ej-technologies.com/products/jprofiler/features.html
