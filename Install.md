@@ -2,7 +2,7 @@ This page provides information about how to build and deploy the application. Fo
 
 # Vagrant based Installation
 #### Prerequisites
-To run a vagrant based instance of BITS-Darshini, please make sure you have [vagrant v2.0.2](https://www.vagrantup.com/docs/installation/) and [virtualbox v5.2](https://www.virtualbox.org/wiki/Downloads) installed on your system.
+To run a vagrant based instance of BITS-Darshini, please make sure you have [vagrant v2.0](https://www.vagrantup.com/docs/installation/) and [virtualbox v5.2](https://www.virtualbox.org/wiki/Downloads) installed on your system.
 
 #### Copy code base to a separate installation directory
 ```bash
