@@ -11,7 +11,7 @@ For learning the **basics** of Autowiring in Spring, refer the links below :
 Example usage of the @Autowired annotation in BITS-Darshini can be found using the links given below :
 1. [PerformanceMetricsTest.java](https://github.com/prasadtalasila/BITS-Darshini/blob/fdcbc6a14d896928888390ade3c91d31fdc091c5/src/test/java/unit/in/ac/bits/protocolanalyzer/analyzer/PerformanceMetricsTest.java#L24)
 
-(Observe the interaction of [`@ContextConfiguration`](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration) annotation and `@Autowired` annotation. `@ContextConfiguration` lets Spring know where to search for definitions of beans marked by `@Autowired` annotation for testing purposes.  Here, it points to PerformanceMetricsConfig.java, which is a [config class](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Integration-Tests) containing all required bean definitions.)
+(Observe the interaction of [`@ContextConfiguration`](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration) annotation and `@Autowired` annotation. `@ContextConfiguration` lets Spring know where to search for definitions of beans marked by `@Autowired` annotation for testing purposes.  Here, it points to PerformanceMetricsConfig.java, which is a [config class](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration) containing all required bean definitions.)
 
 2. [SaveRepository.java](https://github.com/prasadtalasila/BITS-Darshini/blob/fdcbc6a14d896928888390ade3c91d31fdc091c5/src/main/java/in/ac/bits/protocolanalyzer/persistence/repository/SaveRepository.java#L30)
  
