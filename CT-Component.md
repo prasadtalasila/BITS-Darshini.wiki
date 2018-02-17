@@ -14,12 +14,8 @@ The scanning mechanism can manually be invoked by using the `@ComponentScan` ann
             "in.ac.bits.protocolanalyzer.analyzer.network"
     }
 
-Component scan for    
- - unit tests    
- - integration tests    
- - config    
-
 
 #### References
-1. https://www.boraji.com/index.php/spring-4-auto-component-scanning-example
-1. https://blog.codecentric.de/en/2012/07/spring-dependency-injection-styles-why-i-love-java-based-configuration/
+1. [Basic Turorial](https://springframework.guru/spring-component-scan/)
+2. https://www.boraji.com/index.php/spring-4-auto-component-scanning-example
+3. https://blog.codecentric.de/en/2012/07/spring-dependency-injection-styles-why-i-love-java-based-configuration/
