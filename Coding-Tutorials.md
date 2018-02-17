@@ -4,10 +4,25 @@
 * [Bean](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Bean)
 * [Component](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Component)
 * [Component Scan](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Component-Scan)
+* [Configurable](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configurable)
 * [Configuration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration)
 * [Controller](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Controller)
+* [Id](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Id)
 * [Property Source](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Property-Source)
+* [Qualifier](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Qualifier)
+* [RequestMapping](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-RequestMapping)
+* [Scope](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Scope)
 * [Service](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Service)
+
+
+
+### Other Annotations
+* [Document](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Document)
+* [EnableElasticsearchRepositories](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-EnableElasticsearchRepositories)
+* [Getter](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Getter)
+* [Log4j](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Log4j)
+* [Setter](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Setter)
+
 
 ### Testing
 * [Integration Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Integration-Tests)
