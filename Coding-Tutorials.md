@@ -2,8 +2,10 @@
 ### Spring Terminology
 * [Autowired](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Autowired)
 * [Component](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Component)
+* [Component Scan](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Component-Scan)
 * [Configuration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration)
 * [Property Source](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Property-Source)
+* [Service](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Service)
 
 ### Testing
 * [Integration Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Integration-Tests)
