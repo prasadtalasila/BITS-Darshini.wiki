@@ -1,5 +1,6 @@
 Autowiring feature of spring framework enables you to inject the object dependency implicitly. It internally uses setter or constructor injection.
 Note that Autowiring can't be used to inject primitive and string values. It works with reference only.
+Autowiring is used to make the code more decoupled and more testable. The @Autowired annotation on a field tells the Spring IoC Contatiner to look for equivalent beans for that field and inject them when an object of the class is created. This allows us to not worry about the class' dependencies on other classes.
 
 
 For learning the **basics** of Autowiring in Spring, refer the links below :
