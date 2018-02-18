@@ -21,9 +21,9 @@ The instructions for integration of Lombok into Eclipse IDE are available on [lo
 
 #### Development with Eclipse IDE
 BITS-Darshini project uses Git version control system. You can get started with the project by performing the following steps.
-1. Clone the project code base.
+1. We use [fork and pull](https://help.github.com/articles/using-pull-requests/) model of development. Clone the project code base from your fork.
     ```shell
-    > git clone https://github.com/prasadtalasila/BITS-Darshini.git -b dev
+    > git clone https://github.com/yourgithubusername/BITS-Darshini.git -b dev
     ```
 1. Open Eclipse
 1. Select File ---> Open Projects from File System
@@ -51,7 +51,7 @@ BITS-Darshini project uses Git version control system. You can get started with 
 
 1. Now you are ready to code for BITS-Darshini.
 
-1. We use [fork and pull](https://help.github.com/articles/using-pull-requests/) model of development. You would have to checkout the "dev" branch into another branch with an appropriate branch name. To do it, right click on project and select "Team ---> Switch To ---> New Branch".
+1. You would have to checkout the "dev" branch into another branch with an appropriate branch name. To do it, right click on project and select "Team ---> Switch To ---> New Branch".
 
 1. In the new window, give a name for the branch and remember to keep the checkmark in the checkbox for checkout.
 
