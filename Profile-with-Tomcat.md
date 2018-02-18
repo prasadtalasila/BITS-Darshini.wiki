@@ -31,6 +31,10 @@ Profile with Tomcat
 11. Click on OK. Choose JVM exit action accordingly. Start the Profiler!
 [[img/start_screen.png]]
 
+
+
+
+
 # Keep the following points in mind to avoid errors. 
 1. Make sure tomcat is not running before profiling.
 2. Appropriate permissions are provided to bin and lib folder of tomcat directory.
