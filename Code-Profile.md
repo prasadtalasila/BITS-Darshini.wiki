@@ -3,10 +3,23 @@
 ## BITS Darshini in Eclipse
 We shall use the information provided by JProfiler to fill the following table.
 
-| Class / Method | Time Complexity  | Pcap Name | Execution Time | Memory Consumption |
-|-------- |:----------:|:----------:|:----------:|:----------:|
-| Class1 |  |  |  |  |
-| Class1.method1() |  |  |  |  |
+### Profiling Context
+
+* Profiler Version: 
+* Eclipse Version:
+* Class being run: 
+* Code version: 
+* Computer Configuration:
+
+### Profiling Results
+
+| Pcap Name | AnalysisOnly  | Execution Time (sec) | Total Memory (MB) | top-10 Class.Method (% time) | top-10 Classes (% memory) |
+|:-------- |:----------|:----------|:----------|:----------|:----------|
+| test1.pcap |  |  |  |  |  |
+| test6.pcap |  |  |  |  |  |
+| test8.pcap |  |  |  |  |  |
+| test9.pcap |  |  |  |  |  |
+
 
 The information about the pcap files is available in the following table.    
 
