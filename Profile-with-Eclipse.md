@@ -30,13 +30,13 @@ change the filter from _Filter settings_ and also choose _JVM exit action_ accor
 [[img/heap1.png]]
 
 Select Heap Walker option and click on the _camera_ button and choose default setting by clicking on _OK_.
-[[img/head2.png]]
+[[img/heap2.png]]
 
 Select the object from the list to create a new object set for making analyzing objects easier.
-[[img/head3.png]]
+[[img/heap3.png]]
 
 You can look at various different views for your object set. 
-[[img/head4.png]]
+[[img/heap4.png]]
 
 ***
 Click on CPU views option to do memory and time analysis of your application. 
