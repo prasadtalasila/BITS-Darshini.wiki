@@ -6,6 +6,7 @@
 * [ComponentScan](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Component-Scan)
 * [Configurable](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configurable)
 * [Configuration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Configuration)
+* [ContextConfiguration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-ContextConfiguration)
 * [Controller](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Controller)
 * [Id](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Id)
 * [PropertySource](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Property-Source)
@@ -13,6 +14,7 @@
 * [RequestMapping](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-RequestMapping)
 * [Scope](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Scope)
 * [Service](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Service)
+* [WebAppConfiguration](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-WebAppConfiguration)
 
 
 
@@ -25,6 +27,7 @@
 
 
 ### Testing
+* [RunWith](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-RunWith)
 * [Integration Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Integration-Tests)
 * [Unit Tests](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Unit-Tests)
 
