@@ -7,6 +7,7 @@ The `@Component` annotation marks a java class as a bean so the component-scanni
         ...
     }
 
+The above annotation only works if the class using another class as bean is in the same package. For extending the scan mechanism to another package we use `ComponentScan`.
 The scanning mechanism can manually be invoked by using the `@ComponentScan` annotation. An example can be found below :
 
     @ComponentScan(basePackages = {
