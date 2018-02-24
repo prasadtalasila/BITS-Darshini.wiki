@@ -65,7 +65,8 @@ BITS-Darshini project uses Git version control system. You can get started with 
 
 1. Once the Build is complete, access the application from browser by typing `http://localhost:8080/protocolanalyzer/`. Now to execute the deployment test just type `http://localhost:8080/protocolanalyzer/test?protocolGraphPath=/home/BITS-Darshini/data/graph.p4&pcapPath=/home/BITS-Darshini/data/packet/DNS_Traffic000.pcap` in the address bar. If everything is correct you would see "Success" written on the screen. (Make sure you are providing the correct paths of the `graph.p4` and the `DNS_Traffic.pcap` present in your BITS-Darshini Folder. Do this for `packet_data.pcap` file present in the folder as well)
 
-1. Once you pass Unit, Integration and Deployment Tests through eclipse, you should now vagrant up your ssh machine and see if the application built in there also passes the deployment tests mentioned in the previous step. Only after this you should commit the changes by right clicking on project and selecting "Team ---> Add to Index" and then "Team ---> Commit".
+1. Once you pass Unit, Integration and Deployment Tests through eclipse, you should now copy the newly changed files from your git fork repository folder to the folder where you have your vagrant machine set up. 
+(NOTE: YOU SHOULD HAVE TWO FOLDERS, ONE FROM WHERE YOU PUSH YOUR COMMITS TO ORIGIN, THE OTHER IS THE ONE FROM WHERE YOU EXECUTE VAGRANT UP). Vagrant Up from the correct folder and see if the application built in there also passes the deployment tests mentioned in the previous step. Only after this you should commit the changes by right clicking on project and selecting "Team ---> Add to Index" and then "Team ---> Commit" from the previous folder.
 
 1. You get "Git Staging" window, provide commit message and click on "commit" button. Your code is now committed.
 
