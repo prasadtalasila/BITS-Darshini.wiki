@@ -1,7 +1,7 @@
 ### You will have to first install [Project Lombok](https://projectlombok.org/) for your IDE
 Follow the steps mentioned on [this page](https://projectlombok.org/setup/eclipse) if your IDE is Eclipse, else  checkout their install page for other IDEs. They have support for various Eclipse offshoots in addition to Intellij IDEA, Netbeans and Visual Studio Code.
 ### We use lombok in our code base for two main reasons:
-#### 1. To eliminate writing boilerplate code for our classes.
+#### 1. `@Data` - To eliminate writing boilerplate code for our classes.
 We do this by using the `@Data` annotation available to us through the lombok library.
 First we need to import the mentioned annotation. This is done by adding the line `import lombok.Data` to your import list of your class. After this annotate your class with `@Data`. [Example](https://github.com/prasadtalasila/BITS-Darshini/blob/dev/src/main/java/in/ac/bits/protocolanalyzer/persistence/repository/SaveRepository.java). And just like this you can now take advantage of the `@Data` annotation. The advantages have been mentioned below and have been quoted directly from [here](https://projectlombok.org/features/Data).
 
