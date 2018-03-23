@@ -23,6 +23,7 @@
 * [EnableElasticsearchRepositories](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-EnableElasticsearchRepositories)
 * [Getter](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Getter)
 * [Log4j](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Log4j)
+* [Project Lombok](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Project-Lombok)
 * [Setter](https://github.com/prasadtalasila/BITS-Darshini/wiki/CT-Setter)
 
 
