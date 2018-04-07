@@ -6,6 +6,10 @@
 1. During the packet processing, a custom analyzer can receive a packet, determine the payload, copy the headers and pass on the packet to the next stage in the pipeline. This is the principle of fast path - slow path applied to analyzer cell itself. In order to make this possible, the analyzer cell may need to have threads in itself. Rather, the custom analyzers need to be active threads.
 1. Update all the dependencies to the latest versions.
 1. Move the application configuration variables to correct locations, see [issue #90](https://github.com/prasadtalasila/BITS-Darshini/issues/90).
+1. The Experiment run by Session class does not indicate its status of completion to anyone. It is better to convert all the Runnable classes to Callable with Futures so that the completion status can be enquired from with in and outside the Session class.    
+    Without such a facility, we have to poll the Elastic Search in order to find out the completion status of the experiment. Please see issues [#95](https://github.com/prasadtalasila/BITS-Darshini/issues/95), [#109](https://github.com/prasadtalasila/BITS-Darshini/issues/109).
+1. When two experiments are started concurrently, the event bus of the custom analyzers get changed. All the event bus wirings / mappings of custom analyzers belonging of generic analyer cell get changed to the last created event bus. As expected, the last created event bus is the internal event bus of generic analyzer cells belonging the last created experiment. As a result, the elastic search queries from all experiments go to AnalysisRepository of last experiment. Thus only last created experiment finishes; none of the other experiments finish.    
+    Carefully check the autowiring of all event buses in an experiment. They should all be unique across the application.
 
 ### Future Improvements (after testing, refactoring and bug fixes)
 1. Support for new protocols, [see issue #36](https://github.com/prasadtalasila/BITS-Darshini/issues/36).
