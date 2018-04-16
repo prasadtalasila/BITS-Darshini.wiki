@@ -14,6 +14,8 @@ All of the above tools are also part of [Codacy](https://www.codacy.com) online 
 
 #### References ####
 
+1. [Clean code in Javascript](https://github.com/ryanmcdermott/clean-code-javascript)
+1. 
 1. [RTF : A Metric Leading to Agility](http://ronjeffries.com/xprog/articles/jatrtsmetric/), Ron Jeffries.
 1. [Measuring Agile Projects Using Running Tested Features Metrics](https://www.scrumalliance.org/community/articles/2016/august/measuring-agile-projects-using-running-tested-feat), Priyanjana Deb and Abhik Datta
 1. [The Joel Test: 12 steps to Better Code](http://www.joelonsoftware.com/articles/fog0000000043.html), Joel Spolsky    
