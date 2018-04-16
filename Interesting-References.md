@@ -6,6 +6,7 @@ Pipeline used in ESB (https://developer.mulesoft.com/)
 http://p4.org/ (language for specifying the parser configurations)   
 https://github.com/p4lang   
 [Java Plugin Framework](http://jpf.sourceforge.net/)    
+[rich text editor](https://quilljs.com/)    
 
 
 See Spring Integration framework
