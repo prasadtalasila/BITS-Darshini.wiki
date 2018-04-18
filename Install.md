@@ -22,7 +22,7 @@ It will typically take an hour or so for the `vagrant up` to complete, depending
 ```bash
 > vagrant ssh
 ```
-This will give you access to vagrant machine running the BITS-Darshini instance. `cd darshini` will take you to the working directory.
+This will give you access to vagrant machine running the BITS-Darshini instance. `cd /home/ubuntu/darshini` will take you to the working directory.
 
 #### Working with the instance
 To build BITS-Darshini, ssh into the vagrant machine and use the following commands:
