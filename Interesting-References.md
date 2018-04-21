@@ -120,6 +120,7 @@ mxgraph - [github](https://github.com/jgraph/mxgraph), [website](https://jgraph.
 [draw.io](https://github.com/jgraph/draw.io) - an open-source servlets web application that uses mxgraph    
 [Jgraphx](https://github.com/jgraph/jgraphx) - server-side equivalent of mxgraph; integrates tightly with mxgraph    
 cytoscape.js - [website](http://js.cytoscape.org/)    
+[mermaid](https://github.com/knsv/mermaid) - Online FlowChart and Diagrams Editor    
 [Comparison of diagramming libraries](http://modeling-languages.com/javascript-drawing-libraries-diagrams/)    
 [Gojs](http://gojs.net/latest/index.html) - Interactive JS diagrams in HTML; the [statechart](http://gojs.net/latest/samples/stateChart.html) representation is likely to be useful. This is a commercial software.    
 [RedHat jBoss BPM Suite](http://developers.redhat.com/products/bpmsuite/overview/)    
