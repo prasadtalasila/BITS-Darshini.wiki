@@ -7,7 +7,7 @@ http://p4.org/ (language for specifying the parser configurations)
 https://github.com/p4lang   
 [Java Plugin Framework](http://jpf.sourceforge.net/)    
 [rich text editor](https://quilljs.com/)    
-
+Quartz - Java job scheduler [website](http://www.quartz-scheduler.org/), [github](https://github.com/quartz-scheduler/quartz), [alternatives](https://java-source.net/open-source/job-schedulers)    
 
 See Spring Integration framework
 
